@@ -1,6 +1,6 @@
 Github Project : [GNUSim8085](https://github.com/GNUSim8085/GNUSim8085) <br>
 Translatation Page : https://hosted.weblate.org/projects/gnusim8085/translations/ <br>
-Bug Description : Missing Variables, bad format character <br>
+Bug Description : Missing Character<br>
 Command : `dennis-cmd lint --errorsonly gnusim8085-translations-fr.po`  <br>
 Output : <br>
 ```
