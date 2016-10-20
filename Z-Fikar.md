@@ -1,8 +1,8 @@
 ###Z-Fikar ([https://github.com/Z-Fikar](https://github.com/Z-Fikar))
 ***
 
-Github Project : [samaaron/sonic-pi](https://github.com/samaaron/sonic-pi)<br>
-Translatation Page : [Sonic Pi/Tutorial](https://hosted.weblate.org/projects/sonic-pi/tutorial/) <br>
+##Github Project : [samaaron](https://github.com/samaaron) / **[sonic-pi](https://github.com/samaaron/sonic-pi)**<br>
+Translatation Page : [Sonic Pi](https://hosted.weblate.org/projects/sonic-pi) / **[Tutorial](https://hosted.weblate.org/projects/sonic-pi/tutorial/)** <br>
 Bug Description : Missing Character<br>
 Command : `D:\GitHub>dennis-cmd lint --errorsonly sonic-pi/etc/doc/lang`<br>
 Output : <br>
@@ -91,3 +91,53 @@ Errors  Filename
 ```
 Other Information : Using [Dennis](https://github.com/willkg/dennis)
 
+##Github Project : [unknown-horizons](https://github.com/unknown-horizons) / **[unknown-horizons](https://github.com/unknown-horizons/unknown-horizons)**<br>
+Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Interface](https://hosted.weblate.org/projects/uh/uh/)** <br>
+Bug Description : Invalid Variables<br>
+Command : `D:\GitHub>dennis-cmd lint --errorsonly unknown-horizons/po/uh`<br>
+Output : <br>
+```
+dennis version 0.7
+>>> Working on: D:\GitHub\unknown-horizons\po\uh\ca@valencia.po
+E201: invalid variables: {message}, {player}
+866:#: content/gui/xml/ingame/widgets/captains_log.xml:45
+867:msgid "Game messages"
+868:msgstr "{player}: {message}"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             45
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  po (ca@valencia.po)
+```
+Other Information : Using [Dennis](https://github.com/willkg/dennis)
+
+##Github Project : [hangoutsbot](https://github.com/hangoutsbot) / **[hangoutsbot-locales](https://github.com/hangoutsbot/hangoutsbot-locales)**<br>
+Translatation Page : [Hangoutsbot](https://hosted.weblate.org/projects/hangoutsbot) / **[hangups](https://hosted.weblate.org/projects/hangoutsbot/hangups/)** <br>
+Bug Description : Missing Character<br>
+Command : `D:\GitHub>dennis-cmd lint --errorsonly hangoutsbot-locales`<br>
+Output : <br>
+```
+>>> Working on: D:\GitHub\hangoutsbot-locales\sv\LC_MESSAGES\hangupsbot.po
+E103: missing left curly-brace: <em>ange 1 parameter}
+134:#: plugins/default.py:38
+135:msgid "<em>supply 1 parameter</em>"
+136:msgstr "<em>ange 1 parameter}</em>"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             13
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  sv (hangupsbot.po)
+```
+Other Information : Using [Dennis](https://github.com/willkg/dennis)
