@@ -1,4 +1,6 @@
-#[Z-Fikar](https://github.com/Z-Fikar)<br>
+###Z-Fikar ([https://github.com/Z-Fikar](https://github.com/Z-Fikar))
+***
+
 Github Project : [samaaron/sonic-pi](https://github.com/samaaron/sonic-pi)<br>
 Translatation Page : [Sonic Pi/Tutorial](https://hosted.weblate.org/projects/sonic-pi/tutorial/) <br>
 Bug Description : Missing Character<br>
