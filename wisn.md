@@ -285,3 +285,126 @@ Errors  Filename
      2  po (sk.po)
      2  po (fr.po)
 ```
+
+
+yast-network
+------------
+GitHub Project: [yast/yast-network](https://github.com/yast/yast-network)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-network/
+
+Bug Description: Missing and Invalid Variables
+
+
+Command
+```
+dennis-cmd lint --errorsonly .
+```
+
+Output
+```
+dennis version 0.7
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/network/pl.po
+E104: bad format character: %1
+2016:#. bnc#767946
+2017:#: src/include/network/lan/hardware.rb:804
+2018:msgid ""
+2019:"Configuration name %s already exists.\n"
+2020:"Choose a different one."
+2021:msgstr ""
+2022:"Nazwa konfiguracji %1 już istnieje.\n"
+2023:"Proszę wybrać inną."
+
+E202: missing variables: %s
+2016:#. bnc#767946
+2017:#: src/include/network/lan/hardware.rb:804
+2018:msgid ""
+2019:"Configuration name %s already exists.\n"
+2020:"Choose a different one."
+2021:msgstr ""
+2022:"Nazwa konfiguracji %1 już istnieje.\n"
+2023:"Proszę wybrać inną."
+
+E104: bad format character: %1
+2025:#: src/include/network/lan/hardware.rb:810
+2026:msgid ""
+2027:"Configuration name %s is invalid.\n"
+2028:"Choose a different one."
+2029:msgstr ""
+2030:"Nazwa konfiguracji %1 jest nieprawidłowa.\n"
+2031:"Proszę wybrać inną."
+
+E202: missing variables: %s
+2025:#: src/include/network/lan/hardware.rb:810
+2026:msgid ""
+2027:"Configuration name %s is invalid.\n"
+2028:"Choose a different one."
+2029:msgstr ""
+2030:"Nazwa konfiguracji %1 jest nieprawidłowa.\n"
+2031:"Proszę wybrać inną."
+
+Totals
+  Errors:       4
+
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/network/uk.po
+E104: bad format character: %1
+2011:#. bnc#767946
+2012:#: src/include/network/lan/hardware.rb:804
+2013:msgid ""
+2014:"Configuration name %s already exists.\n"
+2015:"Choose a different one."
+2016:msgstr ""
+2017:"Назва налаштування %1 вже існує.\n"
+2018:"Виберіть іншу."
+
+E202: missing variables: %s
+2011:#. bnc#767946
+2012:#: src/include/network/lan/hardware.rb:804
+2013:msgid ""
+2014:"Configuration name %s already exists.\n"
+2015:"Choose a different one."
+2016:msgstr ""
+2017:"Назва налаштування %1 вже існує.\n"
+2018:"Виберіть іншу."
+
+E104: bad format character: %1
+2020:#: src/include/network/lan/hardware.rb:810
+2021:msgid ""
+2022:"Configuration name %s is invalid.\n"
+2023:"Choose a different one."
+2024:msgstr ""
+2025:"Назва налаштування %1 є неправильною.\n"
+2026:"Виберіть іншу."
+
+E202: missing variables: %s
+2020:#: src/include/network/lan/hardware.rb:810
+2021:msgid ""
+2022:"Configuration name %s is invalid.\n"
+2023:"Choose a different one."
+2024:msgstr ""
+2025:"Назва налаштування %1 є неправильною.\n"
+2026:"Виберіть іншу."
+
+Totals
+  Errors:       4
+
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/network/ca.po
+E201: invalid variables: {servei}
+4828:#. Install required packages
+4829:#: src/modules/Remote.rb:261
+4830:msgid "Enabling service %{service} has failed"
+4831:msgstr "Ha fallat l'habilitació de %{servei}"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             78
+  Total number of files with errors:     3
+  Total number of errors:                9
+
+Errors  Filename
+     4  po (uk.po)
+     4  po (pl.po)
+     1  po (ca.po)
+```
