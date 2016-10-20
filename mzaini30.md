@@ -1,6 +1,6 @@
 Github Project : [godotengine/godot](https://github.com/godotengine/godot)
 
-Translatation Page : https://hosted.weblate.org/projects/godot-engine/godot
+Translatation Project Page : https://hosted.weblate.org/projects/godot-engine/godot
 
 Bug Description : Missing Variables
 
