@@ -49,7 +49,7 @@ yast-docker
 -----------
 GitHub Project: [yast/yast-docker](https://github.com/yast/yast-docker)
 
-Translation Project Page: https://l10n.opensuse.org/projects/docker/
+Translation Project Page: https://l10n.opensuse.org/projects/yast-docker/
 
 Bug Description: Missing Variables
 
@@ -207,4 +207,81 @@ Errors  Filename
      1  po (hr.po)
      1  po (es.po)
      1  po (bg.po)
+```
+
+yast-bootloader
+---------------
+GitHub Project: [yast/yast-bootloader](https://github.com/yast/yast-bootloader)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-bootloader/
+
+Bug Description: Missing Variables
+
+
+Command
+```
+dennis-cmd lint --errorsonly .
+```
+
+Output
+```
+dennis version 0.7
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/bootloader/sk.po
+E104: bad format character: % 
+87:#. TRANSLATORS: %s is translated description of error
+88:#: src/lib/bootloader/exceptions.rb:24
+89:msgid ""
+90:"Error reading the bootloader configuration files. Please use YaST2 "
+91:"bootloader to fix it. Details: %s"
+92:msgstr ""
+93:"Chyba pri čítaní konfiguračných súborov správcu štartu. Prosím, použite "
+94:"správcu štartu YaST2, aby ste to opravili. Podrobnosti: % s"
+
+E202: missing variables: %s
+87:#. TRANSLATORS: %s is translated description of error
+88:#: src/lib/bootloader/exceptions.rb:24
+89:msgid ""
+90:"Error reading the bootloader configuration files. Please use YaST2 "
+91:"bootloader to fix it. Details: %s"
+92:msgstr ""
+93:"Chyba pri čítaní konfiguračných súborov správcu štartu. Prosím, použite "
+94:"správcu štartu YaST2, aby ste to opravili. Podrobnosti: % s"
+
+Totals
+  Errors:       2
+
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/bootloader/fr.po
+E104: bad format character: %)
+41:#. TRANSLATORS: %s stands for readon why yast cannot process it
+42:#. TRANSLATORS: %s stands for readon why yast cannot process it
+43:#: src/lib/bootloader/config_dialog.rb:25 src/modules/Bootloader.rb:171
+44:msgid ""
+45:"YaST cannot process current bootloader configuration (%s). Propose new "
+46:"configuration from scratch?"
+47:msgstr ""
+48:"YaST ne peut pas analyser la configuration courante du chargeur d'amorçage "
+49:"(%). Proposer une nouvelle configuration à partir de zéro ?"
+
+E202: missing variables: %s
+41:#. TRANSLATORS: %s stands for readon why yast cannot process it
+42:#. TRANSLATORS: %s stands for readon why yast cannot process it
+43:#: src/lib/bootloader/config_dialog.rb:25 src/modules/Bootloader.rb:171
+44:msgid ""
+45:"YaST cannot process current bootloader configuration (%s). Propose new "
+46:"configuration from scratch?"
+47:msgstr ""
+48:"YaST ne peut pas analyser la configuration courante du chargeur d'amorçage "
+49:"(%). Proposer une nouvelle configuration à partir de zéro ?"
+
+Totals
+  Errors:       2
+
+Final totals
+  Number of files examined:             78
+  Total number of files with errors:     2
+  Total number of errors:                4
+
+Errors  Filename
+     2  po (sk.po)
+     2  po (fr.po)
 ```
