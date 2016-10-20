@@ -1,6 +1,6 @@
 Github Project : [mypaint/libmypaint](https://github.com/mypaint/libmypaint)
 
-Translatation Project Page : https://hosted.weblate.org/engage/mypaint/
+Translation Project Page : https://hosted.weblate.org/engage/mypaint/
 
 Bug Description : Invalid Variables
 
