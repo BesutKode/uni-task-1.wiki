@@ -55,7 +55,7 @@ Replacements :
 Context :
 {'offset': 43, 'text': '... of the pattern and  for comparing each substring of length  with the pattern.  Implement...', 'length': 9}
 ```
-Additional Info : Not Yet Fixed
+Additional Info : Pull Request Sent
 
 ***
 
@@ -208,7 +208,7 @@ Replacements :
 Context :
 {'text': '...rray is equal to the number of distinct substrings of length  in the string. This number i...', 'offset': 43, 'length': 10}
 ```
-Additional Info : Not Yet Fixed
+Additional Info : Pull Request Sent
 
 ***
 
@@ -281,4 +281,4 @@ Replacements :
 Context :
 {'text': '...ice Problems   Uva 760 - DNA Sequencing Uva 1223 - Editor   Upcoming:  approach,  a...', 'offset': 43, 'length': 3}
 ```
-Additional Info : Not Yet Fixed
+Additional Info : Pull Request Sent
