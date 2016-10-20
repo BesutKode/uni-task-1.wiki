@@ -459,3 +459,40 @@ Errors  Filename
      1  po (sv.po)
      1  po (fr.po)
 ```
+
+
+yast-samba-server
+-----------------
+GitHub Project: [yast/yast-samba-server](https://github.com/yast/yast-samba-server)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-samba-server/
+
+Bug Description: Invalid Variables
+
+
+Command
+```
+dennis-cmd lint --errorsonly .
+```
+
+Output
+```
+dennis version 0.7
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/samba-server/ro.po
+E201: invalid variables: %1e
+863:#. Translators: Information popup, %1 is the name of the domain
+864:#: src/include/samba-server/dialogs.rb:1761
+865:msgid "Domain %1 joined successfully."
+866:msgstr "Asocierea la domeniul %1efectuată cu succes."
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             78
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  po (ro.po)
+```
