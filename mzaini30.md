@@ -1,6 +1,6 @@
 Github Project : [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)
 
-Translatation Project Page : https://hosted.weblate.org/projects/switchyomega/
+Translation Project Page : https://hosted.weblate.org/projects/switchyomega/
 
 Bug Description : Invalid Variables
 
