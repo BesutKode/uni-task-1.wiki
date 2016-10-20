@@ -408,3 +408,54 @@ Errors  Filename
      4  po (pl.po)
      1  po (ca.po)
 ```
+
+
+yast-scanner
+------------
+GitHub Project: [yast/yast-scanner](https://github.com/yast/yast-scanner)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-scanner/
+
+Bug Description: Invalid Variables
+
+
+Command
+```
+dennis-cmd lint --errorsonly .
+```
+
+Output
+```
+dennis version 0.7
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/scanner/sv.po
+E201: invalid variables: %1u
+1504:#. but where the backend (scanner driver) is unmaintained:
+1505:#. %1 will be replaced by the backend (scanner driver) name
+1506:#: src/modules/Scanner.rb:1601
+1507:msgid "Unmaintained driver %1 may provide basic functionality."
+1508:msgstr ""
+1509:"Drivrutin %1underhålls inte men kan tillhandahålla grundläggande "
+1510:"funktionalitet."
+
+Totals
+  Errors:       1
+
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/scanner/fr.po
+E201: invalid variables: %1e
+1585:#. %1 will be replaced by the backend (scanner driver) name
+1586:#: src/modules/Scanner.rb:1592
+1587:msgid "Driver %1 may work, but was not tested."
+1588:msgstr "Le pilote %1est susceptible de fonctionner, mais n'a pas été testé."
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             78
+  Total number of files with errors:     2
+  Total number of errors:                2
+
+Errors  Filename
+     1  po (sv.po)
+     1  po (fr.po)
+```
