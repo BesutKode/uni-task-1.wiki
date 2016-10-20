@@ -209,3 +209,76 @@ Context :
 {'text': '...rray is equal to the number of distinct substrings of length  in the string. This number i...', 'offset': 43, 'length': 10}
 ```
 Additional Info : Not Yet Fixed
+
+***
+
+Counter : 3  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : The adverb 'always' is usually put between 'will' and 'be'.  
+Command : `langTool check en-US string-hashing.md`  
+Output :
+```
+Possible spelling mistake found
+Replacements :
+[{'value': 'sub string'}]
+Context :
+{'text': '...a string of length . The  suffix of  is substring .  What is a suffix array?  As a data s...', 'offset': 43, 'length': 9}
+
+
+
+A determiner is probably missing here: "in the worst".
+Replacements :
+[{'value': 'in the worst'}]
+Context :
+{'text': '...re is comparison of two strings is not  in worst case it takes . So the final complexity...', 'offset': 43, 'length': 8}
+
+
+
+The adverb 'always' is usually put between 'will' and 'be'.
+Replacements :
+[{'value': 'will always be'}]
+Context :
+{'text': '...t, that of 1 character we can say that  will  be always ranked above  so skip further compariso...', 'offset': 43, 'length': 15}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Hence,'}]
+Context :
+{'text': '... whole ) is 1 and  (i.e. whole ) is 0.  Hence  will be ranked above .    For the stri...', 'offset': 43, 'length': 5}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'lexicographic ally'}]
+Context :
+{'text': '...her 4-character string, then it must be lexicographically greater somewhere in the first two char...', 'offset': 43, 'length': 17}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Similarly,'}]
+Context :
+{'text': '...ers of the two 4-characters strings.    Similarly we can compare 8, 16, 32  strings in at...', 'offset': 43, 'length': 9}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'USA'}, {'value': 'UV'}, {'value': 'Ava'}, {'value': 'Suva'}, {'value': 'Ova'}, {'value': 'Iva'}, {'value': 'Eva'}, {'value': 'TVA'}, {'value': 'Ufa'}, {'value': 'VA'}, {'value': 'Va'}]
+Context :
+{'text': '...    Implementation  Practice Problems   Uva 760 - DNA Sequencing Uva 1223 - Editor ...', 'offset': 43, 'length': 3}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'USA'}, {'value': 'UV'}, {'value': 'Ava'}, {'value': 'Suva'}, {'value': 'Ova'}, {'value': 'Iva'}, {'value': 'Eva'}, {'value': 'TVA'}, {'value': 'Ufa'}, {'value': 'VA'}, {'value': 'Va'}]
+Context :
+{'text': '...ice Problems   Uva 760 - DNA Sequencing Uva 1223 - Editor   Upcoming:  approach,  a...', 'offset': 43, 'length': 3}
+```
+Additional Info : Not Yet Fixed
