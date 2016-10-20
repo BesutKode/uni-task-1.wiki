@@ -4,7 +4,7 @@
 Github Project : [samaaron/sonic-pi](https://github.com/samaaron/sonic-pi)<br>
 Translatation Page : [Sonic Pi/Tutorial](https://hosted.weblate.org/projects/sonic-pi/tutorial/) <br>
 Bug Description : Missing Character<br>
-Command : `D:\GitHub\sonic-pi\etc\doc>dennis-cmd lint --errorsonly lang`<br>
+Command : `D:\GitHub>dennis-cmd lint --errorsonly sonic-pi/etc/doc/lang`<br>
 Output : <br>
 ```
 >>> Working on: D:\GitHub\sonic-pi\etc\doc\lang\sonic-pi-tutorial-it.po
