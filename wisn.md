@@ -496,3 +496,42 @@ Final totals
 Errors  Filename
      1  po (ro.po)
 ```
+
+
+yast-tftp-server
+----------------
+GitHub Project: [yast/yast-tftp-server](https://github.com/yast/yast-tftp-server)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-tftp-server/
+
+Bug Description: Invalid Variables
+
+
+Command
+```
+dennis-cmd lint --errorsonly .
+```
+
+Output
+```
+dennis version 0.7
+>>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/tftp-server/ca.po
+E201: invalid variables: {nom}
+174:#. xinetd may be needed for other services so we never turn it
+175:#. off. It will exit anyway if no services are configured.
+176:#. If it is running, restart it.
+177:#: src/modules/TftpServer.rb:240
+178:msgid "Cannot reload service %{name}"
+179:msgstr "No es pot recarregar el servei %{nom}"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             78
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  po (ca.po)
+```
