@@ -2,7 +2,9 @@ Yast
 ====
 GitHub Project: [yast/yast-translations](https://github.com/yast/yast-translations)
 
-Other Information: Using [Dennis](https://github.com/willkg/dennis)
+Other Information:
+- Using [Dennis](https://github.com/willkg/dennis)
+- Pull request has been sent
 
 yast-sysconfig
 --------------
@@ -19,7 +21,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/besutkode/yast-translations/po/sysconfig/nl.po
 E104: bad format character: % 
 614:# /usr/lib/YaST2/clients/lan_inetd_custom.ycp:162
@@ -35,14 +36,6 @@ E202: missing variables: %s
 
 Totals
   Errors:       2
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     1
-  Total number of errors:                2
-
-Errors  Filename
-     2  po (nl.po)
 ```
 
 yast-docker
@@ -60,7 +53,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/besutkode/yast-translations/po/docker/sk.po
 E201: invalid variables: %u
 211:#: src/lib/ydocker/main_dialog.rb:284
@@ -108,17 +100,8 @@ E202: missing variables: %s
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     3
-  Total number of errors:                6
-
-Errors  Filename
-     4  po (id.po)
-     1  po (sk.po)
-     1  po (lt.po)
 ```
+
 yast-base
 ---------
 GitHub Project: [yast/yast-yast2](https://github.com/yast/yast-yast2)
@@ -135,7 +118,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/base/es.po
 E201: invalid variables: %1d
 4460:#. popup question, %1 stands for the filename
@@ -196,17 +178,6 @@ E201: invalid variables: %G
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     4
-  Total number of errors:                4
-
-Errors  Filename
-     1  po (xh.po)
-     1  po (hr.po)
-     1  po (es.po)
-     1  po (bg.po)
 ```
 
 yast-bootloader
@@ -225,7 +196,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/bootloader/sk.po
 E104: bad format character: % 
 87:#. TRANSLATORS: %s is translated description of error
@@ -275,15 +245,6 @@ E202: missing variables: %s
 
 Totals
   Errors:       2
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     2
-  Total number of errors:                4
-
-Errors  Filename
-     2  po (sk.po)
-     2  po (fr.po)
 ```
 
 
@@ -303,7 +264,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/network/pl.po
 E104: bad format character: %1
 2016:#. bnc#767946
@@ -397,16 +357,6 @@ E201: invalid variables: {servei}
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     3
-  Total number of errors:                9
-
-Errors  Filename
-     4  po (uk.po)
-     4  po (pl.po)
-     1  po (ca.po)
 ```
 
 
@@ -426,7 +376,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/scanner/sv.po
 E201: invalid variables: %1u
 1504:#. but where the backend (scanner driver) is unmaintained:
@@ -449,15 +398,6 @@ E201: invalid variables: %1e
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     2
-  Total number of errors:                2
-
-Errors  Filename
-     1  po (sv.po)
-     1  po (fr.po)
 ```
 
 
@@ -477,7 +417,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/samba-server/ro.po
 E201: invalid variables: %1e
 863:#. Translators: Information popup, %1 is the name of the domain
@@ -487,14 +426,6 @@ E201: invalid variables: %1e
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     1
-  Total number of errors:                1
-
-Errors  Filename
-     1  po (ro.po)
 ```
 
 
@@ -514,7 +445,6 @@ dennis-cmd lint --errorsonly .
 
 Output
 ```
-dennis version 0.7
 >>> Working on: /home/wisnu/Repos/wisn/yast-translations/po/tftp-server/ca.po
 E201: invalid variables: {nom}
 174:#. xinetd may be needed for other services so we never turn it
@@ -526,12 +456,4 @@ E201: invalid variables: {nom}
 
 Totals
   Errors:       1
-
-Final totals
-  Number of files examined:             78
-  Total number of files with errors:     1
-  Total number of errors:                1
-
-Errors  Filename
-     1  po (ca.po)
 ```
