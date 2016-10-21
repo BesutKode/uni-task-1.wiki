@@ -1220,3 +1220,5 @@ Errors  Filename
      1  exaile (bn.po)
 
 ```
+
+Other information : Using [Dennis](https://github.com/willkg/dennis)
