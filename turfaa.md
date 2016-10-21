@@ -2759,6 +2759,323 @@ Bug Description : Spelling Error (`probabilty` should be `probability`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2771,6 +3088,323 @@ Bug Description : Grammar Error (`a event` should be `an event`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2783,6 +3417,323 @@ Bug Description : Spelling Error (`probabilty` should be `probability`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2795,6 +3746,323 @@ Bug Description : Spelling Error (`occuring` should be `occurring`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2807,6 +4075,323 @@ Bug Description : Typo (`containg` should be `containing`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2819,6 +4404,323 @@ Bug Description : Spelling Error (`simples` should be `simplest`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2831,6 +4733,323 @@ Bug Description : Spelling Error (`Asmptotics` should be `Asymptotics`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2843,6 +5062,323 @@ Bug Description : Spelling Error (`cointain` should be `contain`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2855,6 +5391,323 @@ Bug Description : Spelling Error (`asymtotics` should be `asymptotics`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2867,6 +5720,323 @@ Bug Description : Spelling Error (`nitially` should be `initially`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2879,6 +6049,323 @@ Bug Description : Spelling Error (`giben` should be `given`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2891,6 +6378,323 @@ Bug Description : Typo (`iterationg` should be `iterating`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2903,6 +6707,323 @@ Bug Description : Grammar Error (`this numbers` should be `these numbers`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
 
@@ -2915,5 +7036,322 @@ Bug Description : Spelling Error (`Iteratate` should be `Iterate`)
 Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...way to compute the size of a set or the probabilty of complex events. It relates the sizes...'}
+
+
+
+Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+Replacements :
+[{'value': 'an'}]
+Context :
+{'offset': 43, 'length': 1, 'text': '...ry If are events and the probability of a event from to occur, then the probabilt...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'probability'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...lity of a event from to occur, then the probabilty of their union (i.e. the probability th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'occurring'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...rt of the formula). Consider an element occuring in sets . We will show it is counted on...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contains'}, {'value': 'contain'}, {'value': 'congaing'}, {'value': 'contain g'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...hose terms that include two of the sets containg ; in terms which , the item will be cou...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'simple'}, {'value': 'samples'}, {'value': 'simpler'}, {'value': 'simplest'}, {'value': 'simplex'}, {'value': 'similes'}, {'value': 'dimples'}, {'value': 'pimples'}, {'value': 'wimples'}, {'value': 'simple s'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...lications. First, we will look at three simples tasks "at paper", illustrating applicat...'}
+
+
+
+Statistic suggests that 'as' might be the correct word here. Please check.
+Replacements :
+[{'value': 'as'}]
+Context :
+{'offset': 43, 'length': 2, 'text': '...t, we will look at three simples tasks "at paper", illustrating applications of th...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'non negative'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...r a moment and just count the number of nonnegative solutions to this equation. This is eas...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Thus,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...d definitely belong to the first group. Thus: Similarly, the size of the intersectio...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... product. Here is a C++ implementation: Asmptotics of the solution is . The number of inte...'}
+
+
+
+This phrase is duplicated. You should probably leave only "given numbers".
+Replacements :
+[{'value': 'given numbers'}]
+Context :
+{'offset': 43, 'length': 27, 'text': '...ich are multiple of at least one of the given numbers Given numbers and number . You want to count the numb...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Asymptotic'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...ber of multiples of it in the interval. Asymptotics is . The number of strings that satisfy...'}
+
+
+
+Consider using "all the".
+Replacements :
+[{'value': 'all the'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... number of strings that satisfy at once all of the specified patterns. To do this, simply ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'super sets'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '...lightly different manner: we sum on all supersets (subsets from the original set of strin...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'contain'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...s from the original set of strings that cointain ), and either add to the current answer...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '... we will get the final answer: However, asymtotics of this solution is . To improve it, no...'}
+
+
+
+Possible typo: you repeated a word
+Replacements :
+[{'value': 'of'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...e taken into account in the computation of of sets with the same sign . Now our solut...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...th the same sign . Now our solution has asymptotics . We will now solve the second version ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': '...k, we also obtained a solution with the asymptotics : The number of ways of going from a ce...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'initially'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... cells are impassable walls. A robot is nitially at the cell (bottom left). The robot ca...'}
+
+
+
+Did you forget a comma after a conjunctive/linking adverb?
+Replacements :
+[{'value': 'Also,'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '... and in case of equality — coordinate . Also just learn how to solve a problem witho...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': "...solution has complexity . The number of coprime quadruples You're giben numbers: . You ..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'given'}, {'value': 'gibe'}, {'value': 'gibes'}, {'value': 'gibed'}, {'value': 'gibe n'}]
+Context :
+{'offset': 43, 'length': 5, 'text': "...The number of coprime quadruples You're giben numbers: . You are required to count th..."}
+
+
+
+A determiner is probably missing here: "combined the greatest".
+Replacements :
+[{'value': 'combined the greatest'}]
+Context :
+{'offset': 43, 'length': 17, 'text': '...ys to choose four numbers so that their combined greatest common divisor is equal to one. We will...'}
+
+
+
+This sentence does not start with an uppercase letter
+Replacements :
+[{'value': 'Where'}]
+Context :
+{'offset': 43, 'length': 5, 'text': '...f four numbers divisible by a divisor . where is the number of primes in the factoriz...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...n-harmonic triplet is made of a pair of coprimes and a third number that is not coprime ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...coprimes and a third number that is not coprime with at least one from the pair. Thus, ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...the number of integers from to that are coprimes with multiplied by the number of intege...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... by the number of integers that are not coprime with . Either or In both of these cases...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co primes'}, {'value': 'cop rimes'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '...olve is to learn to count the number of coprimes to in the interval . Although this prob...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'mentioned'}, {'value': 'mention'}, {'value': 'mentions'}, {'value': 'mention d'}]
+Context :
+{'offset': 43, 'length': 8, 'text': '... Although this problem has already been mentiond, the above solution is not suitable her...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'iteration'}, {'value': 'iterations'}, {'value': 'iterating'}, {'value': 'iteration g'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...each of the integers from to , and then iterationg through all subsets of these primes. A ...'}
+
+
+
+Did you mean "these"?
+Replacements :
+[{'value': 'these'}]
+Context :
+{'offset': 43, 'length': 4, 'text': '...r twice. We will also need to know, for this numbers, how many factors it includes. ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'co prime'}, {'value': 'cop rime'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '... the array — the number of integers not coprime with . To do this, remember how the for...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Interstate'}, {'value': 'Iterative'}, {'value': 'Iterate'}]
+Context :
+{'offset': 43, 'length': 9, 'text': '... in the formula of inclusion-exclusion. Iteratate through all numbers that are multiples ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'asymptotic'}, {'value': 'asymptotic s'}]
+Context :
+{'offset': 43, 'length': 11, 'text': "...ract). Here's a C++ implementation: The asymptotics of our solution is , as for almost ever..."}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'derangement'}, {'value': 'derangement s'}]
+Context :
+{'offset': 43, 'length': 12, 'text': '...r of permutations without fixed points (derangements) Prove that the number of permutations ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'element sis'}, {'value': 'elements is'}]
+Context :
+{'offset': 43, 'length': 10, 'text': '...choose a subset of size from the set of elementsis equal to , we obtain a formula for the ...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Thebes'}, {'value': 'the best'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...gonsDivOne" [difficulty: medium] Test>>>thebest "HarmonicTriples" (in russian) [difficu...'}
+
+
+
+Possible spelling mistake found
+Replacements :
+[{'value': 'Russian'}]
+Context :
+{'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Not Fixed Yet
