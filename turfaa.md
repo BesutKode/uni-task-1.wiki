@@ -2,11 +2,11 @@
 The `langTool` script is shared at [https://github.com/turfaa/languagetool](https://github.com/turfaa/languagetool).
 
 ## List of Bugs
-Counter : 1
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`occurences` should be `occurrences`)
-Command : `langTool check en-US rabin-karp.md`
+Counter : 1  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`occurences` should be `occurrences`)  
+Command : `langTool check en-US rabin-karp.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -59,11 +59,11 @@ Additional Info : Pull Request Sent
 
 ***
 
-Counter : 2
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`calulating` should be `calculating`)
-Command : `langTool check en-US string-hashing.md`
+Counter : 2  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`calulating` should be `calculating`)  
+Command : `langTool check en-US string-hashing.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -212,11 +212,11 @@ Additional Info : Pull Request Sent
 
 ***
 
-Counter : 3
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : The adverb 'always' is usually put between 'will' and 'be'.
-Command : `langTool check en-US string-hashing.md`
+Counter : 3  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : The adverb 'always' is usually put between 'will' and 'be'.  
+Command : `langTool check en-US string-hashing.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -285,11 +285,11 @@ Additional Info : Pull Request Sent
 
 ***
 
-Counter : 4
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Typo (`hte` should be `the`)
-Command : `langTool check en-US determinant-gauss.md`
+Counter : 4  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Typo (`hte` should be `the`)  
+Command : `langTool check en-US determinant-gauss.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -310,11 +310,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 5
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Typo (`comlexity` should be `complexity`)
-Command : `langTool check en-US determinant-gauss.md`
+Counter : 5  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Typo (`comlexity` should be `complexity`)  
+Command : `langTool check en-US determinant-gauss.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -335,11 +335,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 6
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Double word (`and and` should be `and`)
-Command : `langTool check en-US determinant-krautt.md`
+Counter : 6  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Double word (`and and` should be `and`)  
+Command : `langTool check en-US determinant-krautt.md`  
 Output :
 ```
 Possible typo: you repeated a word
@@ -384,11 +384,11 @@ Additional Info :Pull Request Merged
 
 ***
 
-Counter : 7
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
+Counter : 7  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
 Translation project page : Github Only
-Bug Description : Grammar error (`It should be recall` should be `It should be recalled`)
-Command : `langTool check en-US determinant-krautt.md`
+Bug Description : Grammar error (`It should be recall` should be `It should be recalled`)  
+Command : `langTool check en-US determinant-krautt.md`  
 Output :
 ```
 Possible typo: you repeated a word
@@ -433,11 +433,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 8
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Grammar error (`In many implementation` should be `In many implementations`)
-Command : `langTool check en-US linear-system-gauss.md`
+Counter : 8  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar error (`In many implementation` should be `In many implementations`)  
+Command : `langTool check en-US linear-system-gauss.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -746,11 +746,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 9
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Grammar error (`We can still used` should be `We can still use`)
-Command : `langTool check en-US linear-system-gauss.md`
+Counter : 9  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar error (`We can still used` should be `We can still use`)  
+Command : `langTool check en-US linear-system-gauss.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -1059,11 +1059,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 10
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Grammar error (`maximisation` should be `Maximization`)
-Command : `langTool check en-US linear-system-gauss.md`
+Counter : 10  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar error (`maximisation` should be `Maximization`)  
+Command : `langTool check en-US linear-system-gauss.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -1372,11 +1372,11 @@ Additional Info : Pull Request Merged
 
 ***
 
-Counter : 11
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`mupltiplying` should be `multiplying`)
-Command : `langTool check en-US binomial-coefficients.md`
+Counter : 11  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`mupltiplying` should be `multiplying`)  
+Command : `langTool check en-US binomial-coefficients.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -1917,11 +1917,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 12
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Typo (`anwser` should be `answer`)
-Command : `langTool check en-US binomial-coefficients.md`
+Counter : 12  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Typo (`anwser` should be `answer`)  
+Command : `langTool check en-US binomial-coefficients.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -2462,11 +2462,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 13
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`parenthesise` should be `parenthesize`)
-Command : `langTool check en-US catalan-numbers.md`
+Counter : 13  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`parenthesise` should be `parenthesize`)  
+Command : `langTool check en-US catalan-numbers.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -2607,11 +2607,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 14
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`salutions` should be `salutations`)
-Command : `langTool check en-US catalan-numbers.md`
+Counter : 14  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`salutions` should be `salutations`)  
+Command : `langTool check en-US catalan-numbers.md`  
 Output :
 ```
 Possible spelling mistake found
@@ -2752,11 +2752,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 15
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`probabilty` should be `probability`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 15  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`probabilty` should be `probability`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2764,11 +2764,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 16
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Grammar Error (`a event` should be `an event`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 16  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar Error (`a event` should be `an event`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2776,11 +2776,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 17
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`probabilty` should be `probability`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 17  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`probabilty` should be `probability`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2788,11 +2788,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 18
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`occuring` should be `occurring`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 18  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`occuring` should be `occurring`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2800,11 +2800,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 19
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Typo (`containg` should be `containing`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 19  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Typo (`containg` should be `containing`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2812,11 +2812,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 20
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`simples` should be `simplest`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 20  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`simples` should be `simplest`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2824,11 +2824,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 21
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`Asmptotics` should be `Asymptotics`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 21  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`Asmptotics` should be `Asymptotics`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2836,11 +2836,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 22
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`cointain` should be `contain`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 22  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`cointain` should be `contain`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2848,11 +2848,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 23
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`asymtotics` should be `asymptotics`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 23  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`asymtotics` should be `asymptotics`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2860,11 +2860,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 24
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`nitially` should be `initially`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 24  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`nitially` should be `initially`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2872,11 +2872,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 25
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`giben` should be `given`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 25  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`giben` should be `given`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2884,11 +2884,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 26
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Typo (`iterationg` should be `iterating`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 26  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Typo (`iterationg` should be `iterating`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2896,11 +2896,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 27
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Grammar Error (`this numbers` should be `these numbers`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 27  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar Error (`this numbers` should be `these numbers`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
@@ -2908,11 +2908,11 @@ Additional Info : Not Fixed Yet
 
 ***
 
-Counter : 28
-Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)
-Translation project page : Github Only
-Bug Description : Spelling Error (`Iteratate` should be `Iterate`)
-Command : `langTool check en-US inclusion-exclusion.md`
+Counter : 28  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`Iteratate` should be `Iterate`)  
+Command : `langTool check en-US inclusion-exclusion.md`  
 Output :
 ```
 ```
