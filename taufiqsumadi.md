@@ -1,8 +1,8 @@
 Github Project : [Debian Edu Documentation](https://anonscm.debian.org/git/debian-edu/debian-edu-doc.git)
 
-Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/
+Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-itil/
 
-Bug Description : -
+Bug Description : missing left curly-brace: }}
 
 Command : `dennis-cmd lint --errorsonly *`
 
@@ -106,3 +106,71 @@ Final totals
 Errors  Filename
     17  documentation (debian-edu-itil-manual.nb.po)
 ```
+
+Other Information:
+
+* Using [Dennis](https://github.com/willkg/dennis)
+
+***
+
+Github Project : [Debian Edu Documentation](https://anonscm.debian.org/git/debian-edu/debian-edu-doc.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-jessie/
+
+Bug Description : invalid variables: {rang}
+
+Command : `dennis-cmd lint --errorsonly *`
+
+Output:
+
+```
+>>> Working on: /root/Desktop/debian-edu-doc/documentation/debian-edu-jessie/debian-edu-jessie-manual.fr.po
+E201: invalid variables: {rang}
+7675:#. type: CDATA
+7676:#, no-wrap
+7677:msgid ""
+7678:"#!/bin/bash\n"
+7679:" # Randomise the server list contained in MY_SERVER_LIST parameter\n"
+7680:" TMP_LIST=\"\"\n"
+7681:" SHUFFLED_LIST=\"\"\n"
+7682:" for i in $MY_SERVER_LIST; do\n"
+7683:"     rank=$RANDOM\n"
+7684:"     let \"rank %= 100\"\n"
+7685:"     TMP_LIST=\"$TMP_LIST\\n${rank}_$i\"\n"
+7686:" done\n"
+7687:" TMP_LIST=$(echo -e $TMP_LIST | sort)\n"
+7688:" for i in $TMP_LIST; do\n"
+7689:"     SHUFFLED_LIST=\"$SHUFFLED_LIST $(echo $i | cut -d_ -f2)\"\n"
+7690:" done\n"
+7691:" echo $SHUFFLED_LIST"
+7692:msgstr ""
+7693:"#!/bin/bash\n"
+7694:"# Mélanger les éléments de la liste des serveurs contenue dans le paramètre MY_SERVER_LIST\n"
+7695:"LISTE_TMP=\"\"\n"
+7696:"LISTE_MELANGE=\"\"\n"
+7697:"for i in $MY_SERVER_LIST; do\n"
+7698:"    rang=$RANDOM\n"
+7699:"    let \"rang %= 100\"\n"
+7700:"    LISTE_TMP=\"$LISTE_TMP\\n${rang}_$i\"\n"
+7701:"done\n"
+7702:"LISTE_TMP=$(echo -e $LISTE_TMP | sort)\n"
+7703:"for i in $LISTE_TMP; do\n"
+7704:"    LISTE_MELANGE=\"$LISTE_MELANGE $(echo $i | cut -d_ -f2)\"\n"
+7705:"done\n"
+7706:"echo $LISTE_MELANGE"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:              9
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  documentation (debian-edu-jessie-manual.fr.po)
+```
+
+Other Information:
+
+* Using [Dennis](https://github.com/willkg/dennis)
