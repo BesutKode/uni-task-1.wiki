@@ -4,7 +4,7 @@ GitHub Project: [yast/yast-translations](https://github.com/yast/yast-translatio
 
 Other Information:
 - Using [Dennis](https://github.com/willkg/dennis)
-- Pull request has been sent
+- Pull request has been merged
 
 yast-sysconfig
 --------------
