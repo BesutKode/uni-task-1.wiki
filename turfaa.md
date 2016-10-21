@@ -306,7 +306,7 @@ Replacements :
 Context :
 {'length': 9, 'text': '...ompute the determinant of hte matrix in comlexity .  It should be noted that if at some p...', 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -331,7 +331,7 @@ Replacements :
 Context :
 {'length': 9, 'text': '...ompute the determinant of hte matrix in comlexity .  It should be noted that if at some p...', 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -380,7 +380,7 @@ Replacements :
 Context :
 {'offset': 43, 'text': '...For each  perform:   For  find value :  where the sum is over all . Next, for  have: ...', 'length': 5}
 ```
-Additional Info :Pull Request Sent
+Additional Info :Pull Request Merged
 
 ***
 
@@ -429,7 +429,7 @@ Replacements :
 Context :
 {'offset': 43, 'text': '...For each  perform:   For  find value :  where the sum is over all . Next, for  have: ...', 'length': 5}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -742,7 +742,7 @@ Replacements :
 Context :
 {'text': '...r maximisation Codechef - Knight Moving Lightoj - Graph Coloring  ', 'offset': 43, 'length': 7}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -1055,7 +1055,7 @@ Replacements :
 Context :
 {'text': '...r maximisation Codechef - Knight Moving Lightoj - Graph Coloring  ', 'offset': 43, 'length': 7}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -1368,4 +1368,4 @@ Replacements :
 Context :
 {'text': '...r maximisation Codechef - Knight Moving Lightoj - Graph Coloring  ', 'offset': 43, 'length': 7}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
