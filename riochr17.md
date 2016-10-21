@@ -1,10 +1,10 @@
-Github Project : FelisCatus/SwitchyOmega
+Github Project : [Exaile](https://github.com/exaile/exaile.git)
 
-Translation Project Page : https://hosted.weblate.org/projects/switchyomega/
+Translation Project Page : 
 
-Bug Description : Invalid Variables
+Bug Description : 
 
-Command : dennis-cmd lint --errorsonly po/*.po
+Command : `dennis-cmd lint --errorsonly po/*.po`
 
 Output:
 
