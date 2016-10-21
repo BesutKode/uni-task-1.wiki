@@ -174,3 +174,68 @@ Errors  Filename
 Other Information:
 
 * Using [Dennis](https://github.com/willkg/dennis)
+
+***
+
+Github Project : [Debian Edu Documentation](https://anonscm.debian.org/git/debian-edu/debian-edu-doc.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-wheezy/
+
+Bug Description : invalid variables: {rang}
+
+Command : `dennis-cmd lint --errorsonly *`
+
+Output:
+
+```
+>>> Working on: /root/Desktop/debian-edu-doc/documentation/debian-edu-wheezy/debian-edu-wheezy-manual.fr.po
+E201: invalid variables: {rang}
+7259:#. type: CDATA
+7260:#, no-wrap
+7261:msgid ""
+7262:"#!/bin/bash\n"
+7263:" # Randomise the server list contained in MY_SERVER_LIST parameter\n"
+7264:" TMP_LIST=\"\"\n"
+7265:" SHUFFLED_LIST=\"\"\n"
+7266:" for i in $MY_SERVER_LIST; do\n"
+7267:"     rank=$RANDOM\n"
+7268:"     let \"rank %= 100\"\n"
+7269:"     TMP_LIST=\"$TMP_LIST\\n${rank}_$i\"\n"
+7270:" done\n"
+7271:" TMP_LIST=$(echo -e $TMP_LIST | sort)\n"
+7272:" for i in $TMP_LIST; do\n"
+7273:"     SHUFFLED_LIST=\"$SHUFFLED_LIST $(echo $i | cut -d_ -f2)\"\n"
+7274:" done\n"
+7275:" echo $SHUFFLED_LIST"
+7276:msgstr ""
+7277:"#!/bin/bash\n"
+7278:"# Mélanger les éléments de la liste des serveurs contenue dans le paramètre MY_SERVER_LIST\n"
+7279:"LISTE_TMP=\"\"\n"
+7280:"LISTE_MELANGE=\"\"\n"
+7281:"for i in $MY_SERVER_LIST; do\n"
+7282:"    rang=$RANDOM\n"
+7283:"    let \"rang %= 100\"\n"
+7284:"    LISTE_TMP=\"$LISTE_TMP\\n${rang}_$i\"\n"
+7285:"done\n"
+7286:"LISTE_TMP=$(echo -e $LISTE_TMP | sort)\n"
+7287:"for i in $LISTE_TMP; do\n"
+7288:"    LISTE_MELANGE=\"$LISTE_MELANGE $(echo $i | cut -d_ -f2)\"\n"
+7289:"done\n"
+7290:"echo $LISTE_MELANGE"
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:              8
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  documentation (debian-edu-wheezy-manual.fr.po)
+
+```
+
+Other Information:
+
+* Using [Dennis](https://github.com/willkg/dennis)
