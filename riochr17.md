@@ -1,8 +1,8 @@
 Github Project : [Exaile](https://github.com/exaile/exaile.git)
 
-Translation Project Page : 
+Translation Project Page : [https://hosted.weblate.org/projects/exaile/master/](https://hosted.weblate.org/projects/exaile/master/)
 
-Bug Description : 
+Bug Description : bad format character
 
 Command : `dennis-cmd lint --errorsonly po/*.po`
 
