@@ -354,3 +354,7 @@ Errors  Filename
      1  mypaint-master (it.po)
      1  mypaint-master (hu.po)
      1  mypaint-master (es.po)
+```
+Additional Information : 
+
+* Using [Dennis](https://github.com/willkg/dennis)
