@@ -106,7 +106,7 @@ Other Information:
 
 ***
 
-Bug : 3
+Bug : 23
 
 Github Repository : [openSUSE/kiwi](https://github.com/openSUSE/kiwi)
 
@@ -174,5 +174,154 @@ Other Information:
 
 ***
 
+Bug : 3
 
+Github Repository : [bbidulock/icewm](https://github.com/bbidulock/icewm)
+
+Transalation Project Page : [https://l10n.opensuse.org/projects/icewm/](https://l10n.opensuse.org/projects/icewm/)
+
+Bug Description : Different endpunc
+
+Command I Used : 
+```bash
+pofilter id.po
+```
+
+Output : 
+
+```bash
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/amailbox.cc:451
+msgid "Error checking mailbox."
+msgstr "Kesalahan dalam memeriksa kotak surat"
+
+# (pofilter) startwhitespace: Different whitespace at the start
+# (pofilter) doublespacing: Different use of double spaces
+#: src/apppstatus.cc:216
+msgid ""
+"\n"
+"  Caller id:\t"
+msgstr ""
+"\n"
+" Id pemanggil:\t"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/aworkspaces.cc:155 src/aworkspaces.cc:220 src/aworkspaces.cc:276
+#: src/wmstatus.cc:178
+msgid "Workspace: "
+msgstr "Ruang Kerja: "
+
+# (pofilter) simplecaps: Different capitalization
+#: src/icesame.cc:61
+msgid "Restart"
+msgstr "Jalankan Ulang"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/icesh.cc:187
+#, c-format
+msgid "Action `%s' requires at least %d arguments."
+msgstr "Perintah `%s' membutuhkan setidaknya %d opsi"
+
+# (pofilter) singlequoting: Different quotation marks
+#: src/icesh.cc:194
+#, c-format
+msgid "Invalid expression: `%s'"
+msgstr "Ekpresi tidak benar: '%s'"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/icesh.cc:429
+#, c-format
+msgid "Invalid workspace name: `%s'"
+msgstr "Nama Ruang Kerja salah: `%s'"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/icesound.cc:1187 src/icesound.cc:1199 src/icesound.cc:1212
+#, c-format
+msgid "Support for the %s interface not compiled."
+msgstr "Layanan untuk %s interface tidak dikompile"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/wmabout.cc:43
+msgid "CodeSet:"
+msgstr "SetKode"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/wmapp.cc:867
+msgid "_Cancel logout"
+msgstr "_Batal Keluar"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/wmapp.cc:941
+msgid "Roll_up"
+msgstr "Gulung _Atas"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/wmframe.cc:209 src/wmframe.cc:3470
+msgid "Rollup"
+msgstr "Gulung Atas"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/wmframe.cc:3468
+msgid "Rolldown"
+msgstr "Gulung Bawah"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) acronyms: Consider not translating acronyms: OK
+#: src/ymsgbox.cc:38
+msgid "_OK"
+msgstr "_Ya"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#: src/ypaths.cc:182
+#, fuzzy, c-format
+msgid "Could not find image: %s"
+msgstr "Tidak dapat mencari piksel map %s"
+
+# (pofilter) brackets: Missing '(', ')'
+#: src/ypixbuf.cc:576 src/ypixbuf.cc:725
+#, c-format
+msgid "%s:%d: %d bit visuals are not supported (yet)"
+msgstr "%s:%d: %d bit visuals tidak didukung lagi"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#~ msgid "program label expected"
+#~ msgstr "Diperkiran label program"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#~ msgid "icon name expected"
+#~ msgstr "Diperkirakan nama ikon"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#~ msgid "unknown action"
+#~ msgstr "Aksi tidak diketahui"
+
+# (pofilter) simplecaps: Different capitalization
+#~ msgid "Failed to execute %s: %s"
+#~ msgstr "Gagal Mengeksekusi %s: %s"
+
+# (pofilter) simplecaps: Different capitalization
+#~ msgid "Identifier expected"
+#~ msgstr "Diperkirakan ada Identifiernya"
+
+# (pofilter) endpunc: Different punctuation at the end
+#~ msgid "Compiled with DEBUG flag. Debugging messages will be printed."
+#~ msgstr "Di kompile dengan DEBUG flag. Pesan debug akan ditampilkan"
+
+# (pofilter) brackets: Added ')'
+#~ msgid "%s:%d: Failed to copy drawable 0x%x to pixel buffer (%d:%d-%dx%d"
+#~ msgstr "%s:%d: Gagal menyalin drawable 0x%x ke piksel buffer (%d:%d-%dx%d)"
+
+```
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Checking ID translation
+
+
+***
  
