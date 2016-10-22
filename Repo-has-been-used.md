@@ -30,3 +30,4 @@
 * Commons-App by scotter96
 * Freeplane by @erkajp
 * Openbmap by @alunux
+* wammu by @kinto-d
