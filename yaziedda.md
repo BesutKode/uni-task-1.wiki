@@ -33,3 +33,28 @@ Totals
 ```
 Other Information : Using [Dennis](https://github.com/willkg/dennis)
 
+***
+
+Github Project : [GNUSim8085](https://github.com/GNUSim8085/GNUSim8085) <br>
+Translatation Page : https://hosted.weblate.org/projects/gnusim8085/translations/ <br>
+Bug Description : endpunc: Different punctuation at the end<br>
+Command : `pofilter de.po -t endpunc`  <br>
+Output : <br>
+
+**2 Bug**
+
+```
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:1339
+msgid "1. How to use this simulator?"
+msgstr "1. Benutzung des Simulators"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:1352
+msgid "A short tutorial on writing assembly code!"
+msgstr "Eine kurze Einführung zur Programmierung in Assemblersprache"
+
+```
+Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+
