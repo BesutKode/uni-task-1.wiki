@@ -1,7 +1,7 @@
-Repo link : https://commons-app.github.io/
-Translation project page : https://hosted.weblate.org/projects/commons-app/
-Bug description : Syntax error (invalid variables)
-Command : dennis-cmd lint --errorsonly [PATH]\commons-app-strings-zh_hans.po
+Repo link : https://commons-app.github.io/  
+Translation project page : https://hosted.weblate.org/projects/commons-app/  
+Bug description : Syntax error (invalid variables)  
+Command : dennis-cmd lint --errorsonly [PATH]\commons-app-strings-zh_hans.po    
 
 Output :
 ```
