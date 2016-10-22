@@ -176,6 +176,42 @@ msgstr "Dukungan"
 #~ msgid "Unlimited translation projects"
 #~ msgstr "Konteks terjemahan"
 [###########################################] 100%
-
 </pre>
+Other Information: Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html) from [translate-toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html) with untranslated and unchanged filters excluded.
+
+***
+
+Github Repository : [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
+Translation Project Page : [https://hosted.weblate.org/projects/wincompose/master/](https://hosted.weblate.org/projects/wincompose/master/) <br/>
+Bug Description : Fuzzy, Wrong punctuation<br/>
+Command I Used : ``pofilter --excludefilter=unchanged --excludefilter=untranslated src/po/id.po`` <br/>
+Output: <br/>
+<pre>
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: Sam Hocevar <sam@hocevar.net>\n"
+"POT-Creation-Date: 2015-03-23 15:27+0100\n"
+"PO-Revision-Date: 2014-06-17 03:33+0200\n"
+"Last-Translator: Rudy Tantono <rudzlong@gmail.com>\n"
+"Language-Team: Indonesian "
+"<https://hosted.weblate.org/projects/wincompose/master/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 1.10-dev\n"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) brackets: Missing '(', ')'
+#: i18n/Text.resx:376 ID:Milliseconds
+#, fuzzy
+msgid "(milliseconds)"
+msgstr "500 milidetik"
+[###########################################] 100%
+</pre>
+
 Other Information: Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html) from [translate-toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html) with untranslated and unchanged filters excluded.
