@@ -1,6 +1,6 @@
 # Task 1
 find 20+ bug translation
-## Freeplan
+## Freeplane
 Github Repository : [Freeplan](github.com/freeplane/freeplane).
 
 Translation Project Page : [https://hosted.weblate.org/projects/freeplane/translation/](https://hosted.weblate.org/projects/freeplane/translation/)
