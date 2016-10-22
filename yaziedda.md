@@ -35,8 +35,6 @@ Other Information : Using [Dennis](https://github.com/willkg/dennis)
 
 ***
 
-Github Project : [GNUSim8085](https://github.com/GNUSim8085/GNUSim8085) <br>
-Translatation Page : https://hosted.weblate.org/projects/gnusim8085/translations/ <br>
 Bug Description : endpunc: Different punctuation at the end<br>
 Command : `pofilter de.po -t endpunc`  <br>
 Output : <br>
@@ -55,12 +53,9 @@ msgid "A short tutorial on writing assembly code!"
 msgstr "Eine kurze Einführung zur Programmierung in Assemblersprache"
 
 ```
-Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
 ***
 
-Github Project : [GNUSim8085](https://github.com/GNUSim8085/GNUSim8085) <br>
-Translatation Page : https://hosted.weblate.org/projects/gnusim8085/translations/ <br>
 Bug Description : endpunc: Different punctuation at the end<br>
 Command : `pofilter it.po -t endpunc`  <br>
 Output : <br>
@@ -89,6 +84,23 @@ msgstr "1. Come usare questo simulatore"
 #: src/interface.c:1291
 msgid "2. Open an existing assembly program."
 msgstr "2.Apri un programma assembly esistente"
+
+```
+
+***
+
+Bug Description : endpunc: Different punctuation at the end<br>
+Command : `pofilter ru.po -t endpunc`  <br>
+Output : <br>
+
+**1 Bug**
+
+```
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:1291
+msgid "2. Open an existing assembly program."
+msgstr "2. Открыть существующую программу"
+
 
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
