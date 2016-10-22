@@ -4,6 +4,7 @@
 * gammu by @arrizalamin
 * django by @arsfiqball
 * tox by @bakicot
+* Mintetest by @bekicot
 * andors-trail by @berviantoleo
 * icewm by @berviantoleo
 * openSUSe by @berviantoleo
