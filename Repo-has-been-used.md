@@ -29,4 +29,3 @@
 * Indent by @briyansitinjak
 * Commons-App by scotter96
 * Freeplane by @erkajp
-* libgammu by @kinto-d
