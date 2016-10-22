@@ -26,3 +26,4 @@
 * ukolovnik by @zulfikar
 * godot by @sanakdam
 * Scarry On Lin{e|ux}³ by @galangprakarsa
+* Bauble by @mhaqiyusuf
