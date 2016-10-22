@@ -1,4 +1,5 @@
 Counter : 1
+
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
@@ -20,6 +21,7 @@ Other Information : Using [languagetool.org](https://languagetool.org/) Public A
 ---
 
 Counter : 2
+
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
