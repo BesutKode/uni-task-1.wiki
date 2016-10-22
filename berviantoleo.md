@@ -106,7 +106,7 @@ Other Information:
 
 ***
 
-Bug : 23
+Bug : 3
 
 Github Repository : [openSUSE/kiwi](https://github.com/openSUSE/kiwi)
 
@@ -174,7 +174,7 @@ Other Information:
 
 ***
 
-Bug : 3
+Bug : 23
 
 Github Repository : [bbidulock/icewm](https://github.com/bbidulock/icewm)
 
