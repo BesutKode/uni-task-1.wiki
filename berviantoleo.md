@@ -106,6 +106,73 @@ Other Information:
 
 ***
 
+Bug : 3
+
+Github Repository : [openSUSE/kiwi](https://github.com/openSUSE/kiwi)
+
+Transalation Project Page : [https://l10n.opensuse.org/projects/kiwi/master/](https://l10n.opensuse.org/projects/kiwi/master/)
+
+Bug Description : End punc and missing variable
+
+Command I Used : 
+```bash
+pofilter kiwi.po --excludefilter=untranslated
+```
+
+Output : 
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: @PACKAGE@\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2006-05-15 15:07+0200\n"
+"PO-Revision-Date: 2002-10-08 13:38+0200\n"
+"Last-Translator: I Made Wiryana <made@nakula.rvs.uni-bielefeld.de>\n"
+"Language-Team: Indonesian <i18n@suse.de>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Translate Toolkit 1.10.0\n"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Installation..."
+msgstr "Instalasi"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Loading %1"
+msgstr "Kesalahan memuatkan %1"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Select disk for installation:"
+msgstr "Instalasi Hard Disk"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) numbers: Different numbers
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+# (pofilter) printf: Missing printf variable: %1
+#, fuzzy
+msgid "Select %1 partition for installation:"
+msgstr "Instalasi Hard Disk"
+
+```
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Checking ID translation
 
 
+***
 
+
+ 
