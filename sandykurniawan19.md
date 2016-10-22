@@ -1,9 +1,11 @@
+##LIST BUG
+
 Counter : 1
 
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js appstream-master-ca.po ca`  
+Command I Used : `node index.js appstream-translation-ca.po ca`  
 Output :  
 ```
 Found 4 bugs in ca.po :
@@ -25,7 +27,7 @@ Counter : 2
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js appstream-master-de.po de`  
+Command I Used : `node index.js appstream-translation-de.po de`  
 Output :  
 ```
 Found 4 bugs in de.po :
@@ -38,6 +40,36 @@ Sie erhalten Informationen zu Optionen für einen Unterbefehl, indem Sie »--hel
 app;anwendung;paket;programm;programme;suite;werkzeug
  - This sentence does not start with an uppercase letter
 ```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
+
+---
+
+Github Repository : [tristanheaven/gtkhash
+](https://github.com/tristanheaven/gtkhash)  
+Translation Project Page : [https://hosted.weblate.org/projects/gtkhash/translations/](https://hosted.weblate.org/projects/gtkhash/translations/)  
+Bug Description : Grammatical problem  
+Command I Used : `node index.js gtkhash-translation-it.po it`  
+Output :  
+```
+Found 5 bugs in it.po :
+Un'utility GTK+ per calcolare i digest (impronte) di messaggi o checksum.
+ - Did you mean "I"?
+ - Did you mean "I"?
+ - Did you mean "I"?
+ - Did you mean "I"?
+meo bogliolo https://launchpad.net/~meo
+ - This sentence does not start with an uppercase letter
+Seleziona i files
+ - The pronoun 'i' must be used with a non-third-person form of a verb: "file"
+Non e' un file regolare
+ - Unpaired symbol: ''' seems to be missing
+Errore aggiungendo "%s":
+%s
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
