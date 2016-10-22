@@ -24,3 +24,4 @@
 * unknown-horizons by @zulfikar
 * hangoutsbot-locales by @zulfikar
 * ukolovnik by @zulfikar
+* godot by @sanakdam
