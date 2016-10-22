@@ -43,6 +43,7 @@ app;anwendung;paket;programm;programme;suite;werkzeug
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
+Counter : 3
 
 Github Repository : [tristanheaven/gtkhash
 ](https://github.com/tristanheaven/gtkhash)  
@@ -69,7 +70,44 @@ Errore aggiungendo "%s":
  - Use a smart closing quote here: "”".
  - Use a smart opening quote here: "“".
  - Use a smart closing quote here: "”".
+```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
+---
+
+Counter : 4
+
+Github Repository : [tristanheaven/gtkhash
+](https://github.com/tristanheaven/gtkhash)  
+Translation Project Page : [https://hosted.weblate.org/projects/gtkhash/translations/](https://hosted.weblate.org/projects/gtkhash/translations/)  
+Bug Description : Grammatical problem  
+Command I Used : `node index.js gtkhash-translation-es.po`  
+Output :  
+
+```
+Found 7 bugs in es.po :
+Se ha producido un error al añadir "%s":
+%s
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+queda %u minuto
+ - This sentence does not start with an uppercase letter
+queda %u segundo
+ - This sentence does not start with an uppercase letter
+Añade resúmenes de mensaje o sumas de verificación a las propiedades de archivo.
+ - Don't use indefinite articles with plural words. Did you mean "a la" or simply "las"?
+Error al añadir "%s":
+%s
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+Error en la lectura "%s"
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+Error en la lectura "%s":
+%s
+ - Use a smart opening quote here: "“".
+ - Use a smart closing quote here: "”".
+```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
