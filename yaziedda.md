@@ -103,6 +103,112 @@ msgstr "2. Открыть существующую программу"
 
 
 ```
+
+
+***
+
+Bug Description : brackets: Checks that the number of brackets in both strings match.<br>
+Command : `pofilter ast.po -t brackets`  <br>
+Output : <br>
+
+**2 Bug**
+
+```
+# (pofilter) brackets: Missing '(', ')'
+#: src/callbacks.c:630 src/callbacks.c:648
+#, fuzzy
+msgid "Enter a valid number within range (0-65535 or 0h-FFFFh)"
+msgstr "Escriba un númberu válidu nel rangu"
+
+# (pofilter) brackets: Missing '(', ')'
+#: src/callbacks.c:669 src/callbacks.c:687
+#, fuzzy
+msgid "Enter a valid number within range (0-255 / 0h-00FFh)"
+msgstr "Escriba un númberu válidu nel rangu"
+
+
+```
+
+***
+
+Bug Description : brackets: Checks that the number of brackets in both strings match.<br>
+Command : `pofilter eo.po -t brackets`  <br>
+Output : <br>
+
+**2 Bug**
+
+```
+# (pofilter) brackets: Missing '(', ')'
+#: src/callbacks.c:630 src/callbacks.c:648
+#, fuzzy
+msgid "Enter a valid number within range (0-65535 or 0h-FFFFh)"
+msgstr "Tajpu valida numero ene de intervalo"
+
+# (pofilter) brackets: Missing '(', ')'
+#: src/callbacks.c:669 src/callbacks.c:687
+#, fuzzy
+msgid "Enter a valid number within range (0-255 / 0h-00FFh)"
+msgstr "Tajpu valida numero ene de intervalo"
+
+```
+
+***
+
+Bug Description : acronyms: Checks that acronyms that appear are unchanged.<br>
+Command : `pofilter fr.po -t acronyms`  <br>
+Output : <br>
+
+**1 Bug**
+
+```
+# (pofilter) acronyms: Consider not translating acronyms: POP, PUSH
+#: src/gui-list-stack.c:131
+msgid ""
+"More number of POP are executed than PUSH. Stop the execution and check the "
+"logic of your program"
+msgstr ""
+"Plus de nombre de dépilement sont exécutés que d'empilement. Arrêtez "
+"l'exécution et vérifiez la logique de votre programme"
+
+```
+***
+
+Bug Description : doublespacing: Checks for bad double-spaces by comparing to original.<br>
+Command : `pofilter ast.po -t doublespacing`  <br>
+Output : <br>
+
+**1 Bug**
+
+```
+# (pofilter) doublespacing: Different use of double spaces
+#: src/interface.c:774
+msgid "Enter the program address.  End with a 'h' if it is a hex address."
+msgstr ""
+"Escriba la direición del programa. Finar con «h» si ye una direición "
+"hexadecimal."
+
+```
+
+***
+
+Bug Description : puncspacing: Checks for bad spacing after punctuation.<br>
+Command : `pofilter de.po -t puncspacing`  <br>
+Output : <br>
+
+**1 Bug**
+
+```
+# (pofilter) puncspacing: Different spacing around punctuation
+#: src/asm-listing.c:245
+msgid ""
+";Assembler Listing (Do Not assemble)\n"
+"\n"
+msgstr ""
+"; Assembler Listing (Nicht assemblieren)\n"
+"\n"
+
+```
+
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
 
