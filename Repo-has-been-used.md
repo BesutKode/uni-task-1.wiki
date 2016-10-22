@@ -29,3 +29,4 @@
 * Indent by @briyansitinjak
 * Commons-App by scotter96
 * Freeplane by @erkajp
+* Openbmap by @alunux
