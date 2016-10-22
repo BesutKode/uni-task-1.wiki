@@ -1,14 +1,14 @@
 # TASK_1
 * repo selected : wammu, libgammu
 * bug found : 6 
-* bug resolve : 0 
+* bug resolve : 1 
 
 # wammu
 * link repo : github.com/gammu/wammu  
 * weblate link : https://hosted.weblate.org/projects/gammu/wammu
 
    
-### command :
+### 1st command :
 `$ dennis-cmd lint --errorsonly wammu-master/locale/ --rules E201`  
 
 **working on :** ~/wammu-master/locale/pt_BR/wammu.po 
@@ -26,8 +26,7 @@ E201: invalid variables: %s
 * **notes :** There was no variable formatter (%$) in msgid
 
 * **misc :** 
-1st Bug [Weblate Resolve](https://hosted.weblate.org/translate/gammu/wammu/pt_BR/?checksum=4f91f5d529b454374fa766da447b3a1f) :+1:
-2nd Bug [NOT RESOLVE]() :-1:
+1st bug [Weblate Resolve](https://hosted.weblate.org/translate/gammu/wammu/pt_BR/?checksum=4f91f5d529b454374fa766da447b3a1f) :+1:, 2nd bug [NOT RESOLVE]() :-1:
 
 **working on :** ~/wammu-master/locale/es/wammu.po
 ```
@@ -47,7 +46,7 @@ E201: invalid variables: %d
 3602:msgstr "%d entradas de contactos de teléfono"
 ```
 * **notes :** "value" variable changed to valor (translated to spain) + no variable formatter digit in id message in 2nd error  
-* **misc :** 3rd Bug [NOT RESOLVE]() :-1: 4th Bug [NOT RESOLVE]() :-1:
+* **misc :** 3rd bug [NOT RESOLVE]() :-1:, 4th bug [NOT RESOLVE]() :-1:
 
 
 **working on :** ~/wammu-master/locale/et/wammu.po
@@ -63,7 +62,7 @@ E201: invalid variables: %(muutuja)s
 2520:"vormindusmärke. Hetkel kasutatavad muutujad on: %s."
 ```
 * **notes :** 
-* **misc :** 5th Bug [NOT RESOLVE]() :-1:
+* **misc :** 5th bug [NOT RESOLVE]() :-1:
 
 
 
@@ -81,4 +80,4 @@ E201: invalid variables: %(τιμή)s
 2576:"χρησιμοποιήσετε %%(τιμή)s .  Προσωρινά διαθέσιμες τιμές είναι: %s."
 ```
 * **notes :** 
-* **misc :** 6th Bug [NOT RESOLVE]() :-1:
+* **misc :** 6th bug [NOT RESOLVE]() :-1:
