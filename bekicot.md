@@ -12,8 +12,8 @@ Any other information you believe is relevant.
 Repository https://hosted.weblate.org/translate/tox/website/id/
 
 ## Mintetest
-Githup Repository [https://github.com/minetest/minetest.git](https://github.com/minetest/minetest.git)
-Weblate Project https://hosted.weblate.org/projects/minetest/minetest/id/
+- Githup Repository [https://github.com/minetest/minetest.git](https://github.com/minetest/minetest.git)
+- Weblate Project https://hosted.weblate.org/projects/minetest/minetest/id/
 
 ### Bugs
 #### endpunc
@@ -34,8 +34,34 @@ msgstr "Gunakan Normalmaps"
 #~ msgstr "Memuat tekstur..."
 ```
 
-Status: Fixed Via Weblate :fire:
+- Status: Fixed Via Weblate :fire:
 
 https://hosted.weblate.org/translate/minetest/minetest/id/?q=Gunakan+Normalmaps&search=substring&source=on&target=on&type=all&ignored=False
+
+### acronyms
+>Checks whether accelerators are consistent between the two strings.
+
+```sh
+pofilter *.po -t acronyms
+```
+* Bugs with posible false positive, are removed
+
+```sh
+# (pofilter) acronyms: Consider not translating acronyms: GUI
+#: src/settings_translation_file.cpp
+msgid "GUI scaling"
+msgstr "Skala antarmuka"
+```
+Status: Fixed in weblate :fire:
+
+https://hosted.weblate.org/translate/minetest/minetest/id/?sid=be32c632-9827-11e6-a9ee-5254000d9bae&offset=1
+
+```sh
+# (pofilter) acronyms: Consider not translating acronyms: GUI
+#: src/settings_translation_file.cpp
+msgid "GUI scaling filter"
+msgstr "Filter skala antarmuka"
+```
+
 
 
