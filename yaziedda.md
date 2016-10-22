@@ -57,4 +57,41 @@ msgstr "Eine kurze Einführung zur Programmierung in Assemblersprache"
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
+***
+
+Github Project : [GNUSim8085](https://github.com/GNUSim8085/GNUSim8085) <br>
+Translatation Page : https://hosted.weblate.org/projects/gnusim8085/translations/ <br>
+Bug Description : endpunc: Different punctuation at the end<br>
+Command : `pofilter it.po -t endpunc`  <br>
+Output : <br>
+
+**4 Bug**
+
+```
+# (pofilter) endpunc: Different punctuation at the end
+#: src/callbacks.c:278
+msgid "Error executing program"
+msgstr "Errore nell'esecuzione."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:774
+msgid "Enter the program address.  End with a 'h' if it is a hex address."
+msgstr ""
+"Inserisci l'indirizzo del programma. Termina con una 'h' se e' un indirizzo "
+"esadecimale"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:1271
+msgid "1. How to use this simulator?"
+msgstr "1. Come usare questo simulatore"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/interface.c:1291
+msgid "2. Open an existing assembly program."
+msgstr "2.Apri un programma assembly esistente"
+
+```
+Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+
 
