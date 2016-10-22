@@ -5,7 +5,7 @@ Counter : 1
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js appstream-translation-ca.po ca`  
+Command I Used : `besutkode1 --lang ca appstream-translation-ca.po`  
 Output :  
 ```
 Found 4 bugs in ca.po :
@@ -27,7 +27,7 @@ Counter : 2
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js appstream-translation-de.po de`  
+Command I Used : `besutkode1 —lang de appstream-translation-de.po`  
 Output :  
 ```
 Found 4 bugs in de.po :
@@ -49,7 +49,7 @@ Github Repository : [tristanheaven/gtkhash
 ](https://github.com/tristanheaven/gtkhash)  
 Translation Project Page : [https://hosted.weblate.org/projects/gtkhash/translations/](https://hosted.weblate.org/projects/gtkhash/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js gtkhash-translation-it.po it`  
+Command I Used : `besutkode1 —lang it gtkhash-translation-it.po`  
 Output :  
 ```
 Found 5 bugs in it.po :
@@ -81,7 +81,7 @@ Github Repository : [tristanheaven/gtkhash
 ](https://github.com/tristanheaven/gtkhash)  
 Translation Project Page : [https://hosted.weblate.org/projects/gtkhash/translations/](https://hosted.weblate.org/projects/gtkhash/translations/)  
 Bug Description : Grammatical problem  
-Command I Used : `node index.js gtkhash-translation-es.po`  
+Command I Used : `besutkode1 —lang es gtkhash-translation-es.po`  
 Output :  
 
 ```
