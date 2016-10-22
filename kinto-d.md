@@ -1,6 +1,6 @@
 # TASK_1
 * repo selected : wammu, libgammu
-* bug found : 3 
+* bug found : 6 
 * bug resolve : 0 
 
 # wammu
