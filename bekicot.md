@@ -34,4 +34,8 @@ msgstr "Gunakan Normalmaps"
 #~ msgstr "Memuat tekstur..."
 ```
 
+Status: Fixed Via Weblate :fire:
+
+https://hosted.weblate.org/translate/minetest/minetest/id/?q=Gunakan+Normalmaps&search=substring&source=on&target=on&type=all&ignored=False
+
 
