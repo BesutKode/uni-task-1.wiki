@@ -101,10 +101,12 @@ msgstr "Raccourcis clavier "
 msgid "Change password"
 msgstr "Changer le mot de passe "
 ```
-
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+***
+
 Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
 
 Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
@@ -133,7 +135,7 @@ Other Information:
 
 Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
 
-Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
+Translation Project Page : https://hosted.weblate.org/projects/liberapay/
 
 Bug Description : Different numbers.
 
@@ -156,7 +158,7 @@ Other Information:
 
 Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
 
-Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
+Translation Project Page : https://hosted.weblate.org/projects/liberapay/
 
 Bug Description : Missing '{', '}'.
 
