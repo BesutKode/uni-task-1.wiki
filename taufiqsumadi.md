@@ -28,7 +28,7 @@ Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-
 
 Translation Project Page : 
 
-Bug Description : Different punctuation at the end.
+Bug Description : Different spacing around punctuation.
 
 Command : `pofilter -t puncspacing fr.po`
 
