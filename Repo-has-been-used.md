@@ -1,33 +1,196 @@
-* mypaint by @amdhamdani
-* terminix by @arrizalamin
-* copyq by @arrizalamin
-* gammu by @arrizalamin
-* django by @arsfiqball
-* tox by @bakicot
-* Mintetest by @bekicot
-* andors-trail by @berviantoleo
-* icewm by @berviantoleo
-* openSUSe by @berviantoleo
-* cakephp by @mechajunkers
-* SwitchyOmega by @mzaini30
-* libmypaint by @mzaini30
-* duplicati by @raga22
-* exaile by @riochr17
-* appstream by @sandykurniawan19
-* gtkhash by @sandykurniawan19
-* debian edu doc by @taufiqsumadi
-* debian handbook by @taufiqsumandi
-* e-maxx-eng by @turfaa
-* yast by @wisn
-* GNUSim8085 by @yaziedda
-* sonic pi by @zulfikar
-* unknown-horizons by @zulfikar
-* hangoutsbot-locales by @zulfikar
-* ukolovnik by @zulfikar
-* godot by @sanakdam
-* Scarry On Lin{e|ux}³ by @galangprakarsa
-* Indent by @briyansitinjak
-* Commons-App by scotter96
-* Freeplane by @erkajp
-* Openbmap by @alunux
-* wammu by @kinto-d
+###@alunux
+Github : https://github.com/wish7code/openbmap.git
+
+Translation project page : https://hosted.weblate.org/projects/openbmap/
+
+Github : https://github.com/wish7code/openbmap.git
+
+Translation project page : https://hosted.weblate.org/projects/openbmap/
+
+###@AmdHamdani
+Github : https://github.com/mypaint/mypaint
+
+Translation Project Page : https://hosted.weblate.org/projects/mypaint/
+
+###@arrizalamin
+Github : https://github.com/gnunn1/terminix
+
+Translation Project Page : https://hosted.weblate.org/projects/terminix/translations/
+
+Github : https://github.com/hluk/CopyQ
+
+Translation Project Page : https://hosted.weblate.org/projects/copyq/master/
+
+Github : https://github.com/gammu/gammu
+
+Translation Project Page : https://hosted.weblate.org/projects/gammu/gammu/
+
+###@Arsfiqball
+Github : WeblateOrg/website 
+
+Translation Project Page : https://hosted.weblate.org/projects/weblate/website/ 
+
+Github : WeblateOrg/website 
+
+Translation Project Page : https://hosted.weblate.org/projects/weblate/website/ 
+
+Github : SamHocevar/wincompose 
+
+Translation Project Page : https://hosted.weblate.org/projects/wincompose/master/ 
+
+###@bekicot
+Translation project page : https://hosted.weblate.org/translate/tox/website/id/
+
+Githup : https://github.com/minetest/minetest.git
+
+Translation project page :  https://hosted.weblate.org/projects/minetest/minetest/id/
+
+###@berviantoleo
+Github :  https://github.com/Zukero/andors-trail.git
+
+Transalation Project Page : https://hosted.weblate.org/projects/andors-trail/game-content/
+
+Github : https://github.com/bbidulock/icewm
+
+Transalation Project Page : https://l10n.opensuse.org/projects/icewm/
+
+Github : https://github.com/openSUSE/kiwi
+
+Transalation Project Page : https://l10n.opensuse.org/projects/kiwi/master/
+
+Github : https://github.com/bbidulock/icewm
+
+Transalation Project Page : https://l10n.opensuse.org/projects/icewm/
+
+###@chocochino
+Github : Weblate master
+
+Translation project page: https://hosted.weblate.org/projects/weblate/master/
+
+###@erkajp
+Github : Freeplan
+
+Translation Project Page : https://hosted.weblate.org/projects/freeplane/translation/
+
+###@kinto d
+Github : https://github.com/gammu/wammu
+
+Translation project page :  https://hosted.weblate.org/projects/gammu/wammu
+
+###@mechajunkers
+Github : https://github.com/cakephp/localized
+
+###@mzaini30
+Github : https://github.com/FelisCatus/SwitchyOmega
+
+Translation Project Page : https://hosted.weblate.org/projects/switchyomega/
+
+Github : https://github.com/mypaint/libmypaint
+
+Translation Project Page : https://hosted.weblate.org/engage/mypaint/
+
+###@raga22
+Github : https://github.com/duplicati/duplicati
+
+Translation Project Page : https://hosted.weblate.org/projects/duplicati/
+
+###@riochr17
+Github : Exaile
+
+Translation Project Page : https://hosted.weblate.org/projects/exaile/master/
+
+###@sandykurniawan19
+Github : https://github.com/ximion/appstream
+
+Translation Project Page : https://hosted.weblate.org/projects/appstream/translations/
+
+Github : https://github.com/tristanheaven/gtkhash 
+
+Translation Project Page : https://hosted.weblate.org/projects/gtkhash/translations/
+
+###@scotter96
+Github : https://commons-app.github.io/
+
+Translation project page : https://hosted.weblate.org/projects/commons-app/
+
+###@taufiqsumadi
+Github : Debian Edu Documentation
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-jessie/
+
+Github : Debian Edu Documentation
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-wheezy/
+
+Github : Debian Handbook
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-handbook/
+
+Github : Debian Handbook
+
+Translation Project Page : https://hosted.weblate.org/projects/debian-handbook/
+
+###@turfaa
+Github : https://github.com/e-maxx-eng/e-maxx-eng
+
+###@wisn
+GitHub : https://github.com/yast/yast-translations
+
+GitHub : https://github.com/yast/yast-sysconfig
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-sysconfig/
+
+GitHub : https://github.com/yast/yast-docker
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-docker/
+
+GitHub : https://github.com/yast/yast-yast2
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-base/
+
+GitHub : https://github.com/yast/yast-bootloader
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-bootloader/
+
+GitHub : https://github.com/yast/yast-network
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-network/
+
+GitHub : https://github.com/yast/yast-scanner
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-scanner/
+
+GitHub : https://github.com/yast/yast-samba-server
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-samba-server/
+
+GitHub : https://github.com/yast/yast-tftp-server
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-tftp-server/
+
+###@yaziedda
+Github : GNUSim8085 
+
+Translatation project page : https://hosted.weblate.org/projects/gnusim8085/translations/ 
+
+###@Z-Fikar
+Github : https://github.com/samaaron/sonic-pi
+
+Translatation project page : https://hosted.weblate.org/projects/sonic-pi/tutorial/
+
+Github : https://github.com/unknown-horizons/unknown-horizons
+
+Translatation project page : https://hosted.weblate.org/projects/uh/uh/
+
+Github : https://github.com/hangoutsbot/hangoutsbot-locales
+
+Translatation project page : https://hosted.weblate.org/projects/hangoutsbot/hangups/
+
+Github : https://github.com/nijel/ukolovnik
+
+Translatation project page : https://hosted.weblate.org/projects/ukolovnik/master/
+
+###@prasastoadi
+Github : https://github.com/tomchristie/django-rest-framework
+
+Github : https://github.com/divio/django-cms
