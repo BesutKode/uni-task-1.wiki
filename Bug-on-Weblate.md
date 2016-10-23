@@ -4,7 +4,7 @@ Bug Description : bad format character, missing variables, invalid variable, mis
 Command : `dennis-cmd lint --errorsonly [PATH]/noosfero-master/po`
 
 output : 
-`
+```
 dennis version 0.7
 >>> Working on: [PATH]\noosfero-master\po\de\noosfero.po
 E104: bad format character: %
@@ -273,4 +273,4 @@ Errors  Filename
      2  po (noosfero.po)
      1  po (noosfero-doc.po)
 
-`
+```
