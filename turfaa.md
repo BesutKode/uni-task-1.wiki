@@ -1,5 +1,9 @@
 ## Tool
-The `langTool` script is shared at [https://github.com/turfaa/languagetool](https://github.com/turfaa/languagetool).
+### langTool
+The `langTool` code is shared at [https://github.com/turfaa/languagetool](https://github.com/turfaa/languagetool).
+
+### Indonesian Kata Baku Checker
+This is my proposed code for "Find one more bug" task. It checks a file from containing some common Indonesial unformal spelling (bahasa Indonesia: tidak baku). The code is shared at [https://github.com/turfaa/IndonesianKataBakuChecker](https://github.com/turfaa/IndonesianKataBakuChecker).
 
 ## List of Bugs
 Counter : 1  
@@ -7355,3 +7359,75 @@ Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
 Additional Info : Pull Request Sent
+
+***
+
+Counter : 29  
+Github URL : [https://github.com/MuzTank/fbctf](https://github.com/MuzTank/fbctf)  
+Translation project page : Github Only  
+Bug Description : Kata Tidak Baku (`silahkan` should be `silakan`, `aktifitas` should be `aktivitas`, and `karir` should be `karier`)    
+Command : `bakuCheck lang_id.php`  
+Output :
+```
+Checker       : Kata Baku Checker
+Line          : 48
+Original text :   'Attacking Scoreboard' =>
+Message       : The correct word for 'rebo' is 'rabu'
+
+Checker       : Kata Baku Checker
+Line          : 71
+Original text : ... peraturan lainnya, silahkan bertanya pada penye...
+Message       : The correct word for 'silahkan' is 'silakan'
+
+Checker       : Kata Baku Checker
+Line          : 103
+Original text :     'Silahkan login disini. Jika ...
+Message       : The correct word for 'silahkan' is 'silakan'
+
+Checker       : Kata Baku Checker
+Line          : 137
+Original text :   'Scoreboard' =>
+Message       : The correct word for 'rebo' is 'rabu'
+
+Checker       : Kata Baku Checker
+Line          : 154
+Original text :     'Aktifitas',
+Message       : The correct word for 'aktifitas' is 'aktivitas'
+
+Checker       : Kata Baku Checker
+Line          : 517
+Original text :   'Extracting' =>
+Message       : The correct word for 'extra' is 'ekstra'
+
+Checker       : Kata Baku Checker
+Line          : 543
+Original text : ... and progressive scoreboard will start' =>
+Message       : The correct word for 'rebo' is 'rabu'
+
+Checker       : Kata Baku Checker
+Line          : 554
+Original text :     'Semua perubahan telah berhasil di...
+Message       : The correct word for 'rubah' is 'ubah'
+
+Checker       : Kata Baku Checker
+Line          : 562
+Original text : ...embatalkan? Semua perubahan yang terjadi tida...
+Message       : The correct word for 'rubah' is 'ubah'
+
+Checker       : Kata Baku Checker
+Line          : 589
+Original text :   'scoreboard_' =>
+Message       : The correct word for 'rebo' is 'rabu'
+
+Checker       : Kata Baku Checker
+Line          : 622
+Original text : .... Jangan sampai kehabisan waktu.',
+Message       : The correct word for 'bis' is 'bus'
+
+Checker       : Kata Baku Checker
+Line          : 644
+Original text : ... Pendaftaran, Blog, Karir, dan lainnya.',
+Message       : The correct word for 'karir' is 'karier'
+```
+Additional Info : Pull Request Sent  
+This translation is not yet merged in the [main repository](https://github.com/facebook/fbctf), so I proposed the pull request to the Indonesian translation maker.
