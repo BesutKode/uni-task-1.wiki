@@ -1,6 +1,6 @@
 Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
 
-Translation Project Page : 
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
 
 Bug Description : Different numbers.
 
@@ -26,7 +26,7 @@ Other Information:
 
 Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
 
-Translation Project Page : 
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
 
 Bug Description : Different spacing around punctuation.
 
@@ -54,7 +54,7 @@ Other Information:
 
 Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
 
-Translation Project Page : 
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
 
 Bug Description : Different whitespace at the end.
 
@@ -100,6 +100,77 @@ msgstr "Raccourcis clavier "
 #: TwoFactorAuth/widgets/change_password.py:27
 msgid "Change password"
 msgstr "Changer le mot de passe "
+```
+
+Other Information:
+
+* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
+
+Bug Description : Different numbers.
+
+Command : `pofilter -t numbers fr.po`
+
+Output:
+
+```
+# (pofilter) numbers: Different numbers
+#: data/about.ui:15
+msgid ""
+"This program comes with absolutely no warranty. See the <a "
+"href=\"http://www.gnu.org/licenses/gpl-3.0.html\">GNU General Public "
+"License, version 3 or later</a> for details."
+msgstr "Ce programme est fourni sans aucune garantie. Pour plus de détails, visitez  <a href=\"http://www.gnu.org/licenses/gpl-3.0.html\">Licence publique générale limitée GNU, version 2.1 ou ultérieure.</a> "
+```
+
+Other Information:
+
+* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+***
+
+Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
+
+Bug Description : Different numbers.
+
+Command : `pofilter -t numbers de.po`
+
+Output:
+
+```
+# (pofilter) numbers: Different numbers
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "Dein Versprechen jede Woche {0} an {1} zu spenden wird jetzt da {1} Liberapay beigetreten ist verwirklicht. Huzzah!"
+```
+
+Other Information:
+
+* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+***
+
+Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
+
+Bug Description : Missing '{', '}'.
+
+Command : `pofilter -t brackets es.po`
+
+Output:
+
+```
+# (pofilter) brackets: Missing '{', '}'
+#, python-brace-format
+msgid "with {n} other"
+msgid_plural "with {n} others"
+msgstr[0] "con otro"
+msgstr[1] "con {n} más"
 ```
 
 Other Information:
