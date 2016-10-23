@@ -1,6 +1,9 @@
 Github : **[https://gitlab.com/noosfero/noosfero/tree/master](https://gitlab.com/noosfero/noosfero/tree/master)**
-Translation project page : https://hosted.weblate.org/projects/noosfero/
+
+Translation project page : [https://hosted.weblate.org/projects/noosfero/](https://hosted.weblate.org/projects/noosfero/)
+ 
 Bug Description : bad format character, missing variables, invalid variable, missing left curly-brace
+
 Command : `dennis-cmd lint --errorsonly [PATH]/noosfero-master/po`
 
 output : 
