@@ -194,3 +194,8 @@ Translatation project page : https://hosted.weblate.org/projects/ukolovnik/maste
 Github : https://github.com/tomchristie/django-rest-framework
 
 Github : https://github.com/divio/django-cms
+
+###@setyawanfa
+Git: [https://gitlab.com/noosfero/noosfero/tree/master](https://gitlab.com/noosfero/noosfero/tree/master)
+
+Translation Project Page : [https://hosted.weblate.org/projects/noosfero/](https://hosted.weblate.org/projects/noosfero/)
