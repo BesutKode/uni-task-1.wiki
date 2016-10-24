@@ -2,7 +2,7 @@
 
 Github Repository : https://github.com/GNUtn/eventoL.git
 
-Translation Project Page : https://hosted.weblate.org/projects/eventol/
+Translation Project Page : https://hosted.weblate.org/projects/eventol/django/es/
 
 Bug Description : Different punctuation at the end
 
@@ -262,3 +262,103 @@ W302: translated string is same as source string
 Total bugs : 2
 
 status : Fixed all using weblate
+
+
+
+
+== Binary App
+
+Github Repository : https://github.com/binary-com/binary-next-gen.git
+
+Translation Project Page : https://hosted.weblate.org/projects/binary-app/next-gen-app/id/
+
+Bug Description : Marked as Fuzzy translations 
+
+Command I Used : pofilter -t isfuzzy binary-app-next-gen-app-id.po
+
+Output : 
+
+----
+"Project-Id-Version: I 18N\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2016-08-05 03:59+0000\n"
+"Last-Translator: Putri Kumala <putri@regentmarkets.com>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/binary-app"
+"/next-gen-app/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2.8-dev\n"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Lock Cashier"
+msgstr "Membuka Kasir"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Time out until date"
+msgstr "Berhenti hingga"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Time out until time"
+msgstr "Berhenti hingga"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Light Theme"
+msgstr "Terang"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Dark Theme"
+msgstr "Warna Tema"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Settings updated"
+msgstr "Pengaturan"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Address updated"
+msgstr "Alamat"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Barrier must not be empty"
+msgstr "Kota tidak boleh kosong"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Lower than"
+msgstr "Lower"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Higher than"
+msgstr "Higher"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "High barrier"
+msgstr "Higher"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Low barrier"
+msgstr "Batasan"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#, fuzzy
+msgid "Touch spot"
+msgstr "Touches"
+[###########################################] 100%
+----
+Total bugs : 13
+
+Status : Fixed all using weblate
