@@ -207,3 +207,7 @@ Github: [https://github.com/openSUSE/release-notes-openSUSE](https://github.com/
 Github: [https://github.com/Etuldan/spaRSS](https://github.com/Etuldan/spaRSS)
 
 Github: [https://github.com/suokko/BridgeClock](https://github.com/suokko/BridgeClock)
+
+Github: [https://github.com/raatmarien/red-moon](https://github.com/raatmarien/red-moon)
+
+Github: [https://github.com/necrose99/qt4-fsarchiver](https://github.com/necrose99/qt4-fsarchiver)
