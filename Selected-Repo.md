@@ -17,9 +17,9 @@ Github : https://github.com/gnunn1/terminix
 
 Translation Project Page : https://hosted.weblate.org/projects/terminix/translations/
 
-Github : https://github.com/hluk/CopyQ
+Github : https://github.com/necrose99/qt4-fsarchiver
 
-Translation Project Page : https://hosted.weblate.org/projects/copyq/master/
+Translation Project Page : https://hosted.weblate.org/projects/qt4-fsarchiver/master/
 
 Github : https://github.com/gammu/gammu
 
