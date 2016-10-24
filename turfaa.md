@@ -7363,6 +7363,158 @@ Additional Info : Pull Request Sent
 ***
 
 Counter : 29  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`woking` should be `working`)  
+Command : `langTool check en-US sieve-of-eratosthenes.md`  
+Output :
+```
+...
+Possible spelling mistake found
+Replacements :
+[{'value': 'working'}, {'value': 'waking'}, {'value': 'joking'}, {'value': 'poking'}, {'value': 'wooing'}, {'value': 'coking'}, {'value': 'wowing'}, {'value': 'yoking'}, {'value': 'toking'}, {'value': 'OKing'}, {'value': 'hoking'}]
+Context :
+{'length': 6, 'offset': 43, 'text': '...rs, except , are composite, we can stop woking on even numbers at all. Instead, we nee...'}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 30  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`any more` should be `anymore`)  
+Command : `langTool check en-US sieve-of-eratosthenes.md`  
+Output :
+```
+...
+Did you mean "anymore"?
+Replacements :
+[{'value': 'anymore'}]
+Context :
+{'length': 8, 'offset': 43, 'text': '... we cannot allocate bytes of the memory any more. In this case we will trade saving memo...'}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 31  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`exponention` should be `exponentiation`)  
+Command : `langTool check en-US module-inverse.md`  
+Output :
+```
+...
+Possible spelling mistake found
+Replacements :
+[{'value': 'exponent ion'}]
+Context :
+{'offset': 43, 'text': '...inding the Modular Inverse using Binary exponention Another method for finding modular inve...', 'length': 11}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 32  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`infinte` should be `infinite`)  
+Command : `langTool check en-US linear-diophantine-equation.md`  
+Output :
+```
+...
+Possible spelling mistake found
+Replacements :
+[{'value': 'infinite'}]
+Context :
+{'text': '...ctions on the solutions, there would be infinte number of them. So in this section, we ...', 'length': 7, 'offset': 43}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 33  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`algorithms` should be `algorithm`)  
+Command : `langTool check en-US linear-diophantine-equation.md`  
+Output :
+```
+...
+Possible spelling mistake found
+Replacements :
+[{'value': 'infinite'}]
+Context :
+{'text': '...ctions on the solutions, there would be infinte number of them. So in this section, we ...', 'length': 7, 'offset': 43}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 34  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`refered` should be `referred`)  
+Command : `langTool check en-US chinese-remainder-theorem.md`  
+Output :
+```
+...
+Possible spelling mistake. Did you mean "referred", the past tense form of the verb 'refer'?
+Replacements :
+[{'value': 'referred'}, {'value': 'regard'}, {'value': 'referee'}, {'value': 'reward'}, {'value': 'revered'}, {'value': 'refereed'}, {'value': 'retard'}, {'value': 'reheard'}, {'value': 'refer ed'}]
+Context :
+{'offset': 43, 'text': '... The Chinese Remainder Theorem (will be refered to as CRT in the rest of this article),...', 'length': 7}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 35  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Grammar Error (`from smallest` should be `from the smallest`)  
+Command : `langTool check en-US binary-exp.md`  
+Output :
+```
+...
+A determiner is probably missing here: "from the smallest".
+Replacements :
+[{'value': 'from the smallest'}]
+Context :
+{'length': 13, 'text': '...his approach builds the result starting from smallest degrees of a. If we use recursion inste...', 'offset': 43}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 36  
+Github URL : [https://github.com/e-maxx-eng/e-maxx-eng](https://github.com/e-maxx-eng/e-maxx-eng)  
+Translation project page : Github Only  
+Bug Description : Spelling Error (`from largest` should be `from the largest`)  
+Command : `langTool check en-US binary-exp.md`  
+Output :
+```
+...
+A determiner is probably missing here: "from the largest".
+Replacements :
+[{'value': 'from the largest'}]
+Context :
+{'length': 12, 'text': '...n work in "inverse" direction, starting from largest degrees and dividing b in two at each s...', 'offset': 43}
+...
+```
+Additional Info : Pull Request Sent  
+
+***
+
+Counter : 37, 38, 39  
 Github URL : [https://github.com/MuzTank/fbctf](https://github.com/MuzTank/fbctf)  
 Translation project page : Github Only  
 Bug Description : Kata Tidak Baku (`silahkan` should be `silakan`, `aktifitas` should be `aktivitas`, and `karir` should be `karier`)    
