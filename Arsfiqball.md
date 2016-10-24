@@ -3,7 +3,7 @@ Translation Project Page : [https://hosted.weblate.org/projects/weblate/website/
 Bug Description : Incomplete Translation (fuzzy, need suggestion), Capitalization problem<br/>
 Command I Used : ``pofilter --excludefilter=untranslated --excludefilter=unchanged locale/id/LC_MESSAGES/django.po`` <br/>
 Output: <br/>
-<pre>
+```bash
 processing 1 files...
 msgid ""
 msgstr ""
@@ -176,7 +176,7 @@ msgstr "Dukungan"
 #~ msgid "Unlimited translation projects"
 #~ msgstr "Konteks terjemahan"
 [###########################################] 100%
-</pre>
+```
 Other Information: Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html) from [translate-toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html) with untranslated and unchanged filters excluded.
 
 ***
@@ -186,7 +186,7 @@ Translation Project Page : [https://hosted.weblate.org/projects/weblate/website/
 Bug Description : Incomplete Translation (fuzzy, need suggestion), Capitalization problem, Punctuation, XML problem<br/>
 Command I Used : ``pofilter --excludefilter=unchanged --excludefilter=untranslated locale/en_GB/LC_MESSAGES/django.po`` <br/>
 Output: <br/>
-<pre>
+```bash
 processing 1 files...
 msgid ""
 msgstr ""
@@ -506,8 +506,7 @@ msgstr "Support"
 #~ "you want Weblate to automatically push changes as well, add Weblate user "
 #~ "to contributors and let us know you want to use this option."
 [###########################################] 100%
-
-</pre>
+```
 Other Information: Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html) from [translate-toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html) with untranslated and unchanged filters excluded.
 
 ***
@@ -517,7 +516,7 @@ Translation Project Page : [https://hosted.weblate.org/projects/wincompose/maste
 Bug Description : Fuzzy, Punctuation<br/>
 Command I Used : ``pofilter --excludefilter=unchanged --excludefilter=untranslated src/po/id.po`` <br/>
 Output: <br/>
-<pre>
+```bash
 processing 1 files...
 msgid ""
 msgstr ""
@@ -543,6 +542,6 @@ msgstr ""
 msgid "(milliseconds)"
 msgstr "500 milidetik"
 [###########################################] 100%
-</pre>
+```
 
 Other Information: Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html) from [translate-toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html) with untranslated and unchanged filters excluded.
