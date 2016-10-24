@@ -1,0 +1,177 @@
+== eventOL
+
+Github Repository : https://github.com/GNUtn/eventoL.git
+
+Translation Project Page : https://hosted.weblate.org/projects/eventol/
+
+Bug Description : Different punctuation at the end of the strings match
+
+Command I Used : pofilter -t endpunc django.po
+
+Output : 
+
+----
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-04-23 14:09+0000\n"
+"PO-Revision-Date: 2016-04-12 15:56+0000\n"
+"Last-Translator: Federico Gonzalez <federicogonzalez761@gmail.com>\n"
+"Language-Team: Spanish "
+"<https://hosted.weblate.org/projects/eventol/django/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.6-dev\n"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/forms.py:170
+msgid "i.e. Wath kind of PC are you bringing? Leave blank if doesn't apply"
+msgstr ""
+"ej. Qué clase de dispositivo llevas para instalar? Dejar en blanco si no "
+"aplica."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/models.py:125
+msgid "Is Installing"
+msgstr "Va a instalar?"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/models.py:358
+msgid ""
+"The talk couldn't be registered because the schedule not available (start "
+"time equals end time)"
+msgstr "Error: La hora de inicio es igual a la de fin."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/models.py:362
+msgid ""
+"The talk couldn't be registered because the schedule is not available (start "
+"time is after end time)"
+msgstr "Error: La hora de inicio es posterior a la de fin."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/account/profile.html:27
+msgid "Username:"
+msgstr "Nombre de Usuario"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/account/profile.html:28
+msgid "First Name:"
+msgstr "Nombre"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/account/profile.html:29
+msgid "Last Name:"
+msgstr "Apellido"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/account/profile.html:30
+msgid "Email:"
+msgstr "Correo Electrónico"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/activities/activities_home.html:257
+msgid "There isn't any activity yet."
+msgstr "Todavía no hay ninguna actividad"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/activities/talks/comments.html:65
+msgid "This comment is public"
+msgstr "Este comentario es público!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/base-main.html:73
+msgid "Submit your talk"
+msgstr "Proponé tu Actividad!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/reports/dashboard.html:51
+msgid "There aren't any enrolled attendees"
+msgstr "Todavía no hay ningún asistente inscripto."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/reports/dashboard.html:121
+msgid "There aren't any enrolled installers"
+msgstr "Todavía no hay ningún instalador inscripto."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/reports/dashboard.html:158
+msgid "There aren't any enrolled collaborators"
+msgstr "Todavía no hay ningún colaborador inscripto."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/reports/dashboard.html:188
+msgid "There aren't any activities or installations submitted"
+msgstr "Todavía no hay ninguna instalación o actividad cargada."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/reports/dashboard.html:243
+msgid "There aren't any submitted activities"
+msgstr "Todavía no hay ninguna actividad cargada."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/templates/socialaccount/authentication_error.html:8
+msgid "Social Network Login Failure"
+msgstr "Inicio de sesión con red social fallido."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:375
+msgid "The activity has been registered successfully"
+msgstr "La actividad se ha registrado exitosamente!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:520 manager/views.py:541
+msgid "The attendee has already been registered correctly."
+msgstr "El asistente se ha registrado exitosamente!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:613
+msgid "The attendee has registered for this event, use correct form"
+msgstr "El asistente ya está registrado para este evento."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:616
+msgid "Email already registered for this event"
+msgstr "Email ya registrado para este evento."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:804
+msgid "You are already registered for this event"
+msgstr "Ya estas registrado en este evento."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:852
+msgid "You have successfully registered to attend"
+msgstr "Te has registrado exitosamente para asistir!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:861
+msgid "You have successfully registered as an installer"
+msgstr "Te has registrado exitosamente como instalador!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:968
+msgid ""
+"The room hasn't been removed successfully because the room has confirmed "
+"activities."
+msgstr ""
+"La sala no se ha borrado exitosamente ya que posee actividades confirmadas"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:971
+msgid "The room has been removed successfully!"
+msgstr "La sala se ha borrado exitosamente"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: manager/views.py:995
+msgid "The room has been added successfully!"
+msgstr "La sala se ha agregado exitosamente"
+[###########################################] 100%
+
+----
+status : Fixed all using weblate
