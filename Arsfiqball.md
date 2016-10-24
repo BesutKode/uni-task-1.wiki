@@ -1,3 +1,6 @@
+Weblate activity: https://hosted.weblate.org/user/arsfiqball/
+
+***
 Github Repository : [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
 Translation Project Page : [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
 Bug Description : Incomplete Translation (fuzzy, need suggestion), Capitalization problem<br/>
