@@ -30,10 +30,6 @@ Github : WeblateOrg/website
 
 Translation Project Page : https://hosted.weblate.org/projects/weblate/website/ 
 
-Github : WeblateOrg/website 
-
-Translation Project Page : https://hosted.weblate.org/projects/weblate/website/ 
-
 Github : SamHocevar/wincompose 
 
 Translation Project Page : https://hosted.weblate.org/projects/wincompose/master/ 
