@@ -174,7 +174,10 @@ msgstr "La sala se ha agregado exitosamente"
 [###########################################] 100%
 
 ----
+Total bugs : 28
+
 status : Fixed all using weblate 
+
 
 
 
@@ -225,4 +228,37 @@ msgid "Your comment is awaiting moderation."
 msgstr "Komentar Anda menunggu persetujuan"
 [###########################################] 100%
 ----
+Total bugs : 4
+
 status : Manual Fixed
+
+
+
+
+== Gnome TwoFactorAuth
+
+Github Repository : https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git
+Repository branch
+
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth
+
+Bug Description : translated string is same as source string
+
+Command I Used : dennis-cmd lint gnome-twofactorauth-translation-id.po
+
+Output : 
+
+----
+W302: translated string is same as source string
+96:#: data/about.ui:20
+97:msgid "Github"
+98:msgstr "Github"
+
+W302: translated string is same as source string
+242:#: TwoFactorAuth/application.py:46
+243:msgid "TwoFactorAuth"
+244:msgstr "TwoFactorAuth"
+----
+Total bugs : 2
+
+status : Fixed all using weblate
