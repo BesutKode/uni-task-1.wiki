@@ -173,6 +173,11 @@ Github : GNUSim8085
 
 Translatation project page : https://hosted.weblate.org/projects/gnusim8085/translations/ 
 
+###@yogo-chen
+Github : https://github.com/haad/arandr
+
+Translation Files : https://github.com/haad/arandr/tree/master/data/po
+
 ###@Z-Fikar
 Github : https://github.com/samaaron/sonic-pi
 
