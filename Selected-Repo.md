@@ -204,3 +204,10 @@ Github : https://github.com/divio/django-cms
 Git: [https://gitlab.com/noosfero/noosfero/tree/master](https://gitlab.com/noosfero/noosfero/tree/master)
 
 Translation Project Page : [https://hosted.weblate.org/projects/noosfero/](https://hosted.weblate.org/projects/noosfero/)
+
+###@sanakdam
+Github: [https://github.com/openSUSE/release-notes-openSUSE](https://github.com/openSUSE/release-notes-openSUSE)
+
+Github: [https://github.com/Etuldan/spaRSS](https://github.com/Etuldan/spaRSS)
+
+Github: [https://github.com/suokko/BridgeClock](https://github.com/suokko/BridgeClock)
