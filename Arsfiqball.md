@@ -10,7 +10,7 @@
 
 # Find 20 bugs in translation project
 I found some translation bug in [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) and [WeblateOrg/website](https://github.com/WeblateOrg/website).
-Total, 19 bugs I accepted them as bugs.
+Total, 20 bugs I accepted them as bugs.
 
 ## wincompose/master (id)
 Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
@@ -53,7 +53,7 @@ Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincomp
 Translation Project Page: [https://hosted.weblate.org/projects/wincompose/master/](https://hosted.weblate.org/projects/wincompose/master/) <br/>
 Bug Description:<br/>
 - Pofilter found 7 bugs (Punctuation, Capitalization)
-- I accepted 2 bug.
+- I accepted 3 bug.
 
 Command I Used: ``pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion src/po/it.po`` <br/>
 Output: <br/>
