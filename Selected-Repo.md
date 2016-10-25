@@ -217,3 +217,7 @@ Github: [https://github.com/suokko/BridgeClock](https://github.com/suokko/Bridge
 Github: [https://github.com/raatmarien/red-moon](https://github.com/raatmarien/red-moon)
 
 Github: [https://github.com/necrose99/qt4-fsarchiver](https://github.com/necrose99/qt4-fsarchiver)
+
+Github : [osmandapp/Osmand](https://github.com/osmandapp/Osmand)
+
+Translatation project page : [https://hosted.weblate.org/projects/osmand/](https://hosted.weblate.org/projects/osmand/)
