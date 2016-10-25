@@ -1917,7 +1917,7 @@ Replacements :
 Context :
 {'text': "...ry does not allow precalculation of all Pascal's triangle, or when you need to do calcul...", 'length': 8, 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -2462,7 +2462,7 @@ Replacements :
 Context :
 {'text': "...ry does not allow precalculation of all Pascal's triangle, or when you need to do calcul...", 'length': 8, 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -2607,7 +2607,7 @@ Replacements :
 Context :
 {'text': '...ef - PANSTACK Spoj - Skyline UVA - Safe Salutions Codeforces - How many trees? SPOJ - FUN...', 'length': 9, 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -2752,7 +2752,7 @@ Replacements :
 Context :
 {'text': '...ef - PANSTACK Spoj - Skyline UVA - Safe Salutions Codeforces - How many trees? SPOJ - FUN...', 'length': 9, 'offset': 43}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -3081,7 +3081,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -3410,7 +3410,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -3739,7 +3739,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -4068,7 +4068,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -4397,7 +4397,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -4726,7 +4726,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -5055,7 +5055,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -5384,7 +5384,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -5713,7 +5713,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -6042,7 +6042,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -6371,7 +6371,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -6700,7 +6700,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -7029,7 +7029,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
@@ -7358,7 +7358,7 @@ Replacements :
 Context :
 {'offset': 43, 'length': 7, 'text': '...m] Test>>>thebest "HarmonicTriples" (in russian) [difficulty: medium] SPOJ #4191 MSKYCO...'}
 ```
-Additional Info : Pull Request Sent
+Additional Info : Pull Request Merged
 
 ***
 
