@@ -143,11 +143,6 @@ msgstr ""
 msgid "Installation..."
 msgstr "Instalasi"
 
-# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
-#, fuzzy
-msgid "Loading %1"
-msgstr "Kesalahan memuatkan %1"
-
 # (pofilter) simplecaps: Different capitalization
 # (pofilter) endpunc: Different punctuation at the end
 # (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
