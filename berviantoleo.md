@@ -164,8 +164,6 @@ msgstr "Instalasi Hard Disk"
 Other Information:
 
 * Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
-* Checking ID translation
-
 
 ***
 
@@ -315,8 +313,66 @@ msgstr "%s:%d: %d bit visuals tidak didukung lagi"
 Other Information:
 
 * Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
-* Checking ID translation
-
 
 ***
  
+Bug : 7
+
+Github Repository : [audacious-media-player/audacious](https://github.com/audacious-media-player/audacious)
+
+Transalation Project Page : [www.transifex.com](https://www.transifex.com/jlindgren/audacious/dashboard/)
+
+Bug Description : Different punc
+
+Command I Used : 
+```bash
+   pofilter id_ID.po
+```
+
+Output : 
+
+```bash
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/libaudgui/infowin.cc:50
+msgid "Format:"
+msgstr "Format"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: src/libaudgui/infowin.cc:51
+msgid "Quality:"
+msgstr "Kualitas"
+
+# (pofilter) endwhitespace: Different whitespace at the end
+#: src/libaudgui/jump-to-track.cc:265
+msgid "Filter: "
+msgstr "Filter:"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/libaudgui/prefs-window.cc:83 src/libaudgui/prefs-window.cc:93
+#: src/libaudqt/prefs-window.cc:87 src/libaudqt/prefs-window.cc:97
+msgid "Playlist"
+msgstr "Daftar Lagu"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) endpunc: Different punctuation at the end
+#: src/libaudgui/prefs-window.cc:152 src/libaudqt/prefs-window.cc:149
+msgid "Interface plugin:"
+msgstr "Plugin Penampilan"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) acronyms: Consider not translating acronyms: ARTIST, TRACK, TITLE
+#: src/libaudgui/prefs-window.cc:356 src/libaudqt/prefs-window.cc:338
+msgid "ARTIST [ ALBUM ] - TRACK. TITLE"
+msgstr "ARIS [ALBUM] - TREK. JUDUL"
+
+# (pofilter) simplecaps: Different capitalization
+#: src/libaudqt/log-inspector.cc:106
+msgid "Filename"
+msgstr "Nama Berkas"
+
+```
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
