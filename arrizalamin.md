@@ -7,6 +7,17 @@ Output :
 License GPLv2: GNU GPL version 2 <http://creativecommons.org/licenses/GPL/2.0/>.
  - License must be spelled with a "c" when used as a noun in British English.
  - License must be spelled with a "c" when used as a noun in British English.
+SME busy
+ - busy is a common American expression, in British English it is more common to use: engaged.
+Vacation
+ - Vacation is a common American expression, in British English it is more common to use: holiday.
+Memory has only %i free locations.Exiting
+ - Possible spelling mistake found
+ - Add a space between sentences
+File checksum calculated by phone doesn't match with value calculated by Gammu. File is damaged or there is a error in Gammu.
+ - Possible spelling mistake found
+ - Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
+ - Possible spelling mistake found
 ```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
