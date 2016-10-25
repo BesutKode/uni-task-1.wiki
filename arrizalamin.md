@@ -1,11 +1,9 @@
 Github Repository : [gammu/gammu](https://github.com/gammu/gammu/)  
-Translation Project Page : [https://hosted.weblate.org/projects/gammu/wammu-doc](https://hosted.weblate.org/projects/gammu/wammu-doc)  
+Translation Project Page : [https://hosted.weblate.org/projects/gammu/gammu](https://hosted.weblate.org/projects/gammu/gammu)  
 Bug Description : Spelling Mistake  
-Command I Used : `besutkode1 --lang en-GB gammu-wammu-doc-en_GB.po`  
+Command I Used : `besutkode1 --lang en-GB gammu-gammu-en_GB.po`  
 Output :  
 ```
-License
- - License must be spelled with a "c" when used as a noun in British English.
 License GPLv2: GNU GPL version 2 <http://creativecommons.org/licenses/GPL/2.0/>.
  - License must be spelled with a "c" when used as a noun in British English.
  - License must be spelled with a "c" when used as a noun in British English.
@@ -15,7 +13,7 @@ Other Information : Using [languagetool.org](https://languagetool.org/) Public A
 ---
 Github Repository : [necrose99/qt4-fsarchiver](https://github.com/necrose99/qt4-fsarchiver)  
 Translation Project Page : [https://hosted.weblate.org/projects/qt4-fsarchiver/master/en_GB/](https://hosted.weblate.org/projects/qt4-fsarchiver/master/en_GB/)  
-Bug Description : Spelling Mistake and Typo  
+Bug Description : Spelling Mistake, Typo, and Grammatical problem  
 Command I Used : `besutkode1 --lang en-GB qt4-fsarchiver-master-en_GB.po`  
 Output :  
 ```
