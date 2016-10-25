@@ -1,5 +1,6 @@
 - [Find 20 bugs in translation project](#find-20-bugs-in-translation-project)
  - [wincompose/master (id)](#wincomposemaster-id)
+ - [wincompose/master (it)](#wincomposemaster-it)
  - [weblate/website (id)](#weblatewebsite-id)
  - [weblate/website (en GB)](#weblatewebsite-en-gb)
  - [weblate/website (ar)](#weblatewebsite-ar)
@@ -9,7 +10,7 @@
 
 # Find 20 bugs in translation project
 I found some translation bug in [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) and [WeblateOrg/website](https://github.com/WeblateOrg/website).
-Total, 17 bugs I accepted them as bugs.
+Total, 19 bugs I accepted them as bugs.
 
 ## wincompose/master (id)
 Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
@@ -45,6 +46,85 @@ msgstr ""
 #, fuzzy
 msgid "(milliseconds)"
 msgstr "500 milidetik"
+[###########################################] 100%
+```
+## wincompose/master (it)
+Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/wincompose/master/](https://hosted.weblate.org/projects/wincompose/master/) <br/>
+Bug Description:<br/>
+- Pofilter found 7 bugs (Punctuation, Capitalization)
+- I accepted 2 bug.
+
+Command I Used: ``pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion src/po/it.po`` <br/>
+Output: <br/>
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: Sam Hocevar <sam@hocevar.net>\n"
+"POT-Creation-Date: 2015-03-23 15:27+0100\n"
+"PO-Revision-Date: 2016-04-23 14:44+0000\n"
+"Last-Translator: Daniele Viglietti <daniele.viglietti@gmail.com>\n"
+"Language-Team: Italian "
+"<https://hosted.weblate.org/projects/wincompose/master/it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.6-dev\n"
+
+# (pofilter) simplecaps: Different capitalization
+#. Should this say “retain” instead of “maintain”?
+#: i18n/Text.resx:301 ID:KeepOriginalKey
+msgid "Maintain original compose key behaviour"
+msgstr "Il tasto Compose mantiene il suo comportamento originale"
+
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+# (pofilter) doublequoting: Different quotation marks
+#: i18n/Text.resx:329 ID:CapsLockCapitalizesToolTip
+msgid ""
+"When Caps Lock is on, typing an accented letter such as “é” will always "
+"output the corresponding capitalized letter, in this case “É”."
+msgstr ""
+"Tutte le lettere accentate, scritte con Bloc Maiusc attivo, sono sempre "
+"maiuscole. Per esempio, scrivere una \"é\" inserirà una \"É\"."
+
+# (pofilter) sentencecount: Different number of sentences: 2 ≠ 3
+#. This string appears in the installer, not in WinCompose.
+#: installer.pas:115
+msgid ""
+"WinCompose needs the .NET Framework, version 3.5 SP1 or later, which does "
+"not\n"
+"seem to be currently installed. The following action may help solve the "
+"problem:"
+msgstr ""
+"WinCompose utilizza .NET Framework 3.5 SP1 o superiore. Al momento non\n"
+"sembra installato. Queste istruzioni potrebbero aiutare a risolvere il "
+"problema:"
+
+# (pofilter) startcaps: Different capitalization at the start
+#~ msgid "Hotkey &List"
+#~ msgstr "&Tasti rapidi"
+
+# (pofilter) startcaps: Different capitalization at the start
+#~ msgid "E&xit"
+#~ msgstr "&Esci"
+
+# (pofilter) sentencecount: Different number of sentences: 0 ≠ 1
+# (pofilter) purepunc: Consider not translating punctuation
+# (pofilter) newlines: Different line endings
+#~ msgid "\n"
+#~ msgstr ""
+#~ "\n"
+#~ "↵\n"
+
+# (pofilter) endpunc: Different punctuation at the end
+#, fuzzy
+#~ msgid "WinCompose Sequences"
+#~ msgstr "Tasto Compose:"
 [###########################################] 100%
 ```
 
