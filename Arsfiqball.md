@@ -3,12 +3,13 @@
  - [weblate/website (id)](#weblatewebsite-id)
  - [weblate/website (en GB)](#weblatewebsite-en-gb)
  - [weblate/website (ar)](#weblatewebsite-ar)
+ - [weblate/website (it)](#weblatewebsite-it)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
 # Find 20 bugs in translation project
 I found some translation bug in [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) and [WeblateOrg/website](https://github.com/WeblateOrg/website).
-Total, 14 bugs I accepted them as bugs.
+Total, 17 bugs I accepted them as bugs.
 
 ## wincompose/master (id)
 Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
@@ -257,6 +258,7 @@ msgstr ""
 "\">Michal Čihař</a>, who is author of Weblate."
 [###########################################] 100%
 ```
+
 ## weblate/website (ar)
 Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
 Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
@@ -339,6 +341,98 @@ msgstr[2] "إثنان"
 msgstr[3] "قليل من"
 msgstr[4] "كثير من"
 msgstr[5] "أخرى"
+[###########################################] 100%
+```
+
+## weblate/website (it)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 5 bugs (XML tags, printf, url, brackets).
+- I accepted 3 bugs.
+
+Command I Used : ``pofilter -t xmltags -t brackets -t printf -t urls locale/it/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-07-17 07:27+0000\n"
+"Last-Translator: Mirko Costadoni <costadoni.mirko@gmail.com>\n"
+"Language-Team: Italian "
+"<https://hosted.weblate.org/projects/weblate/website/it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.8-dev\n"
+
+# (pofilter) printf: Missing printf variable: %(url)s
+# (pofilter) xmltags: Different XML tags
+# (pofilter) urls: Different URLs
+# (pofilter) brackets: Missing '(', ')'
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate è stato sviluppato su <a href=\"https://github.com/nijel/weblate"
+"\">Github</a>, potete creare un fork direttamente li, oppure:"
+
+# (pofilter) printf: Missing printf variable: %(url)s
+# (pofilter) xmltags: Different XML tags
+# (pofilter) urls: Different URLs
+# (pofilter) brackets: Missing '(', ')'
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Questo sito web è memorizzato anche su <a href=\"https://github.com/nijel/"
+"weblate-web\">Github</a>:"
+
+# (pofilter) brackets: Added '(', ')'
+#: weblate_web/html/support.html:19
+msgid ""
+"Have you found any issue with Weblate? Do you have idea how to improve it? "
+"Please report it to <a href=\"https://github.com/nijel/weblate/issues"
+"\">issue tracker on GitHub</a>."
+msgstr ""
+"Avete riscontrato una problematica con Weblate? Avete idea su come "
+"migliorarlo? Fornite i vostri suggerimenti attraverso il nostro <a href="
+"\"https://github.com/nijel/weblate/issues\">issue tracker on GitHub</a> "
+"(sistema di gestione delle problematiche)."
+
+# (pofilter) brackets: Added '(', ')'
+#: weblate_web/html/support.html:36
+msgid "IRC"
+msgstr "IRC (Internet Relay Chat)"
+
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+# (pofilter) xmltags: Different XML tags
+# (pofilter) brackets: Missing '(', ')'
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"Potete inoltre contattare <a href=\"mailto:michal@cihar.com?subject=Weblate"
+"\">Michal Čihař</a>, l'autore di Weblate."
 [###########################################] 100%
 ```
 
