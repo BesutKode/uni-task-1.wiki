@@ -4,6 +4,8 @@ Bug Description : Spelling Mistake
 Command I Used : `besutkode1 --lang en-GB gammu-wammu-doc-en_GB.po`  
 Output :  
 ```
+License
+ - License must be spelled with a "c" when used as a noun in British English.
 License GPLv2: GNU GPL version 2 <http://creativecommons.org/licenses/GPL/2.0/>.
  - License must be spelled with a "c" when used as a noun in British English.
  - License must be spelled with a "c" when used as a noun in British English.
