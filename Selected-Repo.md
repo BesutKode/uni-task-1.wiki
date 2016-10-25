@@ -129,6 +129,8 @@ Translation Project Page : https://hosted.weblate.org/projects/debian-handbook/
 ###@turfaa
 Github : https://github.com/e-maxx-eng/e-maxx-eng
 
+Github : https://github.com/asofyan/byte_of_python
+
 ###@wisn
 GitHub : https://github.com/yast/yast-translations
 
