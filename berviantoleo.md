@@ -366,6 +366,14 @@ msgstr "Plugin Penampilan"
 msgid "ARTIST [ ALBUM ] - TRACK. TITLE"
 msgstr "ARIS [ALBUM] - TREK. JUDUL"
 
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) startcaps: Different capitalization at the start
+#: src/libaudgui/util.cc:254
+msgid ""
+"\n"
+"(Further messages have been hidden.)"
+msgstr "\n⏎ (Pesan lebih lanjut telah disembunyikan.)"
+
 # (pofilter) simplecaps: Different capitalization
 #: src/libaudqt/log-inspector.cc:106
 msgid "Filename"
