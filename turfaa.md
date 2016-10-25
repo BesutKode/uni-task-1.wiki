@@ -7583,3 +7583,16 @@ Message       : The correct word for 'karir' is 'karier'
 ```
 Additional Info : Pull Request Sent  
 This translation is not yet merged in the [main repository](https://github.com/facebook/fbctf), so I proposed the pull request to the Indonesian translation maker.
+
+***
+
+Counter : 40 - ~~  
+Github URL : [https://github.com/asofyan/byte_of_python](https://github.com/asofyan/byte_of_python)  
+Translation project page : Github Only  
+Bug Description : Kata Baku (`seksama` should be `saksama`, `fikir` should be `pikir`, `obyek` should be `objek`, `detill` should be `detail`, `praktek` should be `praktik`, `ijin` should be `izin`, `cuma` should be `hanya`, `sekedar` should be `sekadar`, `analisis` should be `analisa`, `komplit` should be `komplet`, `familiar` should be `familier`, `detil` should be `detail`)  
+Command : `bakuCheck *.pd`
+Output :
+```
+```
+Additional Info : Pull Request Sent  
+There are so many bugs I can't even count it. (For example, there are 135 `obyek` bugs there)
