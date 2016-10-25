@@ -58,6 +58,10 @@ Github : https://github.com/bbidulock/icewm
 
 Transalation Project Page : https://l10n.opensuse.org/projects/icewm/
 
+Github Repository : https://github.com/audacious-media-player/audacious
+
+Transalation Project Page : www.transifex.com
+
 ###@chocochino
 Github : Weblate master
 
