@@ -12,6 +12,10 @@ Github : https://github.com/mypaint/mypaint
 
 Translation Project Page : https://hosted.weblate.org/projects/mypaint/
 
+Github : [Tiled](https://github.com/bjorn/tiled)
+
+Translation Project Page : [https://hosted.weblate.org/projects/tiled/]
+
 ###@arrizalamin
 Github : https://github.com/gnunn1/terminix
 
