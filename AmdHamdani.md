@@ -361,7 +361,7 @@ Additional Information :
 
 Github Repository : [Tiled](https://github.com/bjorn/tiled)
 
-Translation Project Page : [https://hosted.weblate.org/projects/tiled/)
+Translation Project Page : [https://hosted.weblate.org/projects/tiled/]
 
 Bug Description : Invalid variables 
 
