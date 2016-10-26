@@ -1,4 +1,4 @@
-# Bug 1
+# Bug 0
 
 Github Repository : [0ad/0ad](https://github.com/0ad/0ad)  
 Translation Project Page : <https://www.transifex.com/wildfire-games/0ad/>  
@@ -12,3 +12,4 @@ msgid "unknown subtype (see logs)"
 msgstr "Subtipe tak dikenali (lihat logs)"
 ```
 fix submitted
+edit: not valid contribution because transifex fix is not commited to repo under my account.
