@@ -13,3 +13,8 @@ msgstr "Subtipe tak dikenali (lihat logs)"
 ```
 fix submitted  
 edit: not valid contribution because transifex fix is not commited to repo under my account.
+
+# Bug 1 - 20
+
+Github Repository : [OpenOrienteering/mapper](https://github.com/OpenOrienteering/mapper)  
+Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>  
