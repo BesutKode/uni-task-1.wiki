@@ -1,4 +1,4 @@
-Github Repository : [Bauble](https://github.com/Bauble/bauble.classic-docs.i18n.git)  
+Github Repository : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/bauble.classic-docs.i18n.git)  
 Translation Project Page : <https://hosted.weblate.org/projects/bauble/documentation-installing/>  
 File : [installing.po](https://github.com/Bauble/bauble.classic-docs.i18n/blob/master/locale/es/LC_MESSAGES/installing.po)  
 Bug Description : TODO
