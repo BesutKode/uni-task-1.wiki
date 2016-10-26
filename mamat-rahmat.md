@@ -4,7 +4,7 @@ File : [OpenOrienteering_id.ts](https://github.com/OpenOrienteering/mapper/blob/
 Bug Description : inconsistent caps usage  
 Command I Used : 
 ```
-coderbodoh@coderbodoh-pc:~/besutkode$ pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion locale/es/LC_MESSAGES/installing.po
+pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion locale/es/LC_MESSAGES/installing.po
 ```
 Output : 
 ```
