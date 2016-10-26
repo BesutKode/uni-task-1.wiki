@@ -11,5 +11,5 @@ Output :
 msgid "unknown subtype (see logs)"
 msgstr "Subtipe tak dikenali (lihat logs)"
 ```
-fix submitted
+fix submitted  
 edit: not valid contribution because transifex fix is not commited to repo under my account.
