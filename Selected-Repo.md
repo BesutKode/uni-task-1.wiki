@@ -77,6 +77,11 @@ Github : https://github.com/gammu/wammu
 
 Translation project page :  https://hosted.weblate.org/projects/gammu/wammu
 
+###@mamat-rahmat
+Github : https://github.com/Bauble/bauble.classic-docs.i18n.git
+
+Translation project page :  https://hosted.weblate.org/projects/bauble/
+
 ###@mechajunkers
 Github : https://github.com/cakephp/localized
 
