@@ -14,20 +14,22 @@ msgstr "Subtipe tak dikenali (lihat logs)"
 fix submitted  
 edit: not valid contribution because transifex fix is not commited to repo under my account.
 
-# Bug 1 - 20
+# Bug 1 - 30
 
 Github Repository : [OpenOrienteering/mapper](https://github.com/OpenOrienteering/mapper)  
-Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>
+Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>  
+File : [OpenOrienteering_id.ts](https://github.com/OpenOrienteering/mapper/blob/master/translations/OpenOrienteering_id.ts)  
+Bug Description : inconsistent caps usage  
+Command I Used : 
+```bash
+ts2po OpenOrienteering_id.ts id.po # convert file to .po format first
+pofilter id.po -t simplecaps
+```
+Detected bugs:  
+Total detected bugs is about ~100 bugs
+This is the first 30 bugs that I will fix first.
 
 ```
-# (pofilter) simplecaps: Different capitalization
-#: AboutDialog#2
-msgid ""
-"<a %1>All about licenses, copyright notices, conditions and disclaimers.</a>"
-msgstr ""
-"<a %1> semua tentang lisensi, pemberitahuan hak cipta, kondisi dan "
-"penyangkalan.</a>"
-
 # (pofilter) simplecaps: Different capitalization
 #: AbstractHomeScreenWidget#2
 msgctxt "AbstractHomeScreenWidget#2"
@@ -195,7 +197,13 @@ msgstr "<b>%1</b>: menyelesaikan pengeditan. "
 msgctxt "EditLineTool#1"
 msgid "Snap"
 msgstr "klik"
+```  
 
+## Remainder of the bugs
+
+There is still about 70 remainder bugs on this file.
+
+```
 # Toggle between curved and flat segment
 # (pofilter) simplecaps: Different capitalization
 #: EditLineTool#2
@@ -687,4 +695,4 @@ msgstr "Tebal"
 msgctxt "XMLFileImporter#7"
 msgid "Unknown error"
 msgstr "kesalahan tidak diketahui"
-```  
+```
