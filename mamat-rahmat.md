@@ -1,7 +1,7 @@
-Github Repository : [OpenOrienteering/mapper](https://github.com/OpenOrienteering/mapper)  
-Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>  
-File : [OpenOrienteering_id.ts](https://github.com/OpenOrienteering/mapper/blob/master/translations/OpenOrienteering_id.ts)  
-Bug Description : inconsistent caps usage  
+Github Repository : [Bauble](https://github.com/Bauble/bauble.classic-docs.i18n.git)  
+Translation Project Page : <https://hosted.weblate.org/projects/bauble/documentation-installing/>  
+File : [installing.po](https://github.com/Bauble/bauble.classic-docs.i18n/blob/master/locale/es/LC_MESSAGES/installing.po)  
+Bug Description : TODO
 Command I Used : 
 ```
 pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion locale/es/LC_MESSAGES/installing.po
