@@ -356,5 +356,41 @@ Errors  Filename
      1  mypaint-master (es.po)
 ```
 Additional Information : 
-
 * Using [Dennis](https://github.com/willkg/dennis)
+* Fixing : undone
+
+Github Repository : [Tiled](https://github.com/bjorn/tiled)
+
+Translation Project Page : [https://hosted.weblate.org/projects/tiled/)
+
+Bug Description : Invalid variables 
+
+Command : 
+`ts2po translations/ psi.po`
+`dennis-cmd lint --errorsonly po/`  
+
+Output : 
+
+```
+2176:#: Tiled::Internal::ExportAsImageDialog#7
+2177:msgid ""
+2178:"The resulting image would be %1 x %2 pixels and take %3 GB of memory. Tiled "
+2179:"is unable to create such an image. Try reducing the zoom level."
+2180:msgstr ""
+2181:"Obrázek by měl %1x%2 pixelů a zabral by %3 GB paměti. Tiled s tak velkým "
+2182:"obrázkem nemůže pracovat. Zkuste menší zoom."
+
+Totals
+  Errors:       1
+
+Final totals
+  Number of files examined:             20
+  Total number of files with errors:     1
+  Total number of errors:                1
+
+Errors  Filename
+     1  tiled-master (tiled_cs.po)
+```
+Additional information : 
+* Using [Dennis](https://github.com/willkg/dennis)
+* Fixing : undone
