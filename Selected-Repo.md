@@ -229,4 +229,9 @@ Github: [https://github.com/necrose99/qt4-fsarchiver](https://github.com/necrose
 
 Github : [osmandapp/Osmand](https://github.com/osmandapp/Osmand)
 
-Translatation project page : [https://hosted.weblate.org/projects/osmand/](https://hosted.weblate.org/projects/osmand/)
+Translation project page : [https://hosted.weblate.org/projects/osmand/](https://hosted.weblate.org/projects/osmand/)
+
+###@mnafian
+Github: [https://github.com/francoisjacquet/rosariosis/](https://github.com/francoisjacquet/rosariosis/)
+
+Github: [https://github.com/jpatokal/openflights/](https://github.com/jpatokal/openflights/)
