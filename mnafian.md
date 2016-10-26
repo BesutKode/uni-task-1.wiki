@@ -11,7 +11,7 @@
 - [Fix 20 or more bugs](#fix-20-or-more-bugs), status count : [on-progress]
 - [Find one more bug](#find-one-more-bug), status count : [on-progress]
 
-# Find 20 bugs in translation project
+## Find 20 bugs in translation project
 
 ## rosariosis
 
