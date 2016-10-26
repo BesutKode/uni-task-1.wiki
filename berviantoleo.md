@@ -384,3 +384,117 @@ msgstr "Nama Berkas"
 Other Information:
 
 * Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+Bug : 10
+
+Github Repository : [lmacken/liveusb-creator](https://github.com/lmacken/liveusb-creator)
+
+Transalation Project Page : Github only
+
+Bug Description : Different space, different new line, and missing options.
+
+Command I Used : 
+```bash
+   pofilter id.po
+```
+
+Output : 
+
+```bash
+
+# (pofilter) options: Missing or translated option '--noverify'
+# (pofilter) doublespacing: Different use of double spaces
+#: liveusb/creator.py:244
+msgid ""
+"Error: The SHA1 of your Live CD is invalid.  You can run this program with "
+"the --noverify argument to bypass this verification check."
+msgstr ""
+"Kesalahan: SHA1 dari Live CD Anda tidak valid. Anda dapat menjalankan "
+"program ini dengan opsi argumen -noverify untuk memotong cek verifikasi ini."
+
+# (pofilter) endpunc: Different punctuation at the end
+#: liveusb/creator.py:827 liveusb/creator.py:1305
+msgid "Extracting live image to USB device..."
+msgstr "Mengekstrak live image ke perangkat USB ..."
+
+# (pofilter) newlines: Different line endings
+#: liveusb/creator.py:1280
+#, python-format
+msgid ""
+"Unsupported filesystem: %s\n"
+"Please backup and format your USB key with the FAT filesystem."
+msgstr ""
+"Filesystem yang tidak didukung: %s Silakan backup dan format USB Anda dengan "
+"filesystem FAT."
+
+# (pofilter) doublespacing: Different use of double spaces
+#: liveusb/gui.py:243
+msgid ""
+"Error: Cannot set the label or obtain the UUID of your device.  Unable to "
+"continue."
+msgstr ""
+"Kesalahan: Tidak dapat mengatur label atau memperoleh UUID perangkat Anda. "
+"Tidak dapat melanjutkan."
+
+# (pofilter) endwhitespace: Different whitespace at the end
+#~ msgid "Download failed: "
+#~ msgstr "Download gagal:"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) doublewords: The word 'anda' is repeated
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid ""
+#~ "Sorry, I'm having trouble encoding the filename of your livecd.  You may "
+#~ "have better luck if you move your ISO to the root of your drive (ie: C:\\)"
+#~ msgstr ""
+#~ "Maaf, Saya mengalami kesulitan pengkodean nama file livecd Anda. Anda "
+#~ "mungkin lebih beruntung jika Anda memindahkan ISO anda ke root drive anda "
+#~ "(yaitu: C: \\)"
+
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid ""
+#~ "This button will begin the LiveUSB creation process.  This entails "
+#~ "optionally downloading a release (if an existing one wasn't selected),  "
+#~ "extracting the ISO to the USB device, creating the persistent overlay, "
+#~ "and installing the bootloader."
+#~ msgstr ""
+#~ "Tombol ini akan memulai proses pembuatan LiveUSB. Ini memerlukan opsi "
+#~ "download rilis (jika yang sudah ada tidak dipilih), mengekstrak ISO ke "
+#~ "perangkat USB, menciptakan overlay yang tetap, dan menginstal bootloader."
+
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid ""
+#~ "This button allows you to browse for an existing Live CD ISO that you "
+#~ "have previously downloaded.  If you do not select one, a release will be "
+#~ "downloaded for you automatically."
+#~ msgstr ""
+#~ "Tombol ini memungkinkan Anda untuk menelusuri Live CD yang ada ISO yang "
+#~ "telah Anda download sebelumnya. Jika Anda tidak memilih salah satu, "
+#~ "sebuah rilis akan di-download untuk Anda secara otomatis."
+
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid ""
+#~ "This is the USB stick that you want to install your Live CD on.  This "
+#~ "device must be formatted with the FAT filesystem."
+#~ msgstr ""
+#~ "Ini adalah USB stick yang Anda ingin instal Live CD. Perangkat ini harus "
+#~ "diformat dengan sistem berkas FAT."
+
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid ""
+#~ "By allocating extra space on your USB stick for a persistent overlay, you "
+#~ "will be able to store data and make permanent modifications to your live "
+#~ "operating system.  Without it, you will not be able to save data that "
+#~ "will persist after a reboot."
+#~ msgstr ""
+#~ "Dengan mengalokasikan tambahan ruang pada USB stick untuk overlay yang "
+#~ "gigih, Anda akan dapat menyimpan data dan membuat modifikasi permanen "
+#~ "untuk sistem operasi live Anda. Tanpa itu, Anda tidak akan dapat "
+#~ "menyimpan data yang akan bertahan setelah reboot."
+
+
+```
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
