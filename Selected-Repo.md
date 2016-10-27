@@ -127,21 +127,13 @@ Github : https://commons-app.github.io/
 Translation project page : https://hosted.weblate.org/projects/commons-app/
 
 ###@taufiqsumadi
-Github : Debian Edu Documentation
+Github : Gnome TwoFactorAuth
 
-Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-jessie/
+Translation Project Page : https://hosted.weblate.org/projects/gnome-twofactorauth/
 
-Github : Debian Edu Documentation
+Github : Liberapay
 
-Translation Project Page : https://hosted.weblate.org/projects/debian-edu-documentation/debian-edu-wheezy/
-
-Github : Debian Handbook
-
-Translation Project Page : https://hosted.weblate.org/projects/debian-handbook/
-
-Github : Debian Handbook
-
-Translation Project Page : https://hosted.weblate.org/projects/debian-handbook/
+Translation Project Page : https://hosted.weblate.org/projects/liberapay/
 
 ###@turfaa
 Github : https://github.com/e-maxx-eng/e-maxx-eng
