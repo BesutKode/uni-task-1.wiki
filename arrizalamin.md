@@ -84,3 +84,53 @@ installed)
  - Unpaired symbol: ')' seems to be missing
 ```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
+
+---
+Github Repository : [gnunn1/terminix](https://github.com/gnunn1/terminix)  
+Translation Project Page : [https://hosted.weblate.org/projects/terminix/translations/](https://hosted.weblate.org/projects/terminix/translations/)  
+Bug Description : Different Capitalization  
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy terminix-translations-id.po`  
+Output :  
+```
+# (pofilter) simplecaps: Different capitalization
+#: source/gx/terminix/profilewindow.d:131
+#: source/gx/terminix/profilewindow.d:141
+#: source/gx/terminix/profilewindow.d:142
+#: source/gx/terminix/profilewindow.d:150
+#: source/gx/terminix/profilewindow.d:153
+msgid "Profile name"
+msgstr "Nama Profil"
+
+# (pofilter) simplecaps: Different capitalization
+#: data/resources/ui/shortcuts.ui:317 data/resources/ui/shortcuts.ui:335
+#: data/resources/ui/shortcuts.ui:341
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Split right"
+msgstr "Pisah Kanan"
+
+# (pofilter) simplecaps: Different capitalization
+#: data/resources/ui/shortcuts.ui:323 data/resources/ui/shortcuts.ui:341
+#: data/resources/ui/shortcuts.ui:347
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Split down"
+msgstr "Pisah Bawah"
+
+# (pofilter) simplecaps: Different capitalization
+#: data/resources/ui/shortcuts.ui:309 data/resources/ui/shortcuts.ui:207
+#: data/resources/ui/shortcuts.ui:225 data/resources/ui/shortcuts.ui:231
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Edit the session name"
+msgstr "Ubah Nama Sesi"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: source/gx/terminix/appwindow.d:765 source/gx/terminix/appwindow.d:855
+#: source/gx/terminix/appwindow.d:922 source/gx/terminix/appwindow.d:1006
+#: source/gx/terminix/appwindow.d:1045
+#, fuzzy
+msgid "Open"
+msgstr "Buka…"
+```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
