@@ -3,14 +3,14 @@
  - [wincompose/master (it)](#wincomposemaster-it)
  - [weblate/website (id)](#weblatewebsite-id)
  - [weblate/website (en GB)](#weblatewebsite-en-gb)
- - [weblate/website (ar)](#weblatewebsite-ar)
  - [weblate/website (it)](#weblatewebsite-it)
+- [Find 20 bugs in translation project #2](#find-20-bugs-in-translation-project-2)
+ - [weblate/website (ar)](#weblatewebsite-ar)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
 # Find 20 bugs in translation project
 I found some translation bug in [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) and [WeblateOrg/website](https://github.com/WeblateOrg/website).
-Total, 20 bugs I accepted them as bugs.
 
 ## wincompose/master (id)
 Github Repository: [SamHocevar/wincompose](https://github.com/SamHocevar/wincompose) <br/>
@@ -339,91 +339,6 @@ msgstr ""
 [###########################################] 100%
 ```
 
-## weblate/website (ar)
-Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
-Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
-Bug Description :<br/>
-- Pofilter found 5 bugs (XML tags, printf, url, brackets).
-- I accepted 2 bugs.
-- and 1 bug is hard to solve (arabic number)
-
-Command I Used : ``pofilter -t xmltags -t brackets -t printf -t urls locale/ar/LC_MESSAGES/django.po`` <br/>
-Output: <br/>
-
-```bash
-processing 1 files...
-msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
-"POT-Creation-Date: 2016-09-15 16:27+0200\n"
-"PO-Revision-Date: 2016-08-20 02:38+0000\n"
-"Last-Translator: Moaath <muaath12@gmail.com>\n"
-"Language-Team: Arabic "
-"<https://hosted.weblate.org/projects/weblate/website/ar/>\n"
-"Language: ar\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 2.8-dev\n"
-
-# (pofilter) printf: Missing printf variable: %(url)s
-# (pofilter) xmltags: Different XML tags
-# (pofilter) urls: Different URLs
-# (pofilter) brackets: Missing '(', ')'
-#: weblate_web/html/contribute.html:23
-#, fuzzy, python-format
-#| msgid ""
-#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
-#| "\">Github</a>, you can fork it there or just:"
-msgid ""
-"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
-"it there or just:"
-msgstr ""
-"Weblate يجري تطويره على <a href=\"https://github.com/nijel/weblate\">Github</"
-"a> حيث يمكنك سحب فرع منه هناك، أو فقط:"
-
-# (pofilter) printf: Missing printf variable: %(url)s
-# (pofilter) xmltags: Different XML tags
-# (pofilter) urls: Different URLs
-# (pofilter) brackets: Missing '(', ')'
-#: weblate_web/html/contribute.html:31
-#, fuzzy, python-format
-#| msgid ""
-#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
-#| "\">Github</a> as well:"
-msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
-msgstr ""
-"موقع الإنترنت هذا مخزون على <a href=\"https://github.com/nijel/weblate-web"
-"\">Github</a> أيضاً:"
-
-# (pofilter) brackets: Added '(', ')'
-#: weblate_web/html/download.html:65
-msgid "Running Weblate in a Docker container"
-msgstr "تشغيل وبليت في حاوية دكر (Docker)"
-
-# (pofilter) brackets: Added '(', ')'
-#: weblate_web/html/download.html:66
-msgid "Running Weblate on OpenShift platform"
-msgstr "تشغيل وبليت على منصة أوبن شفت (OpenShift)"
-
-# (pofilter) printf: Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d
-# (pofilter) brackets: Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')'
-#: weblate_web/templatetags/downloads.py:39
-#, fuzzy, python-format
-msgid "%(size)d byte"
-msgid_plural "%(size)d bytes"
-msgstr[0] "صفر"
-msgstr[1] "واحد"
-msgstr[2] "إثنان"
-msgstr[3] "قليل من"
-msgstr[4] "كثير من"
-msgstr[5] "أخرى"
-[###########################################] 100%
-```
-
 ## weblate/website (it)
 Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
 Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
@@ -513,6 +428,94 @@ msgid ""
 msgstr ""
 "Potete inoltre contattare <a href=\"mailto:michal@cihar.com?subject=Weblate"
 "\">Michal Čihař</a>, l'autore di Weblate."
+[###########################################] 100%
+```
+
+# Find 20 bugs in translation project #2
+I found some translation bug in [WeblateOrg/website](https://github.com/WeblateOrg/website).
+
+## weblate/website (ar)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 5 bugs (XML tags, printf, url, brackets).
+- I accepted 2 bugs.
+- and 1 bug is hard to solve (arabic number)
+
+Command I Used : ``pofilter -t xmltags -t brackets -t printf -t urls locale/ar/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-08-20 02:38+0000\n"
+"Last-Translator: Moaath <muaath12@gmail.com>\n"
+"Language-Team: Arabic "
+"<https://hosted.weblate.org/projects/weblate/website/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 2.8-dev\n"
+
+# (pofilter) printf: Missing printf variable: %(url)s
+# (pofilter) xmltags: Different XML tags
+# (pofilter) urls: Different URLs
+# (pofilter) brackets: Missing '(', ')'
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate يجري تطويره على <a href=\"https://github.com/nijel/weblate\">Github</"
+"a> حيث يمكنك سحب فرع منه هناك، أو فقط:"
+
+# (pofilter) printf: Missing printf variable: %(url)s
+# (pofilter) xmltags: Different XML tags
+# (pofilter) urls: Different URLs
+# (pofilter) brackets: Missing '(', ')'
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"موقع الإنترنت هذا مخزون على <a href=\"https://github.com/nijel/weblate-web"
+"\">Github</a> أيضاً:"
+
+# (pofilter) brackets: Added '(', ')'
+#: weblate_web/html/download.html:65
+msgid "Running Weblate in a Docker container"
+msgstr "تشغيل وبليت في حاوية دكر (Docker)"
+
+# (pofilter) brackets: Added '(', ')'
+#: weblate_web/html/download.html:66
+msgid "Running Weblate on OpenShift platform"
+msgstr "تشغيل وبليت على منصة أوبن شفت (OpenShift)"
+
+# (pofilter) printf: Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d, Missing printf variable: %(size)d
+# (pofilter) brackets: Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')', Missing '(', ')'
+#: weblate_web/templatetags/downloads.py:39
+#, fuzzy, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] "صفر"
+msgstr[1] "واحد"
+msgstr[2] "إثنان"
+msgstr[3] "قليل من"
+msgstr[4] "كثير من"
+msgstr[5] "أخرى"
 [###########################################] 100%
 ```
 
