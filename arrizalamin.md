@@ -1,7 +1,7 @@
 Github Repository : [gammu/gammu](https://github.com/gammu/gammu/)  
 Translation Project Page : [https://hosted.weblate.org/projects/gammu/gammu](https://hosted.weblate.org/projects/gammu/gammu)  
 Bug Description : Spelling Mistake  
-Command I Used : `besutkode1 --lang en-GB gammu-gammu-en_GB.po`  
+Command : `besutkode1 --lang en-GB gammu-gammu-en_GB.po`  
 Output :  
 ```
 License GPLv2: GNU GPL version 2 <http://creativecommons.org/licenses/GPL/2.0/>.
@@ -25,7 +25,7 @@ Other Information : Using [languagetool.org](https://languagetool.org/) Public A
 Github Repository : [necrose99/qt4-fsarchiver](https://github.com/necrose99/qt4-fsarchiver)  
 Translation Project Page : [https://hosted.weblate.org/projects/qt4-fsarchiver/master/en_GB/](https://hosted.weblate.org/projects/qt4-fsarchiver/master/en_GB/)  
 Bug Description : Spelling Mistake, Typo, and Grammatical problem  
-Command I Used : `besutkode1 --lang en-GB qt4-fsarchiver-master-en_GB.po`  
+Command : `besutkode1 --lang en-GB qt4-fsarchiver-master-en_GB.po`  
 Output :  
 ```
 Do you want really built a image from the hard drive?
@@ -62,5 +62,25 @@ specific data has been backedup
 how  Note about the programm qt4-fsarchiver
  - Possible typo: you repeated a whitespace
  - Possible spelling mistake found
+```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
+
+---
+Github Repository : [openSUSE/zypper](https://github.com/openSUSE/zypper)  
+Translation Project Page : [https://l10n.opensuse.org/projects/zypper/master](https://l10n.opensuse.org/projects/zypper/master)  
+Bug Description : Unpaired Symbol  
+Command : `besutkode1 --lang=en-GB zypper-master-en_GB.po`  
+Output :  
+```
+out-of-date (version
+ - Unpaired symbol: ')' seems to be missing
+`%s' is not a valid netmask.
+ - Possible spelling mistake found
+ - Unpaired symbol: ''' seems to be missing
+ - Possible spelling mistake found
+installed)
+ - Unpaired symbol: '(' seems to be missing
+ out of (
+ - Unpaired symbol: ')' seems to be missing
 ```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
