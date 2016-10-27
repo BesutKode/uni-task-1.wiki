@@ -17,9 +17,9 @@ Github : [Tiled](https://github.com/bjorn/tiled)
 Translation Project Page : [https://hosted.weblate.org/projects/tiled/]
 
 ###@arrizalamin
-Github : https://github.com/gnunn1/terminix
+Github : https://github.com/openSUSE/zypper
 
-Translation Project Page : https://hosted.weblate.org/projects/terminix/translations/
+Translation Project Page : https://l10n.opensuse.org/projects/zypper/master
 
 Github : https://github.com/necrose99/qt4-fsarchiver
 
