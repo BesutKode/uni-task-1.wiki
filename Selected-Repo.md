@@ -29,6 +29,10 @@ Github : https://github.com/gammu/gammu
 
 Translation Project Page : https://hosted.weblate.org/projects/gammu/gammu/
 
+Github : https://github.com/gnunn1/terminix
+
+Translation Project Page : https://hosted.weblate.org/projects/terminix/translations/
+
 ###@Arsfiqball
 Github : WeblateOrg/website 
 
