@@ -215,7 +215,7 @@ Translation Project Page : [https://hosted.weblate.org/projects/noosfero/](https
 ###@sanakdam
 Github: [https://github.com/openSUSE/release-notes-openSUSE](https://github.com/openSUSE/release-notes-openSUSE)
 
-Github: [https://github.com/Etuldan/spaRSS](https://github.com/Etuldan/spaRSS)
+Github: [https://github.com/Aptoide/aptoide-client](https://github.com/Aptoide/aptoide-client)
 
 Github: [https://github.com/suokko/BridgeClock](https://github.com/suokko/BridgeClock)
 
