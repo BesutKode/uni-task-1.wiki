@@ -213,7 +213,7 @@ Git: [https://gitlab.com/noosfero/noosfero/tree/master](https://gitlab.com/noosf
 Translation Project Page : [https://hosted.weblate.org/projects/noosfero/](https://hosted.weblate.org/projects/noosfero/)
 
 ###@sanakdam
-Github: [https://github.com/openSUSE/release-notes-openSUSE](https://github.com/openSUSE/release-notes-openSUSE)
+Github: [https://github.com/openSUSE/libgnomesu](https://github.com/openSUSE/libgnomesu)
 
 Github: [https://github.com/Aptoide/aptoide-client](https://github.com/Aptoide/aptoide-client)
 
