@@ -9,6 +9,7 @@
  - [weblate/website (az)](#weblatewebsite-az)
  - [weblate/website (be@latin)](#weblatewebsite-belatin)
  - [weblate/website (br)](#weblatewebsite-br)
+ - [weblate/website (ca)](#weblatewebsite-ca)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -747,6 +748,62 @@ msgid ""
 msgstr ""
 "Gallout a rit mont e darempred gant <a href=\"mailto:michal@cihar.com?"
 "subject=Weblate\">Michal Čihař</a>; gantañ eo bet savet Weblate."
+[###########################################] 100%
+```
+
+## weblate/website (ca)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 2 bugs (XML tags, printf).
+- I accepted 2 bugs.
+
+Command I Used : ``pofilter -t xmltags -t printf locale/ca/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-05-27 11:34+0000\n"
+"Last-Translator: Robert Antoni Buj Gelonch <robert.buj@gmail.com>\n"
+"Language-Team: Catalan "
+"<https://hosted.weblate.org/projects/weblate/website/ca/>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.7-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate està essent desenvolupada sobre <a href=\"https://github.com/nijel/"
+"weblate\">Github</a>, la podeu copiar o tant sols:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Aquesta web també s'allotja a <a href=\"https://github.com/nijel/weblate-web"
+"\">Github</a> :"
 [###########################################] 100%
 ```
 
