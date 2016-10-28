@@ -22,6 +22,8 @@ Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
+* Pull Request Sent
+
 ***
 
 Github Project : [Gnome TwoFactorAuth](https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git)
@@ -49,6 +51,8 @@ msgstr "Temps de génération du code secret (s):"
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+* Pull Request Sent
 
 ***
 
@@ -105,28 +109,7 @@ Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
-***
-
-Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
-
-Translation Project Page : https://hosted.weblate.org/projects/liberapay/
-
-Bug Description : Different numbers.
-
-Command : `pofilter -t numbers de.po`
-
-Output:
-
-```
-# (pofilter) numbers: Different numbers
-#, python-brace-format
-msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
-msgstr "Dein Versprechen jede Woche {0} an {1} zu spenden wird jetzt da {1} Liberapay beigetreten ist verwirklicht. Huzzah!"
-```
-
-Other Information:
-
-* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Pull Request Sent
 
 ***
 
@@ -152,6 +135,8 @@ msgstr[1] "con {n} más"
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+* Pull Request Sent
 
 ***
 
@@ -216,6 +201,29 @@ msgstr "MM/RR"
 #, python-brace-format
 msgid "The transaction fee would be high: {0}% ({1}/{2}). Proceed anyway?"
 msgstr "Transakce poplatku by byla vysoká: {0} % ({1} / {2}). Chcete přesto pokračovat?"
+```
+
+Other Information:
+
+* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+***
+
+Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/liberapay/
+
+Bug Description : Different numbers.
+
+Command : `pofilter -t numbers de.po`
+
+Output:
+
+```
+# (pofilter) numbers: Different numbers
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "Dein Versprechen jede Woche {0} an {1} zu spenden wird jetzt da {1} Liberapay beigetreten ist verwirklicht. Huzzah!"
 ```
 
 Other Information:
