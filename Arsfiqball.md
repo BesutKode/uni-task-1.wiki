@@ -8,6 +8,7 @@
  - [weblate/website (ar)](#weblatewebsite-ar)
  - [weblate/website (az)](#weblatewebsite-az)
  - [weblate/website (be@latin)](#weblatewebsite-belatin)
+ - [weblate/website (br)](#weblatewebsite-br)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -586,7 +587,7 @@ Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <
 Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
 Bug Description :<br/>
 - Pofilter found 4 bugs (XML tags, printf).
-- I accepted 4 bugs.
+- I accepted 3 bugs.
 
 Command I Used : ``pofilter -t xmltags -t printf locale/be@latin/LC_MESSAGES/django.po`` <br/>
 Output: <br/>
@@ -662,6 +663,90 @@ msgid ""
 msgstr ""
 "Taksama možna zviazacca z <a href=\"mailto:michal@cihar.com?subject=Weblate"
 "\">Mіchalam Čyharam</a>, aŭtaram Weblate."
+[###########################################] 100%
+```
+
+## weblate/website (br)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 4 bugs (XML tags, printf).
+- I accepted 3 bugs.
+
+Command I Used : ``pofilter -t xmltags -t printf locale/br/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2015-06-30 15:15+0200\n"
+"Last-Translator: Michal Čihař <michal@cihar.com>\n"
+"Language-Team: Breton "
+"<https://hosted.weblate.org/projects/weblate/website/br/>\n"
+"Language: br\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2.4-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Different number of printf variables
+#: weblate_web/html/base.html:140
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is free software, but welcomes <a href=\"%(donate_url)s"
+#| "\">donations</a>."
+msgid ""
+"Weblate is <a href=\"%(github_url)s\">free software</a> and welcomes <a href="
+"\"%(donate_url)s\">donations</a>."
+msgstr ""
+"Ur meziant frank ha digoust eo Weblate, deuet mat eo ar <a href="
+"\"%(donate_url)s\">profoù</a> memes tra."
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Diorroet eo Weblate war <a href=\"https://github.com/nijel/weblate\">Github</"
+"a>, gallout a rit forkan anezhañ pe just :"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Stoket eo al lec'hienn web-mañ war <a href=\"https://github.com/nijel/"
+"weblate-web\">Github</a> ivez :"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"Gallout a rit mont e darempred gant <a href=\"mailto:michal@cihar.com?"
+"subject=Weblate\">Michal Čihař</a>; gantañ eo bet savet Weblate."
 [###########################################] 100%
 ```
 
