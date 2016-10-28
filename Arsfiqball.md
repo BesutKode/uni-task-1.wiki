@@ -7,6 +7,7 @@
 - [Find 20 bugs in translation project #2](#find-20-bugs-in-translation-project-2)
  - [weblate/website (ar)](#weblatewebsite-ar)
  - [weblate/website (az)](#weblatewebsite-az)
+ - [weblate/website (be@latin)](#weblatewebsite-belatin)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -577,6 +578,90 @@ msgstr ""
 #~ msgstr ""
 #~ "<a href=\"mailto:michal@cihar.com?subject=Weblate\">Michal Čihař</a> ilə "
 #~ "əlaqə yaradın və ən azından aşağıdakı informasiyaları əlavə edin:"
+[###########################################] 100%
+```
+
+## weblate/website (be@latin)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 4 bugs (XML tags, printf).
+- I accepted 4 bugs.
+
+Command I Used : ``pofilter -t xmltags -t printf locale/be@latin/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2015-06-15 12:56+0200\n"
+"Last-Translator: Michal Čihař <michal@cihar.com>\n"
+"Language-Team: Belarusian (latin) "
+"<https://hosted.weblate.org/projects/weblate/website/be%40latin/>\n"
+"Language: be@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<="
+"4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2.4-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Different number of printf variables
+#: weblate_web/html/base.html:140
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is free software, but welcomes <a href=\"%(donate_url)s"
+#| "\">donations</a>."
+msgid ""
+"Weblate is <a href=\"%(github_url)s\">free software</a> and welcomes <a href="
+"\"%(donate_url)s\">donations</a>."
+msgstr ""
+"Weblate — heta svabodnaje prahramnaje zabiespiačennie, alie vašyja "
+"achviaravannі <a href=\"%(donate_url)s\">vіtajucca</a>."
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate raspracoŭvajecca na <a href=\"https://github.com/nijel/weblate"
+"\">Github</a>. Vy možacie tam jaho forknuć aĺbo prosta:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Hety sajt taksama miescіcca na <a href=\"https://github.com/nijel/weblate-web"
+"\">Github</a>:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"Taksama možna zviazacca z <a href=\"mailto:michal@cihar.com?subject=Weblate"
+"\">Mіchalam Čyharam</a>, aŭtaram Weblate."
 [###########################################] 100%
 ```
 
