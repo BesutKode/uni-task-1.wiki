@@ -65,7 +65,7 @@ msgstr ""
 "Sorry, but configuration matrix for this model has not yet been added. See "
 "<http://wammu.eu/support/bugs/> for information how to report it."
 ```
-Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion gammu-gammu-en_GB.po`  
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion gammu-gammu-id.po`  
 Output :  
 ```
 # (pofilter) printf: Different printf variable: %d
