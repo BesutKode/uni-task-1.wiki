@@ -442,3 +442,388 @@ msgstr "Sind Sie wirklich ein Administrator des {0}-Team?"
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+
+***
+
+Github Project : [Liberapay](https://github.com/liberapay/liberapay.com.git)
+
+Translation Project Page : https://hosted.weblate.org/projects/liberapay/
+
+Bug Description : Consider not translating acronyms: IBAN BIC YYYY-MM-DD MM/YY, Different capitalization, Different spacing around punctuation, Different punctuation at the end
+
+Command : `pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion eo.po`
+
+Output:
+
+```
+# (pofilter) acronyms: Consider not translating acronyms: IBAN
+#, fuzzy
+msgid "IBAN (International Bank Account Number)"
+msgstr "IBKN (Internacia Banko Konto Nombro)"
+
+# (pofilter) acronyms: Consider not translating acronyms: BIC
+msgid "BIC (Bank Identifier Code)"
+msgstr "BIK (Banko Identigilo Kodo)"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "View receipt"
+msgstr "vido kvitanco"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Accept"
+msgstr "akcepti"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Refuse"
+msgstr "rifuzi"
+
+ (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Withdrawal initiated"
+msgstr "retiro komencita"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Withdrawal failure"
+msgstr "retiro fiasko"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Forbidden"
+msgstr "malpermesita"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Upstream Error"
+msgstr "kontraŭflue Eraro"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Legal"
+msgstr "leĝa"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Confirm"
+msgstr "konfirmi"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Accounts Elsewhere"
+msgstr "kontoj Aliloke"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Create"
+msgstr "krei"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Organization Type"
+msgstr "organizo Tipo"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Organization Name"
+msgstr "organizo Nomo"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Given Name"
+msgstr "donita nomo"
+
+# (pofilter) acronyms: Consider not translating acronyms: YYYY-MM-DD
+msgid "YYYY-MM-DD"
+msgstr "JJJJ-MM-TT"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Money"
+msgstr "mono"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Pledges"
+msgstr "promesoj"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Community"
+msgstr "komunumo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Wallet"
+msgstr "monujo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Withdraw money"
+msgstr "retiri monon"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Previous"
+msgstr "antaŭa"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Next"
+msgstr "sekva"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "First"
+msgstr "unua"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Last"
+msgstr "lastaj"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#, python-brace-format
+msgid "Income: {0}/week"
+msgstr "Enspezoj {0} / semajno"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Identity"
+msgstr "identeco"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Email"
+msgstr "retpoŝto"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Username"
+msgstr "uzantonomo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Invite"
+msgstr "inviti"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "About teams"
+msgstr "pri teamoj"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Last Payday"
+msgstr "lasta Payday"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Next Payday"
+msgstr "sekva Payday"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Nominal Take"
+msgstr "nominala Take"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Actual Take"
+msgstr "fakta Take"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Leftover"
+msgstr "sobrantes"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Your donation"
+msgstr "via donaco"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Modify"
+msgstr "redakti"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Pledge"
+msgstr "promeso"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Receive"
+msgstr "ricevi"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Join us"
+msgstr "aliĝi nin"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "View"
+msgstr "vido"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Preview"
+msgstr "antaŭvido"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Switch"
+msgstr "ŝaltilo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Avatar"
+msgstr "avataro"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Avatar source"
+msgstr "avataro fonto"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid ""
+"Warning: Doing this will remove all the tips you are currently receiving.\n"
+"\n"
+"That cannot be undone!"
+msgstr ""
+"Averto: Farado de tiu forigos ĉiom de trinkmonoj kiu vi estas ricevanta nuntempe.\n"
+"\n"
+"Tio nepovas malfariĝi."
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Income history"
+msgstr "enspezoj historio"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Email settings"
+msgstr "retpoŝto agordojn"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Verified"
+msgstr "kontrolita"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Created"
+msgstr "kreitaj"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Modified"
+msgstr "modifita"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgid "Active?"
+msgstr "Aktiva ?"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Income Shares"
+msgstr "enspezoj Akcioj"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Bank Wire"
+msgstr "banko drato"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Amount:"
+msgstr "kvanto:"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Fee:"
+msgstr "kotizo:"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Incorrect password"
+msgstr "malĝustan pasvorton"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#, python-brace-format
+msgid "anonymous donation for your role in the {0} team"
+msgstr "Anonima donaco por via rolo en la {0} teamo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#, python-brace-format
+msgid "donation to {0} for their role in the {1} team"
+msgstr "Donaco al {0} por ilia rolo en la {1} teamo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "refund of anonymous donation"
+msgstr "Repagon de anonima donaco"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#, python-brace-format
+msgid "donation to {0}"
+msgstr "Donaco al {0}"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "View Receipt"
+msgstr "vido kvitanco"
+
+# (pofilter) acronyms: Consider not translating acronyms: MM/YY
+msgid "MM/YY"
+msgstr "MM/JJ"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) acronyms: Consider not translating acronyms: IBAN
+msgid "IBAN"
+msgstr "Internacia Banko Konto Numero."
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) acronyms: Consider not translating acronyms: USA
+msgid "USA"
+msgstr "Usono"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) acronyms: Consider not translating acronyms: UK
+msgid "UK"
+msgstr "Unuiĝinta Reĝlando"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Other"
+msgstr "aliaj"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Name"
+msgstr "nomo"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Legal Information"
+msgstr "laŭleĝa informo"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Quarantine"
+msgstr "kvaranteno"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Chargebacks"
+msgstr "chargebacks"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Wallets"
+msgstr "monujoj"
+
+
+
+
+```
+
+Other Information:
+
+* Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
