@@ -628,12 +628,7 @@ python3 bakuCheck.py /home/bervianto/Documents/besut-kode/id.po
 ```
 
 Output :
-```
-######################################################################
-# Indonesian Kata Baku Checker                                       #
-# Author   : Turfa Auliarachman                                      #
-# Date     : October 23, 2016                                        #
-######################################################################
+```bash
 
 Checker       : Kata Baku Checker
 Line          : 250
