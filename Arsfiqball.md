@@ -14,6 +14,7 @@
  - [weblate/website (gl)](#weblatewebsite-gl)
  - [weblate/website (hu)](#weblatewebsite-hu)
  - [weblate/website (ko)](#weblatewebsite-ko)
+ - [weblate/website (ro)](#weblatewebsite-ro)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -1129,6 +1130,88 @@ msgstr ""
 #~ msgstr ""
 #~ "최소한 다음의 정보를 포함하여 <a href=\"mailto:michal@cihar.com?"
 #~ "subject=Weblate\">Michal Čihař</a>에게 연락하시기 바랍니다:"
+[###########################################] 100%
+```
+
+## weblate/website (ro)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 4 bugs (XML tags, printf).
+- I accepted 2 bugs.
+
+Command I Used : ``pofilter -t xmltags -t printf locale/ro/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-01-14 15:14+0000\n"
+"Last-Translator: Michal Čihař <michal@cihar.com>\n"
+"Language-Team: Romanian "
+"<https://hosted.weblate.org/projects/weblate/website/ro/>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 2.5-dev\n"
+
+# (pofilter) xmltags: Added XML tags
+# (pofilter) printf: Added printf variable: %(donate_url)s
+#: weblate_web/html/base-features.html:47
+#, fuzzy
+#| msgid ""
+#| "Weblate is free software, but welcomes <a href=\"%(donate_url)s"
+#| "\">donations</a>."
+msgid "Weblate is free software, you can run your own instance of it."
+msgstr ""
+"Weblate este un software gratuit, dar salută <a href=\"%(donate_url)s"
+"\">donaţiile</a>."
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Different number of printf variables
+#: weblate_web/html/base.html:140
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is free software, but welcomes <a href=\"%(donate_url)s"
+#| "\">donations</a>."
+msgid ""
+"Weblate is <a href=\"%(github_url)s\">free software</a> and welcomes <a href="
+"\"%(donate_url)s\">donations</a>."
+msgstr ""
+"Weblate este un software gratuit, dar salută <a href=\"%(donate_url)s"
+"\">donaţiile</a>."
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate este dezvoltat pe <a href=\"https://github.com/nijel/weblate"
+"\">Github</a>, poţi crea o ramură sau:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Acest site este stocat pe <a href=\"https://github.com/nijel/weblate-web"
+"\">Github</a> ca:"
 [###########################################] 100%
 ```
 
