@@ -326,7 +326,7 @@ Other Information:
 
 ***
 
-Bug : 10
+Bug : 4
 
 Github Repository : [lmacken/liveusb-creator](https://github.com/lmacken/liveusb-creator)
 
@@ -377,63 +377,6 @@ msgstr ""
 "Kesalahan: Tidak dapat mengatur label atau memperoleh UUID perangkat Anda. "
 "Tidak dapat melanjutkan."
 
-# (pofilter) endwhitespace: Different whitespace at the end
-#~ msgid "Download failed: "
-#~ msgstr "Download gagal:"
-
-# (pofilter) puncspacing: Different spacing around punctuation
-# (pofilter) doublewords: The word 'anda' is repeated
-# (pofilter) doublespacing: Different use of double spaces
-#~ msgid ""
-#~ "Sorry, I'm having trouble encoding the filename of your livecd.  You may "
-#~ "have better luck if you move your ISO to the root of your drive (ie: C:\\)"
-#~ msgstr ""
-#~ "Maaf, Saya mengalami kesulitan pengkodean nama file livecd Anda. Anda "
-#~ "mungkin lebih beruntung jika Anda memindahkan ISO anda ke root drive anda "
-#~ "(yaitu: C: \\)"
-
-# (pofilter) doublespacing: Different use of double spaces
-#~ msgid ""
-#~ "This button will begin the LiveUSB creation process.  This entails "
-#~ "optionally downloading a release (if an existing one wasn't selected),  "
-#~ "extracting the ISO to the USB device, creating the persistent overlay, "
-#~ "and installing the bootloader."
-#~ msgstr ""
-#~ "Tombol ini akan memulai proses pembuatan LiveUSB. Ini memerlukan opsi "
-#~ "download rilis (jika yang sudah ada tidak dipilih), mengekstrak ISO ke "
-#~ "perangkat USB, menciptakan overlay yang tetap, dan menginstal bootloader."
-
-# (pofilter) doublespacing: Different use of double spaces
-#~ msgid ""
-#~ "This button allows you to browse for an existing Live CD ISO that you "
-#~ "have previously downloaded.  If you do not select one, a release will be "
-#~ "downloaded for you automatically."
-#~ msgstr ""
-#~ "Tombol ini memungkinkan Anda untuk menelusuri Live CD yang ada ISO yang "
-#~ "telah Anda download sebelumnya. Jika Anda tidak memilih salah satu, "
-#~ "sebuah rilis akan di-download untuk Anda secara otomatis."
-
-# (pofilter) doublespacing: Different use of double spaces
-#~ msgid ""
-#~ "This is the USB stick that you want to install your Live CD on.  This "
-#~ "device must be formatted with the FAT filesystem."
-#~ msgstr ""
-#~ "Ini adalah USB stick yang Anda ingin instal Live CD. Perangkat ini harus "
-#~ "diformat dengan sistem berkas FAT."
-
-# (pofilter) doublespacing: Different use of double spaces
-#~ msgid ""
-#~ "By allocating extra space on your USB stick for a persistent overlay, you "
-#~ "will be able to store data and make permanent modifications to your live "
-#~ "operating system.  Without it, you will not be able to save data that "
-#~ "will persist after a reboot."
-#~ msgstr ""
-#~ "Dengan mengalokasikan tambahan ruang pada USB stick untuk overlay yang "
-#~ "gigih, Anda akan dapat menyimpan data dan membuat modifikasi permanen "
-#~ "untuk sistem operasi live Anda. Tanpa itu, Anda tidak akan dapat "
-#~ "menyimpan data yang akan bertahan setelah reboot."
-
-
 ```
 
 Other Information:
@@ -442,6 +385,18 @@ Other Information:
 
 ***
 
+Bug : 39
+
+Github Repository : [geany/geany](https://github.com/geany/geany)
+
+Transalation Project Page : Github only
+
+Bug Description : Different space, capitalization, punctuation, and number sentences.
+
+Command I used :
+'''
+pofilter id.po --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=untranslated
+'''
 
 Output :
 
@@ -581,3 +536,273 @@ msgstr "Lain-La_in"
 #: ../src/keybindings.c:323
 msgid "Notebook tab"
 msgstr "Tab Catatan"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/keybindings.c:598
+msgid "Fullscreen"
+msgstr "Layar Penuh"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/keyfile.c:1254
+msgid "Failed to load one or more session files."
+msgstr "Gagal mengangkat satu atau lebih berkas sesi"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) sentencecount: Different number of sentences: 2 ≠ 1
+#: ../src/project.c:188
+#, c-format
+msgid ""
+"Path of the file representing the project and storing its settings. It "
+"should normally have the \"%s\" extension."
+msgstr ""
+"Lokasi berkas merepresentasikan proyek dan menyimpan pengaturannya.Normalnya "
+"memiliki ekstensi \"%s\"."
+
+ (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) doublespacing: Different use of double spaces
+#: ../src/search.c:320
+msgid ""
+"Replace \\\\, \\t, \\n, \\r and \\uXXXX (Unicode characters) with the "
+"corresponding control characters"
+msgstr ""
+"Ganti  \\\\, \\t, \\n, \\r dan  \\uXXXX (Karakter Unicode)dengan karakter "
+"kontrol penggantinya"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) sentencecount: Different number of sentences: 2 ≠ 1
+# (pofilter) doublespacing: Different use of double spaces
+#: ../src/search.c:328
+msgid ""
+"Perform regular expression matching on the whole buffer at once rather than "
+"line by line, allowing matches to span multiple lines.  In this mode, "
+"newline characters are part of the input and can be captured as normal "
+"characters by the pattern."
+msgstr ""
+"Lakukan ekspresi reguler yang cocok pada seluruh buffer sekaligus "
+"daripadabaris per baris, mengizinkan yang cocok untuk dibentangkan beberapa "
+"baris.Dalam mode ini, karakter baris baru merupakan bagian dari masukan dan "
+"ditangkapsebagai karakter biasa oleh pola tersebut."
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/search.c:963
+msgid "See grep's manual page for more information"
+msgstr "Lihatlah panduan Grep untuk informasi lebih lanjut"
+
+# (pofilter) doublespacing: Different use of double spaces
+#: ../src/symbols.c:2113
+#, c-format
+msgid "Definition of \"%s\" not found."
+msgstr "Definisi dari  \"%s\" tidak ditemukan."
+
+# (pofilter) sentencecount: Different number of sentences: 1 ≠ 2
+# (pofilter) simplecaps: Different capitalization
+#: ../src/toolbar.c:74
+msgid ""
+"Open a color chooser dialog, to interactively pick colors from a palette"
+msgstr ""
+"Buka dialog pelet warna. Membantu mengetahui kode heksadesimal dari warna "
+"yang diinginkan secara interaktif"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/sidebar.c:731 ../plugins/filebrowser.c:670
+msgid "_Find in Files..."
+msgstr "_Cari di Berkas"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/classbuilder.c:577
+msgid "Constructor type:"
+msgstr "Tipe Constructor:"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/htmlchars.c:234
+msgid "Mathematical characters"
+msgstr "Karakter Matematis"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/htmlchars.c:275
+msgid "Technical characters"
+msgstr "Karakter Teknis"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/htmlchars.c:283
+msgid "Arrow characters"
+msgstr "Karakter Panah"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/htmlchars.c:296
+msgid "Punctuation characters"
+msgstr "Karakter Tanda Baca"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../plugins/htmlchars.c:312
+msgid "Miscellaneous characters"
+msgstr "Karakter Lainnya"
+
+# (pofilter) endpunc: Different punctuation at the end
+#. LaTeX
+#: ../plugins/export.c:762
+msgid "As _LaTeX..."
+msgstr "Sebagai _LaTeX"
+'''
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+
+***
+
+Bug : 26
+
+Github Repository : [geany/geany](https://github.com/geany/geany)
+
+Transalation Project Page : Github only
+
+Bug Description : False Spelling
+
+Command I used :
+```
+python3 bakuCheck.py /home/bervianto/Documents/besut-kode/id.po
+```
+
+Output :
+```
+######################################################################
+# Indonesian Kata Baku Checker                                       #
+# Author   : Turfa Auliarachman                                      #
+# Date     : October 23, 2016                                        #
+######################################################################
+
+Checker       : Kata Baku Checker
+Line          : 250
+Original text : ...asi yang dimasukkan disini akan menjadi path "
+Message       : The correct word for 'disini' is 'di sini'
+
+Checker       : Kata Baku Checker
+Line          : 647
+Original text : ..."bungkus\" ke baris dibawahnya. "
+Message       : The correct word for 'dibawah' is 'di bawah'
+
+Checker       : Kata Baku Checker
+Line          : 1033
+Original text : msgstr "Tampilkan nomer baris"
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1037
+Original text : ...ni akan menampilkan nomer urut baris"
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1048
+Original text : ...sedikit di kanannya nomer baris, yang bisa "
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1353
+Original text : msgstr "Nomer versi yang secara i...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1451
+Original text : msgstr "Cetak nomer baris"
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1455
+Original text : msgstr "Tambahkan nomer baris ke halaman ya...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1459
+Original text : msgstr "Cetak nomer halaman"
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1465
+Original text : "Tambahkan nomer halaman di bagian b...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1465
+Original text : ...ing-masing halaman. Nomer halaman "
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1477
+Original text : ...laman yang memiliki nomer halaman, nama "
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 1606
+Original text : "Ijinkan VTE untuk meneri...
+Message       : The correct word for 'ijin' is 'izin'
+
+Checker       : Kata Baku Checker
+Line          : 2361
+Original text : ...si tidak ditemukan, silahkan kunjungi http://www...
+Message       : The correct word for 'silahkan' is 'silakan'
+
+Checker       : Kata Baku Checker
+Line          : 2426
+Original text : "Masukkan teks disini, semua teks yang di...
+Message       : The correct word for 'disini' is 'di sini'
+
+Checker       : Kata Baku Checker
+Line          : 2528
+Original text : ...ntah dan directory, detilnya "
+Message       : The correct word for 'detil' is 'detail'
+
+Checker       : Kata Baku Checker
+Line          : 3820
+Original text : ...papun yang Anda mau disini. Gunakan area ini u...
+Message       : The correct word for 'disini' is 'di sini'
+
+Checker       : Kata Baku Checker
+Line          : 3832
+Original text : "Atur nomer kolom inisial untuk...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 3870
+Original text : msgstr "Atur nomer baris inisial untuk...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 4105
+Original text : msgstr "_Ijinkan"
+Message       : The correct word for 'ijin' is 'izin'
+
+Checker       : Kata Baku Checker
+Line          : 4144
+Original text : "Disini Anda bisa mengubah ...
+Message       : The correct word for 'disini' is 'di sini'
+
+Checker       : Kata Baku Checker
+Line          : 4363
+Original text : "penggunaan regex, silahkan membaca dokumentasi...
+Message       : The correct word for 'silahkan' is 'silakan'
+
+Checker       : Kata Baku Checker
+Line          : 5119
+Original text : msgstr "Lompat ke nomer baris yang dimasukk...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 5744
+Original text : msgstr "Sel_ipkan nomer baris"
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 5749
+Original text : "Selipkan nomer baris sebelum masin...
+Message       : The correct word for 'nomer' is 'nomor'
+
+Checker       : Kata Baku Checker
+Line          : 5983
+Original text : ...ntuk berkas backup (detilnya lihat \"man strf...
+Message       : The correct word for 'detil' is 'detail'
+```
+
+Other Information:
+
+* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
