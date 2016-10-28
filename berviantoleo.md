@@ -606,7 +606,7 @@ msgstr "Karakter Lainnya"
 #: ../plugins/export.c:762
 msgid "As _LaTeX..."
 msgstr "Sebagai _LaTeX"
-'''
+```
 
 Other Information:
 
@@ -628,6 +628,7 @@ python3 bakuCheck.py /home/bervianto/Documents/besut-kode/id.po
 ```
 
 Output :
+
 ```bash
 
 Checker       : Kata Baku Checker
