@@ -136,7 +136,7 @@ Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
-* Pull Request Sent
+* Pull Request Merged
 
 ***
 
