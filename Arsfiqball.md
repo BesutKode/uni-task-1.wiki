@@ -12,6 +12,7 @@
  - [weblate/website (ca)](#weblatewebsite-ca)
  - [weblate/website (fi)](#weblatewebsite-fi)
  - [weblate/website (gl)](#weblatewebsite-gl)
+ - [weblate/website (hu)](#weblatewebsite-hu)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -958,6 +959,74 @@ msgid ""
 msgstr ""
 "Tamén pode contactar con <a href=\"mailto:michal@cihar.com?subject=Weblate"
 "\">Michal Čihař</a> que é o autor do Weblate."
+[###########################################] 100%
+```
+## weblate/website (hu)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 3 bugs (XML tags, printf).
+- I accepted 3 bugs.
+
+Command I Used : ``pofilter -t xmltags -t printf locale/hu/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-01-13 08:02+0000\n"
+"Last-Translator: Michal Čihař <michal@cihar.com>\n"
+"Language-Team: Hungarian "
+"<https://hosted.weblate.org/projects/weblate/website/hu/>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.5-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"A Weblate fejlesztése <a href=\"https://github.com/nijel/weblate\">Github</"
+"a> felett történik, forkolhatja ott vagy egyszerűen:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"Ez a weboldal is <a href=\"https://github.com/nijel/weblate-web\">Github</a>-"
+"on fut:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"A Weblate alkotójával, <a href=\"mailto:michal@cihar.com?subject=Weblate"
+"\">Michal Čihař</a>-ral is kapcsolatba léphet."
 [###########################################] 100%
 ```
 
