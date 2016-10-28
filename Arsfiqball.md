@@ -6,6 +6,7 @@
  - [weblate/website (it)](#weblatewebsite-it)
 - [Find 20 bugs in translation project #2](#find-20-bugs-in-translation-project-2)
  - [weblate/website (ar)](#weblatewebsite-ar)
+ - [weblate/website (az)](#weblatewebsite-az)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -516,6 +517,66 @@ msgstr[2] "إثنان"
 msgstr[3] "قليل من"
 msgstr[4] "كثير من"
 msgstr[5] "أخرى"
+[###########################################] 100%
+```
+
+## weblate/website (az)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 3 bugs (XML tags, printf).
+- I accepted 1 bugs.
+- and 2 bugs is not used (commented)
+
+Command I Used : ``pofilter -t xmltags -t printf locale/az/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-10-21 19:56+0000\n"
+"Last-Translator: Sevdimali İsa <sevdimaliisayev@mail.ru>\n"
+"Language-Team: Azerbaijani "
+"<https://hosted.weblate.org/projects/weblate/website/az/>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.9-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"Ayrıca Weblate-in yaradıcısı <a href=\"mailto:michal@cihar.com?"
+"subject=Weblate\">Michal Čihař</a>, ilə də əlaqə qura bilərsiniz."
+
+# (pofilter) xmltags: Different XML tags
+#~ msgid ""
+#~ "Please contact <a href=\"mailto:michal@cihar.com\">Michal Čihař</a> for "
+#~ "more details."
+#~ msgstr ""
+#~ "Zəhmət olmasa ətarflı məlumat üçün <a href=\"mailto:michal@cihar.com?"
+#~ "subject=Weblate\">Michal Čihař</a> ilə əlaqə yaradın."
+
+# (pofilter) xmltags: Different XML tags
+#~ msgid ""
+#~ "Contact <a href=\"mailto:michal@cihar.com\">Michal Čihař</a> and include "
+#~ "at least following information:"
+#~ msgstr ""
+#~ "<a href=\"mailto:michal@cihar.com?subject=Weblate\">Michal Čihař</a> ilə "
+#~ "əlaqə yaradın və ən azından aşağıdakı informasiyaları əlavə edin:"
 [###########################################] 100%
 ```
 
