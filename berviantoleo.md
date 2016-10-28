@@ -106,7 +106,7 @@ Other Information:
 
 ***
 
-Bug : 23
+Bug : 15
 
 Github Repository : [bbidulock/icewm](https://github.com/bbidulock/icewm)
 
@@ -204,48 +204,11 @@ msgstr "Gulung Bawah"
 msgid "_OK"
 msgstr "_Ya"
 
-# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
-#: src/ypaths.cc:182
-#, fuzzy, c-format
-msgid "Could not find image: %s"
-msgstr "Tidak dapat mencari piksel map %s"
-
 # (pofilter) brackets: Missing '(', ')'
 #: src/ypixbuf.cc:576 src/ypixbuf.cc:725
 #, c-format
 msgid "%s:%d: %d bit visuals are not supported (yet)"
 msgstr "%s:%d: %d bit visuals tidak didukung lagi"
-
-# (pofilter) simplecaps: Different capitalization
-# (pofilter) startcaps: Different capitalization at the start
-#~ msgid "program label expected"
-#~ msgstr "Diperkiran label program"
-
-# (pofilter) simplecaps: Different capitalization
-# (pofilter) startcaps: Different capitalization at the start
-#~ msgid "icon name expected"
-#~ msgstr "Diperkirakan nama ikon"
-
-# (pofilter) simplecaps: Different capitalization
-# (pofilter) startcaps: Different capitalization at the start
-#~ msgid "unknown action"
-#~ msgstr "Aksi tidak diketahui"
-
-# (pofilter) simplecaps: Different capitalization
-#~ msgid "Failed to execute %s: %s"
-#~ msgstr "Gagal Mengeksekusi %s: %s"
-
-# (pofilter) simplecaps: Different capitalization
-#~ msgid "Identifier expected"
-#~ msgstr "Diperkirakan ada Identifiernya"
-
-# (pofilter) endpunc: Different punctuation at the end
-#~ msgid "Compiled with DEBUG flag. Debugging messages will be printed."
-#~ msgstr "Di kompile dengan DEBUG flag. Pesan debug akan ditampilkan"
-
-# (pofilter) brackets: Added ')'
-#~ msgid "%s:%d: Failed to copy drawable 0x%x to pixel buffer (%d:%d-%dx%d"
-#~ msgstr "%s:%d: Gagal menyalin drawable 0x%x ke piksel buffer (%d:%d-%dx%d)"
 
 ```
 
@@ -399,7 +362,7 @@ pofilter id.po --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter
 '''
 
 Output :
-
+```bash
 # (pofilter) endwhitespace: Different whitespace at the end
 #: ../geany.desktop.in.h:3
 msgid "A fast and lightweight IDE using GTK+"
@@ -805,4 +768,4 @@ Message       : The correct word for 'detil' is 'detail'
 
 Other Information:
 
-* Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Using [KataBakuChecker](https://github.com/turfaa/IndonesianKataBakuChecker)
