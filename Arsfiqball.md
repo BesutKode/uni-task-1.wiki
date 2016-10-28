@@ -13,6 +13,7 @@
  - [weblate/website (fi)](#weblatewebsite-fi)
  - [weblate/website (gl)](#weblatewebsite-gl)
  - [weblate/website (hu)](#weblatewebsite-hu)
+ - [weblate/website (ko)](#weblatewebsite-ko)
 - [Fix 20 or more bugs](#fix-20-or-more-bugs)
 - [Find one more bug](#find-one-more-bug)
 
@@ -532,7 +533,7 @@ Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/]
 Bug Description :<br/>
 - Pofilter found 3 bugs (XML tags, printf).
 - I accepted 1 bugs.
-- and 2 bugs is not used (commented)
+- and 2 bugs are not used (commented)
 
 Command I Used : ``pofilter -t xmltags -t printf locale/az/LC_MESSAGES/django.po`` <br/>
 Output: <br/>
@@ -961,6 +962,7 @@ msgstr ""
 "\">Michal Čihař</a> que é o autor do Weblate."
 [###########################################] 100%
 ```
+
 ## weblate/website (hu)
 Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
 Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
@@ -1027,6 +1029,106 @@ msgid ""
 msgstr ""
 "A Weblate alkotójával, <a href=\"mailto:michal@cihar.com?subject=Weblate"
 "\">Michal Čihař</a>-ral is kapcsolatba léphet."
+[###########################################] 100%
+```
+
+## weblate/website (ko)
+Github Repository: [WeblateOrg/website](https://github.com/WeblateOrg/website) <br/>
+Translation Project Page: [https://hosted.weblate.org/projects/weblate/website/](https://hosted.weblate.org/projects/weblate/website/) <br/>
+Bug Description :<br/>
+- Pofilter found 6 bugs (XML tags, printf).
+- I accepted 3 bugs.
+- and 2 bugs are not used (commented)
+
+Command I Used : ``pofilter -t xmltags -t printf locale/ko/LC_MESSAGES/django.po`` <br/>
+Output: <br/>
+```bash
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: weblate@lists.cihar.com\n"
+"POT-Creation-Date: 2016-09-15 16:27+0200\n"
+"PO-Revision-Date: 2016-10-15 11:03+0000\n"
+"Last-Translator: SDSkyKlouD <koongchi135@gmail.com>\n"
+"Language-Team: Korean "
+"<https://hosted.weblate.org/projects/weblate/website/ko/>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2.9-dev\n"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Different number of printf variables
+#: weblate_web/html/base.html:140
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is free software, but welcomes <a href=\"%(donate_url)s"
+#| "\">donations</a>."
+msgid ""
+"Weblate is <a href=\"%(github_url)s\">free software</a> and welcomes <a href="
+"\"%(donate_url)s\">donations</a>."
+msgstr ""
+"Weblate는 자유 소프트웨어이지만, <a href=\"%(donate_url)s\">기부금</a>은 환영"
+"합니다."
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "Weblate is being developed on <a href=\"https://github.com/nijel/weblate"
+#| "\">Github</a>, you can fork it there or just:"
+msgid ""
+"Weblate is being developed on <a href=\"%(url)s\">Github</a>, you can fork "
+"it there or just:"
+msgstr ""
+"Weblate는 <a href=\"https://github.com/nijel/weblate\">Github</a>에서 개발되"
+"고 있습니다, 당신은 포크하거나 다음과 같이 하면 됩니다:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(url)s
+#: weblate_web/html/contribute.html:31
+#, fuzzy, python-format
+#| msgid ""
+#| "This website is stored on <a href=\"https://github.com/nijel/weblate-web"
+#| "\">Github</a> as well:"
+msgid "This website is stored on <a href=\"%(url)s\">Github</a> as well:"
+msgstr ""
+"물론 이 웹사이트도 <a href=\"https://github.com/nijel/weblate-web\">Github</"
+"a>에 저장되어 있습니다:"
+
+# (pofilter) xmltags: Different XML tags
+# (pofilter) printf: Missing printf variable: %(contact_link)s
+#: weblate_web/html/support.html:45
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also contact <a href=\"mailto:michal@cihar.com?subject=Weblate"
+#| "\">Michal Čihař</a>, who is author of Weblate."
+msgid ""
+"You can also contact <a href=\"%(contact_link)s\">Michal Čihař</a>, who is "
+"author of Weblate for consulting services."
+msgstr ""
+"Weblate의 저자인 <a href=\"mailto:michal@cihar.com?subject=Weblate\">Michal "
+"Čihař</a>에게도 연락할 수 있습니다."
+
+# (pofilter) xmltags: Different XML tags
+#~ msgid ""
+#~ "Please contact <a href=\"mailto:michal@cihar.com\">Michal Čihař</a> for "
+#~ "more details."
+#~ msgstr ""
+#~ "세부 사항은 <a href=\"mailto:michal@cihar.com?subject=Weblate\">Michal "
+#~ "Čihař</a>에게 연락하여 주십시요."
+
+# (pofilter) xmltags: Different XML tags
+#~ msgid ""
+#~ "Contact <a href=\"mailto:michal@cihar.com\">Michal Čihař</a> and include "
+#~ "at least following information:"
+#~ msgstr ""
+#~ "최소한 다음의 정보를 포함하여 <a href=\"mailto:michal@cihar.com?"
+#~ "subject=Weblate\">Michal Čihař</a>에게 연락하시기 바랍니다:"
 [###########################################] 100%
 ```
 
