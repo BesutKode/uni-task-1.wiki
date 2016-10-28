@@ -19,6 +19,73 @@ File checksum calculated by phone doesn't match with value calculated by Gammu. 
  - Use "an" instead of 'a' if the following word starts with a vowel sound, e.g. 'an article', 'an hour'
  - Possible spelling mistake found
 ```
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion gammu-gammu-en_GB.po`  
+Output :  
+```
+# (pofilter) numbers: Different numbers
+#: gammu/gammu.c:332
+#, fuzzy
+#| msgid ""
+#| "Copyright (C) 2003 - 2012 Michal Cihar <michal@cihar.com> and other "
+#| "authors."
+msgid ""
+"Copyright (C) 2003 - 2016 Michal Cihar <michal@cihar.com> and other authors."
+msgstr ""
+"Copyright (C) 2003 - 2012 Michal Cihar <michal@cihar.com> and other authors."
+
+# (pofilter) printf: Missing printf variable: %s
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) brackets: Missing '[', ']'
+#: gammu/gammu.c:91
+#, fuzzy, c-format
+msgid "[Gammu version %s]"
+msgstr "Gammu version"
+
+# (pofilter) numbers: Different numbers
+#: gammu-detect/main.c:85
+#, fuzzy
+#| msgid ""
+#| "Copyright (C) 2010 - 2011 Michal Cihar <michal@cihar.com> and other "
+#| "authors."
+msgid ""
+"Copyright (C) 2010 - 2016 Michal Cihar <michal@cihar.com> and other authors."
+msgstr ""
+"Copyright (C) 2010 - 2011 Michal Cihar <michal@cihar.com> and other authors."
+
+# (pofilter) urls: Different URLs
+#: gammu/depend/nokia/dct4.c:303
+#, fuzzy
+#| msgid ""
+#| "Sorry, but configuration matrix for this model has not yet been added. "
+#| "See <http://wammu.eu/support/bugs/> for information how to report it."
+msgid ""
+"Sorry, but configuration matrix for this model has not yet been added. See "
+"<https://wammu.eu/support/bugs/> for information how to report it."
+msgstr ""
+"Sorry, but configuration matrix for this model has not yet been added. See "
+"<http://wammu.eu/support/bugs/> for information how to report it."
+```
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion gammu-gammu-en_GB.po`  
+Output :  
+```
+# (pofilter) printf: Different printf variable: %d
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid "Action:   %s"
+#~ msgstr "Lokasi %d"
+
+# (pofilter) brackets: Missing '(', ')'
+#~ msgid "Mobile number (work)"
+#~ msgstr "Nomor ponsel"
+
+# (pofilter) brackets: Missing '(', ')'
+#~ msgid "Mobile number (home)"
+#~ msgstr "Nomor ponsel"
+
+# (pofilter) printf: Missing printf variable: %s
+# (pofilter) doublespacing: Different use of double spaces
+#~ msgid "Number:   %s"
+#~ msgstr "Jumlah bit"
+```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
