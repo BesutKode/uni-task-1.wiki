@@ -456,3 +456,128 @@ msgstr "Sebuah IDE yang cepat dan ringan menggunakan GTK+ "
 msgid "Auto-indent mode:"
 msgstr "Mode Indent-Otomatis:"
 
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:220
+msgid "Background"
+msgstr "Latar Belakang"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:264
+msgid "<b>Tool paths</b>"
+msgstr "<b>Lokasi Tool</b>"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../data/geany.glade.h:334
+msgid ""
+"Run programs in VTE instead of opening a terminal emulation window. Please "
+"note, programs executed in VTE cannot be stopped"
+msgstr ""
+"Jalankan program di dalam VTE ketimbang membuka terminal emulasi baru. "
+"Perhatikan, program yang dijalankan di dalam VTE tidak dapat dihentikan."
+
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:340
+msgid "<b>Various preferences</b>"
+msgstr "<b>Preferensi Lain-Lain</b>"
+
+
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:341 ../src/prefs.c:1622
+msgid "Various"
+msgstr "Lain-Lain"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:399
+msgid "Full_screen"
+msgstr "Layar _Penuh"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../data/geany.glade.h:407
+msgid "_Auto-indentation"
+msgstr "_Indentasi Otomatis"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#: ../src/about.c:234
+#, c-format
+msgid "(built on or after %s)"
+msgstr "(Dibangun pada atau setelah %s)"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/about.c:282
+msgid "Developers"
+msgstr "Para Pengembang"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/about.c:330
+msgid "Translators"
+msgstr "Para Penerjemah"
+
+# (pofilter) doublespacing: Different use of double spaces
+#. fall back to %d
+#: ../src/build.c:710
+#, c-format
+msgid "failed to substitute %%p, no project active"
+msgstr "gagal mengganti  %%p, tidak ada proyek yang aktif"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/build.c:1016
+msgid "Compilation failed."
+msgstr "Kompilasi gagal!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/build.c:1030
+msgid "Compilation finished successfully."
+msgstr "Kompilasi sukses!"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/callbacks.c:1468
+msgid "Check the path setting in Filetype configuration."
+msgstr "Periksa pengaturan lokasi di konfigurasi Tipeberkas"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startpunc: Different punctuation at the start
+#: ../src/dialogs.c:783
+msgid "_Don't save"
+msgstr "_Jangan Simpan"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/document.c:1483
+#, c-format
+msgid "File %s reloaded."
+msgstr "Berkas %s dibuka ulang"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) sentencecount: Different number of sentences: 3 ≠ 2
+#: ../src/document.c:1614
+msgid ""
+"The buffer's previous state is stored in the history and undoing restores "
+"it. You can disable this by discarding the history upon reload. This message "
+"will not be displayed again but Your choice can be changed in the various "
+"preferences."
+msgstr ""
+"Kondisi buffer sebelumnya tersimpan di sejarah dan membatalkan "
+"pengembaliannya.Anda dapat menonaktifkannya dengan membatalkan sejarah saat "
+"memuat ulang. Pesanini tidak akan ditampilkan lagi, tetapi pilihan Anda "
+"tidak dapat diubah dalamberbagai preferensi."
+
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) printf: Different number of printf variables
+#: ../src/document.c:1618
+msgid "The file has been reloaded."
+msgstr "Berkas %s telah dibuka ulang"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: ../src/document.c:2044 ../src/document.c:3617
+msgid "_Overwrite"
+msgstr "_Timpa?"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/filetypes.c:434
+msgid "M_iscellaneous"
+msgstr "Lain-La_in"
+
+# (pofilter) simplecaps: Different capitalization
+#: ../src/keybindings.c:323
+msgid "Notebook tab"
+msgstr "Tab Catatan"
