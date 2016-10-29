@@ -1,4 +1,3 @@
----
 Github Repository : [openSUSE/libgnomesu](https://github.com/openSUSE/libgnomesu)  
 Translation Project Page : [https://l10n.opensuse.org/projects/libgnomesu/](https://l10n.opensuse.org/projects/libgnomesu/)  
 Bug Description : Different Capitalization, Punctuation and Quotation Marks
