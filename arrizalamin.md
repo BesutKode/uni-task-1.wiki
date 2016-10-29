@@ -1,3 +1,15 @@
+Github Repository : [binary-com/binary-next-gen](https://github.com/binary-com/binary-next-gen)  
+Translation Project Page : [https://hosted.weblate.org/projects/binary-app/next-gen-app](https://hosted.weblate.org/projects/binary-app/next-gen-app)  
+Bug Description : Spelling Mistake  
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion binary-app-next-gen-app-id.po`  
+Output :  
+```
+# (pofilter) simplecaps: Different capitalization
+msgid "Withdrawal limit"
+msgstr "Batas Penarikan"
+```
+
+---
 Github Repository : [gammu/gammu](https://github.com/gammu/gammu/)  
 Translation Project Page : [https://hosted.weblate.org/projects/gammu/gammu](https://hosted.weblate.org/projects/gammu/gammu)  
 Bug Description : Spelling Mistake  
@@ -86,7 +98,6 @@ Output :
 #~ msgid "Number:   %s"
 #~ msgstr "Jumlah bit"
 ```
-Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
 Github Repository : [necrose99/qt4-fsarchiver](https://github.com/necrose99/qt4-fsarchiver)  
@@ -130,7 +141,6 @@ how  Note about the programm qt4-fsarchiver
  - Possible typo: you repeated a whitespace
  - Possible spelling mistake found
 ```
-Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
 Github Repository : [openSUSE/zypper](https://github.com/openSUSE/zypper)  
@@ -150,7 +160,6 @@ installed)
  out of (
  - Unpaired symbol: ')' seems to be missing
 ```
-Other Information : Using [languagetool.org](https://languagetool.org/) Public API
 
 ---
 Github Repository : [gnunn1/terminix](https://github.com/gnunn1/terminix)  
@@ -200,4 +209,3 @@ msgstr "Ubah Nama Sesi"
 msgid "Open"
 msgstr "Buka…"
 ```
-Other Information : Using [languagetool.org](https://languagetool.org/) Public API
