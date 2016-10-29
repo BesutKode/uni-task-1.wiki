@@ -17,6 +17,10 @@ Github : [Tiled](https://github.com/bjorn/tiled)
 Translation Project Page : [https://hosted.weblate.org/projects/tiled/]
 
 ###@arrizalamin
+Github : https://github.com/binary-com/binary-next-gen
+
+Translation Project Page : https://hosted.weblate.org/projects/binary-app/next-gen-app
+
 Github : https://github.com/necrose99/qt4-fsarchiver
 
 Translation Project Page : https://hosted.weblate.org/projects/qt4-fsarchiver/master/
