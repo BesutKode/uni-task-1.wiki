@@ -1,6 +1,50 @@
+Github Repository : [Neamar/KISS](https://github.com/Neamar/KISS)  
+Translation Project Page : [https://hosted.weblate.org/projects/kiss/strings](https://hosted.weblate.org/projects/kiss/strings)  
+Bug Description :   
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion binary-app-next-gen-app-id.po`  
+Output :  
+```
+# (pofilter) startcaps: Different capitalization at the start
+msgctxt "ui_empty_3_sub"
+msgid "KISS launcher learns from your habits"
+msgstr "launcher KISS belajar dari kebiasaan anda"
+
+# (pofilter) simplecaps: Different capitalization
+msgctxt "phone_name"
+msgid "Phone numbers"
+msgstr "Nomor Telepon"
+
+# (pofilter) simplecaps: Different capitalization
+#, fuzzy
+msgctxt "history_onclick_name"
+msgid "Show history on touch"
+msgstr "UI Minimalistik: Tampilkan riwayat saat menyentuh"
+
+# (pofilter) startcaps: Different capitalization at the start
+msgctxt "history_mode_name"
+msgid "History mode"
+msgstr "mode Riwayat"
+
+# (pofilter) endpunc: Different punctuation at the end
+msgctxt "toggles_prefix"
+msgid "Toggle: "
+msgstr "Toggle : "
+
+# (pofilter) simplecaps: Different capitalization
+msgctxt "theme_name"
+msgid "Theme interface"
+msgstr "Antarmuka Tema"
+
+# (pofilter) doublequoting: Different quotation marks
+msgctxt "ui_item_phone"
+msgid "Call “%s”"
+msgstr "Panggil \"%s\""
+```
+
+---
 Github Repository : [binary-com/binary-next-gen](https://github.com/binary-com/binary-next-gen)  
 Translation Project Page : [https://hosted.weblate.org/projects/binary-app/next-gen-app](https://hosted.weblate.org/projects/binary-app/next-gen-app)  
-Bug Description : Spelling Mistake  
+Bug Description : Different Capitalization  
 Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion binary-app-next-gen-app-id.po`  
 Output :  
 ```
