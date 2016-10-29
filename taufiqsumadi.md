@@ -136,7 +136,7 @@ Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 
-* Pull Request Merged
+* Pull Request [Merged](https://github.com/liberapay/liberapay.com/pull/426)
 
 ***
 
@@ -206,6 +206,7 @@ msgstr "Transakce poplatku by byla vysoká: {0} % ({1} / {2}). Chcete přesto po
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/bd636dc7525a22e90a7cae7ee926c0d188e49f60)
 
 ***
 
@@ -442,7 +443,7 @@ msgstr "Sind Sie wirklich ein Administrator des {0}-Team?"
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
-
+* Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/8a66083de35dd5f9f0368f84257e50623a2b0c04)
 
 ***
 
@@ -818,12 +819,10 @@ msgstr "chargebacks"
 # (pofilter) startcaps: Different capitalization at the start
 msgid "Wallets"
 msgstr "monujoj"
-
-
-
-
 ```
 
 Other Information:
 
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/0f7536da6eea7b4589f012e155a220d0df1f9b53)
+* Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/799ca388ef8f42e25446cceced15931dd6a6d423)
