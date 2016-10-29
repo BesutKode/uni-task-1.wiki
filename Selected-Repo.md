@@ -17,10 +17,6 @@ Github : [Tiled](https://github.com/bjorn/tiled)
 Translation Project Page : [https://hosted.weblate.org/projects/tiled/]
 
 ###@arrizalamin
-Github : https://github.com/OpenOrienteering/mapper
-
-Translation Project Page : https://hosted.weblate.org/projects/openorienteering/mapper
-
 Github : https://github.com/necrose99/qt4-fsarchiver
 
 Translation Project Page : https://hosted.weblate.org/projects/qt4-fsarchiver/master/
