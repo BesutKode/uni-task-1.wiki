@@ -114,3 +114,52 @@ msgid "annotate"
 msgstr "rašyti (daryti) pastaba(-as)"
 ```
 Other Information : Using [languagetool.org](https://languagetool.org/) Public API
+
+---
+Github Repository : [fr3ts0n/AndrOBD/wiki](https://github.com/fr3ts0n/AndrOBD/wiki)  
+Translation Project Page : [https://hosted.weblate.org/projects/androbd/](https://hosted.weblate.org/projects/androbd/)  
+Bug Description : Different Capitalization
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy glossary-androbd-en.po`  
+Output :  
+```
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) acronyms: Consider not translating acronyms: NRC
+msgid "NRC"
+msgstr "Negative result code"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) acronyms: Consider not translating acronyms: VIN
+msgid "VIN"
+msgstr "Vehicle identification number"
+```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
+
+---
+Github Repository : [osmandapp/Osmand](https://github.com/osmandapp/Osmand)  
+Translation Project Page : [https://hosted.weblate.org/projects/osmand/](https://hosted.weblate.org/projects/osmand/)  
+Bug Description : Different Capitalization, Punctuation and Quotation
+Command : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy glossary-osmand-hu.po`  
+Output :  
+```
+# (pofilter) singlequoting: Different quotation marks
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Bathroom Furnishing Store"
+msgstr "' Fürdőszoba-felszerelés és -fürdőszobabútor bolt'"
+
+# (pofilter) singlequoting: Different quotation marks
+# (pofilter) startpunc: Different punctuation at the start
+msgid "Copy Store"
+msgstr "'Fénymásoló '"
+
+# (pofilter) filepaths: Different file paths
+msgid "Dojo / Martial Arts Academy"
+msgstr "Harcművészeti edzőterem - dojo"
+
+# (pofilter) singlequoting: Different quotation marks
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) startcaps: Different capitalization at the start
+msgid "Food Bank"
+msgstr "' Élelmiszerbank '"
+```
+Other Information : Using [languagetool.org](https://languagetool.org/) Public API
