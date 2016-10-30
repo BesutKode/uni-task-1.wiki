@@ -118,7 +118,7 @@ Errors  Filename
 
 Other Information : Using [Dennis](https://github.com/willkg/dennis)
 ***
-Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Interface](https://hosted.weblate.org/projects/uh/uh/)**
+Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Interface](https://hosted.weblate.org/projects/uh/uh/)**<br>
 Bug Description : Different punctuation at the end of the string<br>
 Command : `D:\Github> pofilter -t endpunc --lang=id unknown-horizons/po/uh/id.po`<br>
 Output : <br>
@@ -260,7 +260,7 @@ msgid "Discard all resources"
 msgstr "(kehilangan semua sumber daya)"
 ```
 ***
-Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Interface](https://hosted.weblate.org/projects/uh/uh/)** <br
+Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Interface](https://hosted.weblate.org/projects/uh/uh/)** <br>
 Bug Description : Different capitalization at the start, There may be an update with the program<br>
 Command : `D:\Github> pofilter -t startcaps --lang=id unknown-horizons/po/uh/id.po`<br>
 Output : <br>
@@ -331,6 +331,7 @@ msgstr "Cadangan tanah liat"
 #~ msgid "Chinese"
 #~ msgstr "kebahagiaan"
 ```
+***
 Translatation Page : [Unknown Horizons](https://hosted.weblate.org/projects/uh) / **[Terminology](https://github.com/unknown-horizons/unknown-horizons/tree/master/po/terminology) (GitHub Only)** <br>
 Bug Description : Different capitalization at the start of the strings<br>
 Command : `D:\GitHub> pofilter -t startcaps --lang=id unknown-horizons/po/terminology/id.po`<br>
