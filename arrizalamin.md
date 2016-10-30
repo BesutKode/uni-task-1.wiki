@@ -39,6 +39,29 @@ msgstr "Antarmuka Tema"
 msgctxt "ui_item_phone"
 msgid "Call “%s”"
 msgstr "Panggil \"%s\""
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#, fuzzy
+msgctxt "favorites_hide"
+msgid "Hide Favorites Bar"
+msgstr "UI Minimalis: Sembunyikan Batang Favorit"
+
+# (pofilter) doublequoting: Different quotation marks
+# (pofilter) startpunc: Different punctuation at the start
+msgctxt "ui_item_search"
+msgid "Search %1$s for “%2$s”"
+msgstr "%1$s Cari \"%2$s\""
+
+# (pofilter) simplecaps: Different capitalization
+msgctxt "ui_item_contact_hint_message"
+msgid "Message"
+msgstr "SMS"
 ```
 
 ---
@@ -252,4 +275,66 @@ msgstr "Ubah Nama Sesi"
 #, fuzzy
 msgid "Open"
 msgstr "Buka…"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#: source/gx/terminix/profilewindow.d:511
+#, fuzzy
+msgid "Select Badge Color"
+msgstr "Pilih Semua"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#: source/gx/terminix/prefwindow.d:680
+#, fuzzy
+msgid "Show the terminal title even if its the only terminal"
+msgstr "Atur direktori kerja terminal"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#: source/gx/terminix/prefwindow.d:658
+#, fuzzy
+msgid "Default session name"
+msgstr "Ubah Nama Sesi"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#: source/gx/terminix/prefwindow.d:720
+#, fuzzy
+msgid "Terminal height"
+msgstr "Terminal"
+
+# (pofilter) isfuzzy: Check if the unit has been marked fuzzy.
+#
+#         If a message is marked fuzzy in the PO file then it is extracted.
+#         Note this is different from ``--fuzzy`` and ``--nofuzzy`` options which
+#         specify whether tests should be performed against messages marked
+#         fuzzy.
+#
+#: source/gx/terminix/preferences.d:179 source/gx/terminix/preferences.d:192
+#: source/gx/terminix/preferences.d:202
+#, fuzzy
+msgid "UpdateTitle"
+msgstr "Judul"
 ```
