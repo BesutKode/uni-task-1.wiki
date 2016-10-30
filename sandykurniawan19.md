@@ -1,6 +1,7 @@
 ##LIST BUG
 
 Bug               : 31
+
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : TODO Command I Used : `pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion appstream/po/ca.po`  
@@ -260,6 +261,7 @@ Other Information : Using [pofilter](http://docs.translatehouse.org/projects/tra
 ---
 
 Bug               : 24
+
 Github Repository : [tristanheaven/gtkhash
 ](https://github.com/tristanheaven/gtkhash)  
 Translation Project Page : [https://hosted.weblate.org/projects/gtkhash/translations/](https://hosted.weblate.org/projects/gtkhash/translations/)  
