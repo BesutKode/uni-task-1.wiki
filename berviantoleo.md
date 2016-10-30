@@ -9,9 +9,9 @@ Transalation Project Page : Github only
 Bug Description : Different space, capitalization, punctuation, and number sentences.
 
 Command I used :
-'''
+```
 pofilter id.po --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=untranslated
-'''
+```
 
 Output :
 ```bash
