@@ -439,7 +439,7 @@ python bakuCheck.py -i id.po -t po
 Output :
 ```
 Checker       : Kata Baku Checker
-Original text : Geany mencoba mengakses socket Domain Un...
+Original text : gak keliatan
 Message       : The correct word for 'gak' is 'tidak'
 
 ```
