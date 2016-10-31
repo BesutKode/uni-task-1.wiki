@@ -1,7 +1,10 @@
+
+## Find 20 Bugs
+
 Github Repository : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/bauble.classic-docs.i18n.git)  
 Translation Project Page : <https://hosted.weblate.org/projects/bauble/documentation-installing/>  
 File : [installing.po](https://github.com/Bauble/bauble.classic-docs.i18n/blob/master/locale/es/LC_MESSAGES/installing.po)  
-Bug Description : TODO
+Bug Description : Double spaces before a sentence
 Command I Used : 
 ```
 pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion locale/es/LC_MESSAGES/installing.po
@@ -251,3 +254,25 @@ msgid "**REBOOT**"
 msgstr "**REINICIALICE**"
 [###########################################] 100%
 ```
+
+
+## Find 1 more bugs using created/modified tool
+
+I've made a tool [mamat-rahmat/checker_id](https://github.com/mamat-rahmat/checker_id)
+I found 2 bug in : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/bauble.classic-docs.i18n)
+
+1. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/editing.po`
+Output: 
+```
+# Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/editing.po
+['tananaman']
+"tananaman" should be "tanaman"
+
+```
+2. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/installing.po`
+Output: 
+```
+# Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/installing.po
+['menginstall', 'macosx']
+```
+"menginstall" should be "memasang"
