@@ -278,4 +278,4 @@ Output:
    ```
 Note : 
 * "tananaman" should be "tanaman"
-* Fixed via weblate
+* Fixed via Weblate (waiting to be lazy-committed)
