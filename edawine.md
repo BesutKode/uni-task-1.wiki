@@ -300,4 +300,11 @@ Bugs found: 5 (different or missing line endings)
 
 Total bugs found: 25
 
-Status: Fix in progress
+Status: [Commit done](https://github.com/hluk/CopyQ/commit/732ed8e047be0dd660fc323612a523c534177bff)
+
+
+### Find 1 more bug
+
+I have created a simple Python3 script (not_french.py) that checks if a French language .po file contains other languages by comparing with a list of alphabets not used in French language. Because of how the script works, it cannot detect if the translation contains English language.
+
+How to run: download the script and run by typing `python3 not_french.py [your_fr-.po_file]`
