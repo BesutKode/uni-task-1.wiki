@@ -5,6 +5,7 @@ Github Repository : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/
 Translation Project Page : <https://hosted.weblate.org/projects/bauble/documentation-installing/>  
 File : [installing.po](https://github.com/Bauble/bauble.classic-docs.i18n/blob/master/locale/es/LC_MESSAGES/installing.po)  
 Bug Description : Double spaces before a sentence
+
 Command I Used : 
 ```
 pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion locale/es/LC_MESSAGES/installing.po
@@ -266,9 +267,9 @@ Output:
 ```
 # Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/editing.po
 ['tananaman']
+```
 "tananaman" should be "tanaman"
 
-```
 2. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/installing.po`
 Output: 
 ```
