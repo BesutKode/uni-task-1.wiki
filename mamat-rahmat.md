@@ -1,3 +1,6 @@
+* [Find 20 Bugs](https://github.com/BesutKode/uni-task-1/wiki/mamat-rahmat#find-20-bugs)
+* [Find 1 More Bugs Using Created/Modified Tool](https://github.com/BesutKode/uni-task-1/wiki/mamat-rahmat#find-1-more-bugs-using-createdmodified-tool)
+
 
 ## Find 20 Bugs
 
@@ -255,9 +258,12 @@ msgid "**REBOOT**"
 msgstr "**REINICIALICE**"
 [###########################################] 100%
 ```
+Notes : 
+* From this result, i investigate to the source message and found 68 double spaces
+* Fixed via Pull Request
 
 
-## Find 1 more bugs using created/modified tool
+## Find 1 More Bug Using Created/Modified Tool
 
 I've made a tool [mamat-rahmat/checker_id](https://github.com/mamat-rahmat/checker_id)
 I found 2 bug in : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/bauble.classic-docs.i18n)
@@ -268,7 +274,7 @@ Output:
 # Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/editing.po
 ['tananaman']
 ```
-"tananaman" should be "tanaman"
+Note : "tananaman" should be "tanaman"
 
 2. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/installing.po`
 Output: 
@@ -276,4 +282,4 @@ Output:
 # Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/installing.po
 ['menginstall', 'macosx']
 ```
-"menginstall" should be "memasang"
+Note : "menginstall" should be "memasang"
