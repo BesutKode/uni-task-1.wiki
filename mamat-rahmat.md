@@ -1,5 +1,5 @@
 * [Find 20 Bugs](https://github.com/BesutKode/uni-task-1/wiki/mamat-rahmat#find-20-bugs)
-* [Find 1 More Bugs Using Created/Modified Tool](https://github.com/BesutKode/uni-task-1/wiki/mamat-rahmat#find-1-more-bugs-using-createdmodified-tool)
+* [Find 1 More Bugs Using Created/Modified Tool](https://github.com/BesutKode/uni-task-1/wiki/mamat-rahmat#find-1-more-bug-using-createdmodified-tool)
 
 
 ## Find 20 Bugs
