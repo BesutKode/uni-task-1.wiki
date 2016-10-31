@@ -1,7 +1,5 @@
 ##LIST BUG
 
-Bug               : 14
-
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
 Bug Description : TODO Command I Used : 
@@ -133,8 +131,6 @@ msgstr "Unable to find component with id '%s'!"
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 ---
-
-Bug               : 12
 
 Github Repository : [ximion/appstream](https://github.com/ximion/appstream)  
 Translation Project Page : [https://hosted.weblate.org/projects/appstream/translations/](https://hosted.weblate.org/projects/appstream/translations/)  
