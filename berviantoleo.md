@@ -420,6 +420,33 @@ Other Information:
 
 ***
 
+# Found 1 more bug :
+
+Github Repository : [geany/geany](https://github.com/geany/geany)
+
+Transalation Project Page : Github only
+
+Bug Description : False Spelling
+
+I improve tools from https://github.com/turfaa/IndonesianKataBakuChecker, tools you can see in this link :
+
+https://github.com/berviantoleo/IndonesianKataBakuChecker
+
+Command I use :
+```
+python bakuCheck.py -i id.po -t po
+```
+Output :
+```
+Checker       : Kata Baku Checker
+Original text : Geany mencoba mengakses socket Domain Un...
+Message       : The correct word for 'gak' is 'tidak'
+
+```
+
+
+***
+
 Bug : 1
 
 Github Repository : [Zukero/andors-trail.git](https://github.com/Zukero/andors-trail.git)
