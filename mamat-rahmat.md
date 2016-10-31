@@ -266,20 +266,21 @@ Notes :
 ## Find 1 More Bug Using Created/Modified Tool
 
 I've made a tool [mamat-rahmat/checker_id](https://github.com/mamat-rahmat/checker_id)
+
 I found 2 bug in : [Bauble/bauble.classic-docs.i18n](https://github.com/Bauble/bauble.classic-docs.i18n)
 
 1. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/editing.po`
-Output: 
-```
-# Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/editing.po
-['tananaman']
-```
-Note : "tananaman" should be "tanaman"
+   Output: 
+   ```
+   # Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/editing.po
+   ['tananaman']
+   ```
+   Note : "tananaman" should be "tanaman"
 
 2. Command I use: `python checker_id.py /path/to/repo/locale/id/LC_MESSAGES/installing.po`
-Output: 
-```
-# Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/installing.po
-['menginstall', 'macosx']
-```
-Note : "menginstall" should be "memasang"
+   Output: 
+   ```
+   # Processing :/home/coderbodoh/besutkode/task1/bauble.classic-docs.i18n/locale/id/LC_MESSAGES/installing.po
+   ['menginstall', 'macosx']
+   ```
+   Note : "menginstall" should be "memasang"
