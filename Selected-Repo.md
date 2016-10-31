@@ -235,3 +235,6 @@ Translation project page : [https://hosted.weblate.org/projects/osmand/](https:/
 Github: [https://github.com/francoisjacquet/rosariosis/](https://github.com/francoisjacquet/rosariosis/)
 
 Github: [https://github.com/jpatokal/openflights/](https://github.com/jpatokal/openflights/)
+
+### @edawine
+GitHub: https://github.com/hluk/CopyQ
