@@ -250,3 +250,95 @@ msgstr "Tidak bisa menemukan komponen dengan id '%s'!"
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 ---
+
+Github Repository : [Zukero/andors-trail](https://github.com/Zukero/andors-trail)  
+Translation Project Page : [https://hosted.weblate.org/projects/andors-trail/game-content/](https://hosted.weblate.org/projects/andors-trail/game-content/)  
+Bug Description : TODO Command I Used : 
+`Downlo>pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged AndorsTrail/assets/translation/id.po`  
+
+Output :  
+```Ruby
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: andors-trail\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2013-11-10 11:48+0000\n"
+"PO-Revision-Date: 2014-05-10 06:16+0000\n"
+"Last-Translator: Arief Setiadi Wibowo <q_thrynx@yahoo.com>\n"
+"Language-Team: Indonesian <id@li.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Launchpad (build 17838)\n"
+"X-Launchpad-Export-Date: 2015-11-02 12:27+0000\n"
+
+# (pofilter) newlines: Different line endings
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) urls: Different URLs
+# (pofilter) doublespacing: Different use of double spaces
+#: [none]
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Arief Setiadi Wibowo https://launchpad.net/~q-thrynx\n"
+"  Noza Putra Pratama https://launchpad.net/~mas-noza"
+
+# (pofilter) simplecaps: Different capitalization
+#: conversationlist_agthor.json:agthor_guard0:0
+#: conversationlist_ambelie.json:ambelie_1:0
+#: conversationlist_arghes.json:arghes_2:1
+#: conversationlist_blackwater_harlenn.json:harlenn_3:0
+#: conversationlist_blackwater_throdna.json:throdna_loop_1:1
+#: conversationlist_elythom_1.json:elythom_knight2:0
+#: conversationlist_esfiume.json:erethori0:1
+#: conversationlist_farrik.json:farrik_1:0
+#: conversationlist_foamingflask_guards.json:ff_captain_1:2
+#: conversationlist_foamingflask_outsideguard.json:ff_outsideguard_1:0
+#: conversationlist_lethenlor.json:lethenlor0:0
+#: conversationlist_lethenlor.json:lethenlor3:0
+#: conversationlist_loneford_3.json:sienn:0
+#: conversationlist_loneford_3.json:sienn_pet_1:0
+#: conversationlist_loneford_kuldan.json:kuldan_1:1
+#: conversationlist_lowyna.json:lowyna_1:0
+#: conversationlist_lowyna.json:lowyna_4:1
+#: conversationlist_prim_arghest.json:arghest_1:1
+#: conversationlist_prim_arghest.json:arghest_4:0
+#: conversationlist_prim_guthbered.json:guthbered_1:1
+#: conversationlist_prim_outside.json:moyra_1:1
+#: conversationlist_reinkarr.json:reinkarr:0
+#: conversationlist_reinkarr.json:reinkarr_1:0
+#: conversationlist_reinkarr.json:reinkarr_2:0
+#: conversationlist_thievesguild_1.json:thievesguild_pickpocket_1:0
+#: conversationlist_thorin.json:thorin_2:1
+#: conversationlist_ulirfendor.json:ulirfendor_2:2
+msgid "Who are you?"
+msgstr "Siapakah Anda?"
+
+# (pofilter) simplecaps: Different capitalization
+#: conversationlist_agthor.json:agthor_guard0:1
+#: conversationlist_thorin.json:thorin_2:0
+#: conversationlist_thorin.json:thorin_who_1:0
+msgid "What are you doing here?"
+msgstr "Apa yang Anda lakukan disini?"
+
+# (pofilter) endpunc: Different punctuation at the end
+#: conversationlist_ailshara.json:ailshara_deliver_1:4
+msgid "Not yet."
+msgstr "Belum"
+
+# (pofilter) sentencecount: Different number of sentences: 2 Ôëá 1
+#: conversationlist_algangror.json:algangror_2d
+msgid "Clever. I like that."
+msgstr "Pintar, aku suka itu."
+
+# (pofilter) simplecaps: Different capitalization
+#: itemcategories_1.json:hammer2h itemlist_weapons.json:hammer1
+msgid "Giant hammer"
+msgstr "Palu Raksasa"
+[###########################################] 100%
+```
+Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+---
