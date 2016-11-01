@@ -75,9 +75,9 @@ Github Repository : https://github.com/audacious-media-player/audacious
 Transalation Project Page : www.transifex.com
 
 ###@chocochino
-Github : Weblate master
+Github : https://github.com/Kestutis-Z/World-Weather
 
-Translation project page: https://hosted.weblate.org/projects/weblate/master/
+Translation project page: https://hosted.weblate.org/projects/world-weather/strings/
 
 ###@erkajp
 Github : Freeplan
