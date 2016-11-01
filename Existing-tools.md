@@ -2,7 +2,12 @@ Existing tools to detect problems:
 
 - https://github.com/willkg/dennis
 - http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/index.html#quality-assurance
-- https://languagetool.org/
+- https://languagetool.org/ (https://github.com/languagetool-org/languagetool)
+  - https://www.npmjs.com/package/gulp-language-tool
+  - https://www.npmjs.com/package/write-good
+  - https://pypi.python.org/pypi/language-check (fork of https://bitbucket.org/spirit/language_tool)
+    - https://pypi.python.org/pypi/grammar-check
+  - https://rubygems.org/gems/languagetool
 - http://okapiframework.org/wiki/index.php?title=CheckMate - old
 - https://wiki.openoffice.org/wiki/Gsicheck - old
 
