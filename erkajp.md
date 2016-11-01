@@ -6,6 +6,7 @@ Github Repository : [Freeplan](github.com/freeplane/freeplane).
 Translation Project Page : [https://hosted.weblate.org/projects/freeplane/translation/](https://hosted.weblate.org/projects/freeplane/translation/)
 ***
 ### Bug #1
+## Tool: dennis
 Bug description : no need html
 
 command i use :  dennis-cmd lint /freeplane-translation-id.po  
@@ -20,6 +21,28 @@ W303: different html: "" vs. "</html>"
 Sollution : delete `<html> and </html>`
 
 ### Bug #2 & #3
+## Tool: write good
+Bug description : double "be"
+
+command i use :  write-good freeplane-translation-en.po --cliches --thereIs --so --illusion  
+
+output :  
+```
+=============
+"Should they be be added to the standard permissions?"
+                ^^
+"be" is repeated on line 275 at column 16
+-------------
+"Should they be be added to the standard permissions?"
+                ^^
+"be" is repeated on line 279 at column 16
+
+```
+Sollution : delete a "be"
+
+
+### Bug #5 & #6
+## Tool: dennis
 Bug description : different html: `<br/> vs. </html>`
 
 command i use :  dennis-cmd lint /freeplane-translation-cs.po  
