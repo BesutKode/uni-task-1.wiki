@@ -41,7 +41,7 @@ output :
 Sollution : delete a "be"
 
 
-### Bug #5 & #6
+### Bug #4 & #5
 ## Tool: dennis
 Bug description : different html: `<br/> vs. </html>`
 
