@@ -76,11 +76,11 @@ Sollution :
 <html>Nastaví vybraný uzel jako budoucí<br/> kotvu pro místní i globální odkazy. Právě nastavená kotva:<br>{0}
 ```
 
-### Bug #6 >
+### Bug #6 and more
 ## Tool: pofilter
 Bug description : Different capitalization, Different punctuation at the end, Different use of double spaces, 
 
-command i use :  pofilter -t simplecaps -t enpunc -t starpunc -t doublespacing --excludefilter=fuzzy --excludefilter=untranslated --excludefilter=untranslated /home/yokadev/Downloads/freeplane-translation-id.po
+command i use :  pofilter -t simplecaps -t enpunc -t starpunc -t doublespacing --excludefilter=fuzzy --excludefilter=untranslated --excludefilter=untranslated freeplane-translation-id.po
 
 output: 
 ```
