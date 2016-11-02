@@ -75,7 +75,7 @@ Github Repository : https://github.com/audacious-media-player/audacious
 Transalation Project Page : www.transifex.com
 
 ###@chocochino
-Github : [World Weather])https://github.com/Kestutis-Z/World-Weather)  
+Github : [World Weather](https://github.com/Kestutis-Z/World-Weather)  
 Translation project page: https://hosted.weblate.org/projects/world-weather/strings/
 
 Github repo: [Webcamoid](https://hosted.weblate.org/projects/webcamoid/)  
