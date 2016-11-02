@@ -305,294 +305,156 @@ Status: [Commit done](https://github.com/hluk/CopyQ/commit/732ed8e047be0dd660fc3
 
 ### Find 1 more bug
 
-I have created a simple Python3 script (not_french.py) that checks if a French language .po/.ts/other translation file contains other languages by comparing with a list of alphabets not used in French language. Because of how the script works, it cannot detect if the translation contains English language.
-
-How to run: download the script and run by typing `python3 not_french.py [your_fr_translation_file]`
-
-Example: (using copyq-master-fr.ts)
-
-Found not French alphabet: á in line 501 , in sentence:         <translation type="obsolete">Přesunout do &amp;schránky</translation>
-
-    Found not French alphabet: á in line 518 , in sentence:         <translation type="obsolete">&amp;Editovat poznámky</translation>
-
-    Found not French alphabet: á in line 530 , in sentence:         <translation type="obsolete">&amp;Další do schránky</translation>
-
-    Found not French alphabet: á in line 534 , in sentence:         <translation type="obsolete">&amp;Předchozí do schránky</translation>
-
-    Found not French alphabet: á in line 538 , in sentence:         <translation type="obsolete">Hledám %p%...</translation>
-
-    Found not French alphabet: ř in line 616 , in sentence:         <translation type="obsolete">Nelze se připojit k serveru!</translation>
-
-    Found not French alphabet: á in line 631 , in sentence:         <translation type="obsolete">Správce schránky zhavaroval!</translation>
-
-    Found not French alphabet: á in line 635 , in sentence:         <translation type="obsolete">Správce schránky: Spouštění</translation>
-
-    Found not French alphabet: á in line 639 , in sentence:         <translation type="obsolete">Správce schránky: Spuštěn</translation>
-
-    Found not French alphabet: á in line 643 , in sentence:         <translation type="obsolete">Správce schránky:</translation>
-
-    Found not French alphabet: á in line 693 , in sentence:         <translation type="obsolete">Špatná syntax příkazu. Použij -h pro nápovědu.
-
-    Found not French alphabet: í in line 908 , in sentence:         <translation type="obsolete">Povolit tento příkaz</translation>
-
-    Found not French alphabet: á in line 926 , in sentence:         <translation type="obsolete">&lt;p&gt;Neukládej prvek do historie a neaplikuj následující příkazy.&lt;/p&gt;</translation>
-
-    Found not French alphabet: á in line 988 , in sentence:         <translation type="obsolete">Ikona zobrazená v menu</translation>
-
-    Found not French alphabet: á in line 992 , in sentence:         <translation type="obsolete">P&amp;rocházet</translation>
-
-    Found not French alphabet: í in line 1048 , in sentence:         <translation type="obsolete">&amp;Skrýt hlavní okno</translation>
-
-    Found not French alphabet: í in line 1198 , in sentence:         <translation type="obsolete">Otevřít soubor s ikonou</translation>
-
-    Found not French alphabet: á in line 1202 , in sentence:         <translation type="obsolete">Obrázky (*.png *.jpg *.jpeg *.bmp *.ico *.svg)</translation>
-
-    Found not French alphabet: á in line 1346 , in sentence:         <translation type="obsolete">Vyhledávaný výraz je &quot;prvek&quot;.</translation>
-
-    Found not French alphabet: á in line 1793 , in sentence:         <translation type="obsolete">&amp;Schránka</translation>
-
-    Found not French alphabet: á in line 1805 , in sentence:         <translation type="obsolete">schránka do historie (&amp;1)</translation>
-
-    Found not French alphabet: á in line 1809 , in sentence:         <translation type="obsolete">schránka do označení kurzoru (&amp;2)</translation>
-
-    Found not French alphabet: č in line 1813 , in sentence:         <translation type="obsolete">označení kurzoru do historie (&amp;3)</translation>
-
-    Found not French alphabet: á in line 1817 , in sentence:         <translation type="obsolete">označení kurzoru do schránky (&amp;4)</translation>
-
-    Found not French alphabet: á in line 1831 , in sentence:         <translation type="obsolete">Zkopírovat označení kurzoru do schránky</translation>
-
-    Found not French alphabet: á in line 1835 , in sentence:         <translation type="obsolete">Uložit označení kurzoru do schránky</translation>
-
-    Found not French alphabet: á in line 1839 , in sentence:         <translation type="obsolete">Zkopírovat označení kurzoru do schránky</translation>
-
-    Found not French alphabet: á in line 1859 , in sentence:         <translation type="obsolete">&amp;Umístění záložek:</translation>
-
-    Found not French alphabet: á in line 1940 , in sentence:         <translation type="obsolete">Nezaškrtnuto pro klávesu Enter pro uložení editovaného prvku a Ctrl+Enter pro vytvoření nového řádku.
-
-    Found not French alphabet: í in line 1942 , in sentence: Pozn.: Editované prvky mohou být uloženy pomocí Ctrl+S nebo F2 bez ohledu na tuto volbu.</translation>
-
-    Found not French alphabet: á in line 2082 , in sentence:         <translation type="obsolete">Formát k zobrazení pro vybraný prvek v historii je možné změnit stiskem &lt;b&gt;Ctrl+Vlevo&lt;/b&gt; nebo &lt;b&gt;Ctrl+Vpravo&lt;/b&gt;. Zde lze měnit priorita formátů k zobrazení přesunutím záložek.</translation>
-
-    Found not French alphabet: ě in line 2086 , in sentence:         <translation type="obsolete">Změna priority zobrazení:</translation>
-
-    Found not French alphabet: ů in line 2106 , in sentence:         <translation type="obsolete">Dolů [Ctrl+Dolů]</translation>
-
-    Found not French alphabet: á in line 2115 , in sentence:         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;b&gt;Pozn.:&lt;/b&gt; Některé klávesové kombinace nemusí fungovat.&lt;/body&gt;&lt;/html&gt;</translation>
-
-    Found not French alphabet: á in line 2119 , in sentence:         <translation type="obsolete">&lt;html&gt;&lt;head/&gt;&lt;body&gt;Tyto systémové klávesové zkratky fungují i když okno nemí aktivní.&lt;/body&gt;&lt;/html&gt;</translation>
-
-    Found not French alphabet: á in line 2123 , in sentence:         <translation type="obsolete">Formát k zobrazení pro vybraný prvek v historii je možné změnit stiskem &lt;b&gt;Ctrl+Vlevo&lt;/b&gt; nebo &lt;b&gt;Ctrl+Vpravo&lt;/b&gt;. Zde lze měnit priorita formátů k zobrazení přesunutím prvků.</translation>
-
-    Found not French alphabet: í in line 2127 , in sentence:         <translation type="obsolete">&amp;Zobraz/skryj hlavní okno</translation>
-
-    Found not French alphabet: š in line 2131 , in sentence:         <translation type="obsolete">Zobraz &amp;menu z lišty</translation>
-
-    Found not French alphabet: á in line 2135 , in sentence:         <translation type="obsolete">Klávesová zkratka pro zobrazení menu z lišty</translation>
-
-    Found not French alphabet: í in line 2139 , in sentence:         <translation type="obsolete">Edituj &amp;první prvek</translation>
-
-    Found not French alphabet: ý in line 2143 , in sentence:         <translation type="obsolete">Edituj &amp;druhý prvek</translation>
-
-    Found not French alphabet: í in line 2147 , in sentence:         <translation type="obsolete">Zobraz dialog &amp;akcí</translation>
-
-    Found not French alphabet: ř in line 2151 , in sentence:         <translation type="obsolete">&amp;Vytvoř nový prvek</translation>
-
-    Found not French alphabet: á in line 2155 , in sentence:         <translation type="obsolete">&amp;Edituj schránku</translation>
-
-    Found not French alphabet: á in line 2164 , in sentence:         <translation type="obsolete">Klávesová zkratka pro editaci obsahu schránky</translation>
-
-    Found not French alphabet: á in line 2168 , in sentence:         <translation type="obsolete">Klávesová zkratka pro editaci prvního prvku</translation>
-
-    Found not French alphabet: í in line 2182 , in sentence:         <translation type="obsolete">V&amp;yšší</translation>
-
-    Found not French alphabet: í in line 2186 , in sentence:         <translation type="obsolete">&amp;Nižší</translation>
-
-    Found not French alphabet: á in line 2190 , in sentence:         <translation type="obsolete">Interval v sekundách pro zobrazení zprávy:</translation>
-
-    Found not French alphabet: á in line 2568 , in sentence:         <translation type="obsolete">Interval v sekundách pro zobrazení zprávy pro kopírovaní prvku (pouze  pokud je zavřené hlavní okno).
-
-    Found not French alphabet: í in line 2570 , in sentence: Nastav na 0 pro vypnutí.</translation>
-
-    Found not French alphabet: á in line 2574 , in sentence:         <translation type="obsolete">Aplikace se spustí s prázdnou první záložkou.</translation>
-
-    Found not French alphabet: á in line 2578 , in sentence:         <translation type="obsolete">Odstranit prvky z první záložky při ukončení</translation>
-
-    Found not French alphabet: á in line 2640 , in sentence:         <translation type="obsolete">Vytvoří nový příkaz nebo přidá existující ukázkový příkaz.</translation>
-
-    Found not French alphabet: í in line 2644 , in sentence:         <translation type="obsolete">Přidej příkaz [+]</translation>
-
-    Found not French alphabet: á in line 2648 , in sentence:         <translation type="obsolete">Klávesová zkratka pro skrytí hlavního okna</translation>
-
-    Found not French alphabet: á in line 2652 , in sentence:         <translation type="obsolete">Klávesová zkratka pro vložení druhého prvku do schránky</translation>
-
-    Found not French alphabet: á in line 2656 , in sentence:         <translation type="obsolete">Klávesová zkratka pro zobrazení dialogu akcí</translation>
-
-    Found not French alphabet: á in line 2660 , in sentence:         <translation type="obsolete">Klávesová zkratka pro vytvoření nového prvku</translation>
-
-    Found not French alphabet: í in line 2664 , in sentence:         <translation type="obsolete">&amp;Kopíruj další prvek</translation>
-
-    Found not French alphabet: á in line 2668 , in sentence:         <translation type="obsolete">Kopíruj další prvek z vybrané záložky do schránky</translation>
-
-    Found not French alphabet: í in line 2672 , in sentence:         <translation type="obsolete">K&amp;opíruj předchozí prvek</translation>
-
-    Found not French alphabet: á in line 2676 , in sentence:         <translation type="obsolete">Kopíruj předchozí prvek z vybrané záložky do schránky</translation>
-
-    Found not French alphabet: ý in line 2680 , in sentence:         <translation type="obsolete">&amp;Vlož jako prostý text</translation>
-
-    Found not French alphabet: á in line 2684 , in sentence:         <translation type="obsolete">Vlož obsah schránky jako prostý text (t.j. bez formátování).</translation>
-
-    Found not French alphabet: á in line 2692 , in sentence:         <translation type="obsolete">Přechodně zakaž ukládání obsahu schránky do historie.</translation>
-
-    Found not French alphabet: á in line 2700 , in sentence:         <translation type="obsolete">Povol ukládání obsahu schránky do historie.</translation>
-
-    Found not French alphabet: á in line 2708 , in sentence:         <translation type="obsolete">Vložit aktuální obsah schránky a zkopírovat další prvek do schránky.</translation>
-
-    Found not French alphabet: á in line 2716 , in sentence:         <translation type="obsolete">Vložit aktuální obsah schránky a zkopírovat předchozí prvek do schránky.</translation>
-
-    Found not French alphabet: í in line 2725 , in sentence:         <translation type="obsolete">Pozadí:</translation>
-
-    Found not French alphabet: č in line 2729 , in sentence:         <translation type="obsolete">Obyčejné (&amp;1)</translation>
-
-    Found not French alphabet: í in line 2749 , in sentence:         <translation type="obsolete">Písmo:</translation>
-
-    Found not French alphabet: č in line 2753 , in sentence:         <translation type="obsolete">&amp;Obyčejné</translation>
-
-    Found not French alphabet: Č in line 2765 , in sentence:         <translation type="obsolete">Čí&amp;slo</translation>
-
-    Found not French alphabet: í in line 2769 , in sentence:         <translation type="obsolete">Popředí:</translation>
-
-    Found not French alphabet: č in line 2773 , in sentence:         <translation type="obsolete">Obyčejné (&amp;2)</translation>
-
-    Found not French alphabet: Č in line 2789 , in sentence:         <translation type="obsolete">Číslo (1&amp;0)</translation>
-
-    Found not French alphabet: č in line 2793 , in sentence:         <translation type="obsolete">Zobraz čís&amp;lo</translation>
-
-    Found not French alphabet: í in line 2797 , in sentence:         <translation type="obsolete">Zobraz posuvníky</translation>
-
-    Found not French alphabet: í in line 2801 , in sentence:         <translation type="obsolete">P&amp;osuvníky</translation>
-
-    Found not French alphabet: í in line 2805 , in sentence:         <translation type="obsolete">Použij ikony z prostředí, pokud je to možné.</translation>
-
-    Found not French alphabet: č in line 2817 , in sentence:         <translation type="obsolete">N&amp;ačíst</translation>
-
-    Found not French alphabet: ž in line 2821 , in sentence:         <translation type="obsolete">&amp;Uložit</translation>
-
-    Found not French alphabet: á in line 2829 , in sentence:         <translation type="obsolete">Náhled:</translation>
-
-    Found not French alphabet: á in line 2833 , in sentence:         <translation type="obsolete">Nelze uložit záložku &quot;%1&quot; do &quot;%2&quot; (&quot;%3&quot;)!</translation>
-
-    Found not French alphabet: á in line 2837 , in sentence:         <translation type="obsolete">Vyhledávaný výraz je &quot;prvek&quot;.</translation>
-
-    Found not French alphabet: í in line 2848 , in sentence:         <translation type="obsolete">Vyber prvek/prvky a přesuň je pomocí
-
-    Found not French alphabet: ů in line 2849 , in sentence: Ctrl+Nahoru nebo CTRL+Dolů.</translation>
-
-    Found not French alphabet: á in line 2853 , in sentence:         <translation type="obsolete">Odstraň prvek pomocí klávesy Delete.</translation>
-
-    Found not French alphabet: á in line 2857 , in sentence:         <translation type="obsolete">Ukázkový prvek %1</translation>
-
-    Found not French alphabet: á in line 2865 , in sentence:         <translation type="obsolete">Nelze vytvořit adresář pro nastavení &quot;%1&quot;!</translation>
-
-    Found not French alphabet: š in line 3034 , in sentence:         <translation type="obsolete">Zašifrovat (vyžaduje GnuPG)</translation>
-
-    Found not French alphabet: í in line 3080 , in sentence:         <translation type="obsolete">&lt;nepojmenovaný příkaz&gt;</translation>
-
-    Found not French alphabet: í in line 3084 , in sentence:         <translation type="obsolete">Otevřít soubor s tématem</translation>
-
-    Found not French alphabet: ž in line 3088 , in sentence:         <translation type="obsolete">Uložit soubor s tématem</translation>
-
-    Found not French alphabet: á in line 3095 , in sentence:         <translation type="obsolete">&lt;p&gt;&lt;i&gt;Nenalezen žádný doplněk pro formáty tohoto prvku (%1).&lt;/i&gt;&lt;/p&gt;</translation>
-
-    Found not French alphabet: í in line 3217 , in sentence:         <translation>Nelze otevřít soubor %1! {1?}</translation>
-
-    Found not French alphabet: ž in line 3464 , in sentence:         <translation type="obsolete">&amp;Uložit prvek</translation>
-
-    Found not French alphabet: ě in line 3468 , in sentence:         <translation type="obsolete">Stornovat změny</translation>
-
-    Found not French alphabet: á in line 3706 , in sentence:         <translation type="obsolete">&amp;Obrázkové prvky</translation>
-
-    Found not French alphabet: á in line 3807 , in sentence:         <translation type="obsolete">Vytvoří nový příkaz nebo přidá existující ukázkový příkaz.</translation>
-
-    Found not French alphabet: á in line 4059 , in sentence:         <translation type="obsolete">Zobrazení webových stránek.</translation>
-
-    Found not French alphabet: Á in line 4092 , in sentence:         <translation type="obsolete">&lt;PRÁZDNÝ&gt;</translation>
-
-    Found not French alphabet: Á in line 4097 , in sentence:         <translation type="obsolete">&lt;OBRÁZEK&gt;</translation>
-
-    Found not French alphabet: Á in line 4107 , in sentence:         <translation type="obsolete">&lt;PRÁZDNÉ&gt;</translation>
-
-    Found not French alphabet: ý in line 4126 , in sentence:         <translation type="obsolete">&amp;Nový prvek</translation>
-
-    Found not French alphabet: á in line 4130 , in sentence:         <translation type="obsolete">&amp;Importovat záložku...</translation>
-
-    Found not French alphabet: á in line 4134 , in sentence:         <translation type="obsolete">&amp;Exportovat záložku...</translation>
-
-    Found not French alphabet: í in line 4147 , in sentence:         <translation type="obsolete">&amp;Nastavení</translation>
-
-    Found not French alphabet: á in line 4151 , in sentence:         <translation type="obsolete">Zobrazit &amp;obsah schránky</translation>
-
-    Found not French alphabet: č in line 4155 , in sentence:         <translation type="obsolete">&amp;Ukončit</translation>
-
-    Found not French alphabet: á in line 4164 , in sentence:         <translation type="obsolete">&amp;Uspořádat vybrané prvky</translation>
-
-    Found not French alphabet: á in line 4168 , in sentence:         <translation type="obsolete">&amp;Obrátit pořadí vybraných prvků</translation>
-
-    Found not French alphabet: ž in line 4172 , in sentence:         <translation type="obsolete">&amp;Vložit prvky</translation>
-
-    Found not French alphabet: í in line 4176 , in sentence:         <translation type="obsolete">&amp;Kopírovat vybrané prvky</translation>
-
-    Found not French alphabet: á in line 4194 , in sentence:         <translation type="obsolete">&amp;Přejmenovat záložku</translation>
-
-    Found not French alphabet: á in line 4198 , in sentence:         <translation type="obsolete">&amp;Odebrat záložku</translation>
-
-    Found not French alphabet: á in line 4267 , in sentence:         <translation type="obsolete">&amp;Přejmenovat záložku</translation>
-
-    Found not French alphabet: á in line 4271 , in sentence:         <translation type="obsolete">&amp;Odebrat záložku</translation>
-
-    Found not French alphabet: ř in line 4284 , in sentence:         <translation type="obsolete">Přejmenovat &amp;skupinu &quot;%1&quot;</translation>
-
-    Found not French alphabet: á in line 4288 , in sentence:         <translation type="obsolete">&amp;Přejmenovat záložku &quot;%1&quot;</translation>
-
-    Found not French alphabet: á in line 4292 , in sentence:         <translation type="obsolete">&amp;Odebrat záložku &quot;%1&quot;</translation>
-
-    Found not French alphabet: í in line 4312 , in sentence:         <translation type="obsolete">Příkaz: &quot;%1&quot;</translation>
-
-    Found not French alphabet: á in line 4338 , in sentence:         <translation type="obsolete">&amp;Přejmenovat záložku &quot;%1&quot;</translation>
-
-    Found not French alphabet: á in line 4342 , in sentence:         <translation type="obsolete">&amp;Odebrat záložku &quot;%1&quot;</translation>
-
-    Found not French alphabet: Á in line 4346 , in sentence:         <translation type="obsolete">&lt;OBRÁZEK&gt;</translation>
-
-    Found not French alphabet: á in line 4355 , in sentence:         <translation type="obsolete">Schránka:
-
-    Found not French alphabet: á in line 4360 , in sentence:         <translation type="obsolete">Schránka</translation>
-
-    Found not French alphabet: ž in line 4394 , in sentence:         <translation type="obsolete">Nelze uložit soubor &quot;%1&quot;!</translation>
-
-    Found not French alphabet: í in line 4403 , in sentence:         <translation type="obsolete">Nelze otevřít soubor &quot;%1&quot;!</translation>
-
-    Found not French alphabet: á in line 4482 , in sentence:         <translation type="obsolete">Povol zobrazení a uložení tohoto obsahu ze schránky</translation>
-
-    Found not French alphabet: á in line 4567 , in sentence:         <translation type="obsolete">CopyQ varování: %1
-
-    Found not French alphabet: á in line 4594 , in sentence:             <numerusform>&quot;%1&quot; (%n řádek)</numerusform>
-
-    Found not French alphabet: á in line 4595 , in sentence:             <numerusform>&quot;%1&quot; (%n řádky)</numerusform>
-
-    Found not French alphabet: á in line 4655 , in sentence:         <translation type="obsolete">Soubor s historii schránky je poškozený!</translation>
-
-    Found not French alphabet: á in line 4688 , in sentence:         <translation type="obsolete">Žádná rozšíření nebyla načtena!</translation>
-
-    Found not French alphabet: á in line 4707 , in sentence:         <translation type="obsolete">Soubor s prvky &quot;%1&quot; je poškozený nebo chybí některé zásuvné moduly!</translation>
-
-    Found not French alphabet: á in line 5289 , in sentence: Původní volba je první záložka.</translation>
-
-    Found not French alphabet: í in line 5429 , in sentence:         <translation type="obsolete">Spustí testy.</translation>
-
-    Found not French alphabet: Á in line 5458 , in sentence:         <translation type="obsolete">  - Změna prvního řádku (ŘÁDEK je 0) také změní schránku.</translation>
-
-    Found not French alphabet: ě in line 5524 , in sentence:         <translation type="obsolete">Pro modifikaci nastavení musí být prvně uzavřen dialog nastavení CopyQ!</translation>
-
-Confirmation
-
-By inserting this line into the Google Translate website `Found not French alphabet: ě in line 5524 , in sentence:         <translation type="obsolete">Pro modifikaci nastavení musí být prvně uzavřen dialog nastavení CopyQ!</translation>`, Google Translate recognize it as a sentence in Czech language for "To modify settings must first be closed settings dialog".
+I have created a simple Python3 script (not_french.py) that checks if a French language .po/.ts/other translation file contains other languages by comparing with a list of alphabets not used in French language. Because of how the script works, it cannot detect if the translation contains English language or other languages that don't use diacritics.
+
+How to run: download the script and run by typing `python3 not_french.py [your_fr_translation_file] [output]`
+
+Example: [copyq-master-fr.ts](https://hosted.weblate.org/download/copyq/master/fr/)
+
+    Found suspected non-French words: ['type="obsolete">&amp;Obrátit', 'pořadí', 'vybraných', 'prvků</translation>'] in line 4168, about 80 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vytvoří', 'nový', 'příkaz', 'přidá', 'existující', 'ukázkový', 'příkaz.</translation>'] in line 2640, about 78 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vytvoří', 'nový', 'příkaz', 'přidá', 'existující', 'ukázkový', 'příkaz.</translation>'] in line 3807, about 78 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Správce', 'schránky:', 'Spouštění</translation>'] in line 635, about 75 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Správce', 'schránky:', 'Spuštěn</translation>'] in line 639, about 75 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Zobrazení', 'webových', 'stránek.</translation>'] in line 4059, about 75 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Správce', 'schránky:</translation>'] in line 643, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Umístění', 'záložek:</translation>'] in line 1859, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Dolů', '[Ctrl+Dolů]</translation>'] in line 2106, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;nepojmenovaný', 'příkaz&gt;</translation>'] in line 3080, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Přejmenovat', 'záložku</translation>'] in line 4194, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Přejmenovat', 'záložku</translation>'] in line 4267, about 67 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Žádná', 'rozšíření', 'načtena!</translation>'] in line 4688, about 60 % of total words in line.
+    Found suspected non-French words: ['Původní', 'první', 'záložka.</translation>'] in line 5289, about 60 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vložit', 'aktuální', 'schránky', 'zkopírovat', 'další', 'schránky.</translation>'] in line 2708, about 55 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vložit', 'aktuální', 'schránky', 'zkopírovat', 'předchozí', 'schránky.</translation>'] in line 2716, about 55 % of total words in line.
+    Found suspected non-French words: ['nastavení', 'musí', 'být', 'prvně', 'uzavřen', 'nastavení'] in line 5524, about 55 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Přesunout', '&amp;schránky</translation>'] in line 501, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Další', 'schránky</translation>'] in line 530, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Předchozí', 'schránky</translation>'] in line 534, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Správce', 'schránky'] in line 631, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Špatná', 'příkazu.', 'Použij', 'nápovědu.'] in line 693, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">P&amp;rocházet</translation>'] in line 992, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Skrýt', 'hlavní'] in line 1048, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Schránka</translation>'] in line 1793, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Zkopírovat', 'označení', 'schránky</translation>'] in line 1831, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Uložit', 'označení', 'schránky</translation>'] in line 1835, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Zkopírovat', 'označení', 'schránky</translation>'] in line 1839, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Změna', 'zobrazení:</translation>'] in line 2086, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Vytvoř', 'nový'] in line 2151, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">V&amp;yšší</translation>'] in line 2182, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Nižší</translation>'] in line 2186, about 50 % of total words in line.
+    Found suspected non-French words: ['spustí', 'prázdnou', 'první', 'záložkou.</translation>'] in line 2574, about 50 % of total words in line.
+    Found suspected non-French words: ['první', 'záložky', 'při', 'ukončení</translation>'] in line 2578, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Přidej', 'příkaz'] in line 2644, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Kopíruj', 'další'] in line 2664, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">K&amp;opíruj', 'předchozí'] in line 2672, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Přechodně', 'zakaž', 'ukládání', 'schránky'] in line 2692, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Pozadí:</translation>'] in line 2725, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Písmo:</translation>'] in line 2749, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Obyčejné</translation>'] in line 2753, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Čí&amp;slo</translation>'] in line 2765, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Popředí:</translation>'] in line 2769, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">P&amp;osuvníky</translation>'] in line 2801, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">N&amp;ačíst</translation>'] in line 2817, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Uložit</translation>'] in line 2821, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Náhled:</translation>'] in line 2829, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Odstraň', 'pomocí', 'klávesy'] in line 2853, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Zašifrovat', '(vyžaduje'] in line 3034, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;PRÁZDNÝ&gt;</translation>'] in line 4092, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;OBRÁZEK&gt;</translation>'] in line 4097, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;PRÁZDNÉ&gt;</translation>'] in line 4107, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Nastavení</translation>'] in line 4147, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Ukončit</translation>'] in line 4155, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Přejmenovat', 'záložku'] in line 4288, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Přejmenovat', 'záložku'] in line 4338, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;OBRÁZEK&gt;</translation>'] in line 4346, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Schránka:'] in line 4355, about 50 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Schránka</translation>'] in line 4360, about 50 % of total words in line.
+    Found suspected non-French words: ['Změna', 'prvního', 'řádku', '(ŘÁDEK', 'změní', 'schránku.</translation>'] in line 5458, about 50 % of total words in line.
+    Found suspected non-French words: ['klávesové', 'fungují', 'když', 'nemí', 'aktivní.&lt;/body&gt;&lt;/html&gt;</translation>'] in line 2119, about 45 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Kopíruj', 'další', 'záložky', 'schránky</translation>'] in line 2668, about 44 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Kopíruj', 'předchozí', 'záložky', 'schránky</translation>'] in line 2676, about 44 % of total words in line.
+    Found suspected non-French words: ['Některé', 'klávesové', 'nemusí'] in line 2115, about 43 % of total words in line.
+    Found suspected non-French words: ['sekundách', 'zobrazení', 'zprávy:</translation>'] in line 2190, about 43 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'skrytí', 'hlavního'] in line 2648, about 43 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'zobrazení', 'akcí</translation>'] in line 2656, about 43 % of total words in line.
+    Found suspected non-French words: ['vytvořit', 'adresář', 'nastavení'] in line 2865, about 43 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vyhledávaný', 'výraz'] in line 1346, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Formát', 'zobrazení', 'vybraný', 'možné', 'změnit', 'měnit', 'formátů', 'zobrazení', 'přesunutím', 'záložek.</translation>'] in line 2082, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Formát', 'zobrazení', 'vybraný', 'možné', 'změnit', 'měnit', 'formátů', 'zobrazení', 'přesunutím', 'prvků.</translation>'] in line 2123, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Vlož', 'prostý'] in line 2680, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vlož', 'schránky', 'prostý', 'formátování).</translation>'] in line 2684, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Vyhledávaný', 'výraz'] in line 2837, about 40 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'zobrazení', 'lišty</translation>'] in line 2135, about 38 % of total words in line.
+    Found suspected non-French words: ['sekundách', 'zobrazení', 'zprávy', 'kopírovaní', 'zavřené', 'hlavní'] in line 2568, about 38 % of total words in line.
+    Found suspected non-French words: ['poznámky</translation>'] in line 518, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Hledám'] in line 538, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&lt;p&gt;Neukládej', 'následující', 'příkazy.&lt;/p&gt;</translation>'] in line 926, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">schránka', 'označení'] in line 1809, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">označení', 'schránky'] in line 1817, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Nezaškrtnuto', 'klávesu', 'uložení', 'vytvoření', 'řádku.'] in line 1940, about 33 % of total words in line.
+    Found suspected non-French words: ['schránku</translation>'] in line 2155, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'vložení', 'schránky</translation>'] in line 2652, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Obyčejné'] in line 2729, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Obyčejné'] in line 2773, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Číslo'] in line 2789, about 33 % of total words in line.
+    Found suspected non-French words: ['čís&amp;lo</translation>'] in line 2793, about 33 % of total words in line.
+    Found suspected non-French words: ['posuvníky</translation>'] in line 2797, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Použij', 'prostředí,', 'možné.</translation>'] in line 2805, about 33 % of total words in line.
+    Found suspected non-French words: ['CTRL+Dolů.</translation>'] in line 2849, about 33 % of total words in line.
+    Found suspected non-French words: ['žádný', 'doplněk', 'formáty'] in line 3095, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Uložit'] in line 3464, about 33 % of total words in line.
+    Found suspected non-French words: ['změny</translation>'] in line 3468, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Obrázkové'] in line 3706, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Nový'] in line 4126, about 33 % of total words in line.
+    Found suspected non-French words: ['záložku...</translation>'] in line 4130, about 33 % of total words in line.
+    Found suspected non-French words: ['záložku...</translation>'] in line 4134, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Vložit'] in line 4172, about 33 % of total words in line.
+    Found suspected non-French words: ['záložku</translation>'] in line 4198, about 33 % of total words in line.
+    Found suspected non-French words: ['záložku</translation>'] in line 4271, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Příkaz:'] in line 4312, about 33 % of total words in line.
+    Found suspected non-French words: ['zobrazení', 'uložení', 'schránky</translation>'] in line 4482, about 33 % of total words in line.
+    Found suspected non-French words: ['řádek)</numerusform>'] in line 4594, about 33 % of total words in line.
+    Found suspected non-French words: ['řádky)</numerusform>'] in line 4595, about 33 % of total words in line.
+    Found suspected non-French words: ['poškozený', 'chybí', 'některé', 'zásuvné'] in line 4707, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Spustí'] in line 5429, about 33 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'schránky</translation>'] in line 2164, about 29 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'prvního'] in line 2168, about 29 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Klávesová', 'vytvoření'] in line 2660, about 29 % of total words in line.
+    Found suspected non-French words: ['ukládání', 'schránky'] in line 2700, about 29 % of total words in line.
+    Found suspected non-French words: ['přesuň', 'pomocí'] in line 2848, about 29 % of total words in line.
+    Found suspected non-French words: ['schránky', 'poškozený!</translation>'] in line 4655, about 29 % of total words in line.
+    Found suspected non-French words: ['příkaz</translation>'] in line 908, about 25 % of total words in line.
+    Found suspected non-French words: ['hlavní'] in line 2127, about 25 % of total words in line.
+    Found suspected non-French words: ['&amp;první'] in line 2139, about 25 % of total words in line.
+    Found suspected non-French words: ['&amp;druhý'] in line 2143, about 25 % of total words in line.
+    Found suspected non-French words: ['&amp;akcí</translation>'] in line 2147, about 25 % of total words in line.
+    Found suspected non-French words: ['uložit', 'záložku'] in line 2833, about 25 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Ukázkový'] in line 2857, about 25 % of total words in line.
+    Found suspected non-French words: ['schránky</translation>'] in line 4151, about 25 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Uspořádat'] in line 4164, about 25 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">&amp;Kopírovat'] in line 4176, about 25 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Přejmenovat'] in line 4284, about 25 % of total words in line.
+    Found suspected non-French words: ['záložku'] in line 4292, about 25 % of total words in line.
+    Found suspected non-French words: ['záložku'] in line 4342, about 25 % of total words in line.
+    Found suspected non-French words: ['varování:'] in line 4567, about 25 % of total words in line.
+    Found suspected non-French words: ['zobrazená'] in line 988, about 20 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Otevřít'] in line 1198, about 20 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">schránka'] in line 1805, about 20 % of total words in line.
+    Found suspected non-French words: ['být', 'uloženy', 'pomocí'] in line 1942, about 20 % of total words in line.
+    Found suspected non-French words: ['lišty</translation>'] in line 2131, about 20 % of total words in line.
+    Found suspected non-French words: ['vypnutí.</translation>'] in line 2570, about 20 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Otevřít'] in line 3084, about 20 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Uložit'] in line 3088, about 20 % of total words in line.
+    Found suspected non-French words: ['otevřít'] in line 3217, about 20 % of total words in line.
+    Found suspected non-French words: ['uložit'] in line 4394, about 20 % of total words in line.
+    Found suspected non-French words: ['otevřít'] in line 4403, about 20 % of total words in line.
+    Found suspected non-French words: ['připojit'] in line 616, about 17 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">označení'] in line 1813, about 17 % of total words in line.
+    Found suspected non-French words: ['type="obsolete">Obrázky'] in line 1202, about 12 % of total words in line.
+
+In line 4168, it reports that 80% of the words in this line is not a French word:
+
+`<translation type="obsolete">&amp;Obrátit pořadí vybraných prvků</translation>`
+
+So the advantage of using this script is a very low chance of false positive results.
