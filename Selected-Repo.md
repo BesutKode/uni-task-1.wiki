@@ -244,3 +244,12 @@ Github: [https://github.com/jpatokal/openflights/](https://github.com/jpatokal/o
 
 ### @edawine
 GitHub: https://github.com/hluk/CopyQ
+
+### @Lidilidian
+Github Repository : https://github.com/GNUtn/eventoL.git
+
+Github Repository : https://github.com/toddmotto/html5blank.git
+
+Github Repository : https://github.com/bil-elmoussaoui/Gnome-TwoFactorAuth.git
+
+Github Repository : https://github.com/binary-com/binary-next-gen.git
