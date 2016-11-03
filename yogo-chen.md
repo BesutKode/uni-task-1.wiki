@@ -1,3 +1,121 @@
+## Debian Handbook / 04_installation
+
+Weblate : https://hosted.weblate.org/projects/debian-handbook/04_installation/
+
+Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
+
+Command : `pofilter -t endwhitespace -t numbers -t filepaths debian-handbook-04_installation-id.po`
+
+```
+# (pofilter) numbers: Different numbers
+msgid "Various CD-ROM families have different purposes: <emphasis>netinst</emphasis> (network installation) contains the installer and the base Debian system; all other programs are then downloaded. Its “image”, that is the ISO-9660 filesystem that contains the exact contents of the disk, only takes up about 150 to 280 MB (depending on architecture). On the other hand, the complete set offers all packages and allows for installation on a computer that has no Internet access; it requires around 84 CD-ROMs (or 12 DVD-ROMs, or two Blu-ray disks). But the programs are divided among the disks according to their popularity and importance; the first three disks will be sufficient for most installations, since they contain the most used software."
+msgstr "Berbagai keluarga CD-ROM memiliki tujuan berbeda: <emphasis>netinst</emphasis> (instalasi berbasis jaringan) berisi installer dan sistem Debian dasar; seluruh program kemudian diunduh. “Citra” ini, itulah sistem berkas ISO-9660 yang berisi konten disk yang sebenarnya, hanya mengambil sekitar 150 hingga 2580 MB (tergantung arsitekturnya). Di sisi lain, set lengkapnya menawarkan seluruh paket dan dapat untuk diinstall pada komputer yang tak ada koneksi Internet; memerlukan sekitar 7084 CD-ROM (atau 102 DVD-ROM, atau dua disk Blu-ray). Namun programnya dibagi pada disk berdasarkan popularitas dan kepentingannya; tiga disk yang pertama akan penting untuk kebanyakan instalasi, karena berisi perangkat lunak yang paling sering digunakan."
+
+# (pofilter) numbers: Different numbers
+msgid "You must first identify the device name of the USB key (ex: <literal>/dev/sdb</literal>); the simplest means to do this is to check the messages issued by the kernel using the <command>dmesg</command> command. Then you must copy the previously downloaded ISO image (for example debian-8.0.0-amd64-i386-netinst.iso) with the command <command>cat debian-8.0.0-amd64-i386-netinst.iso &gt;/dev/sdb; sync</command>. This command requires administrator rights, since it accesses the USB key directly and blindly erases its content."
+msgstr "Anda harus mengidentifikasi nama perangkat USB key (misalnya: <literal>/dev/sdb</literal>); hal termudah untuk melakukan ini ialah dengan memeriksa pesan yang dikeluarkan oleh kernel dengan menggunakan perintah <command>dmesg</command>. Kemudian Anda harus menyalin citra ISO yang diunduh sebelumnya (contoh debian-7.0.0-amd64-i386-netinst.iso) dengan perintah <command>cat debian-7.0.0-amd64-i386-netinst.iso &gt;/dev/sdb; sync</command>. Perintah ini memerlukan hak akses administrator, karena mengakses USB key secara langsung dan menghapus seluruh isinya."
+
+# (pofilter) numbers: Different numbers
+msgid "The fundamental difference between 32 and 64 bit systems is the size of memory addresses. In theory, a 32 bit system can not work with more than 4 GB of RAM (2<superscript>32</superscript> bytes). In practice, it is possible to work around this limitation by using the <literal>686-pae</literal> kernel variant, so long as the processor handles the PAE (Physical Address Extension) functionality. Using it does have a notable influence on system performance, however. This is why it is useful to use the 64 bit mode on a server with a large amount of RAM."
+msgstr "Perbedaan mendasar antara sistem 32 dan 64 bit ialah ukuran pengalamatan memoti. Pada teorinya, sebuah sistem 32 bit tidak dapat bekerja dengan RAM lebih dari 4 GB (2<superscript>32</superscript> bytes). Pada prakteknya, memungkinkan untuk bekerja pada batasan ini dengan menggunakan varian kernel <literal>686-pae</literal>, sejauh prosesor dapat menangani fungsionalitas PAE (Physical Address Extension). Meskipun, menggunakan sistem 32 bit ini pengaruhnya penting terhadap kinerja sistem. Itulah mengapa sangat berguna untuk menggunakan mode 64 bit pada server dengan jumlah RAM yang besar."
+
+# (pofilter) endwhitespace: Different whitespace at the end
+msgid "The installation program begins in English, but the first step allows the user to choose the language that will be used in the rest of the process. Choosing French, for example, will provide an installation entirely translated into French (and a system configured in French as a result). This choice is also used to define more relevant default choices in subsequent stages (notably the keyboard layout)."
+msgstr "Program instalasi dimulai dengan bahasa Inggris, namun langkah pertama memungkinkan pengguna memilih bahasa yang akan digunakan pada seluruh proses. Memilih Prancis, misalnya, akan menyediakan instalasi yang seluruhnya telah diterjemahkan ke dalam bahasa Prancis (dan hasilnya sistem terkonfigurasi dalam bahasa Prancis). Pilihan ini juga dapat digunakan untuk menentukan pilihan bawaan yang sesuai pada langkah berikut (terutama tata letak papan tik). "
+
+# (pofilter) numbers: Different numbers
+msgid "In order to automate the process as much as possible, the installer attempts an automatic network configuration by DHCP (for IPv4) and by IPv6 network discovery. If this fails, it offers more choices: try again with a normal DHCP configuration, attempt DHCP configuration by declaring the name of the machine, or set up a static network configuration."
+msgstr "Untuk sebanyak mungkin mengotomasi proses, installer berusaha mengotomasi konfigurasi jarigan dengan DHCP (untuk IPv4) dan dengan menemukan jaringan IPv4, Jika ini gagal, akan menawarkan pilihan lainnya: coba lagi dengan konfigurasi DHCP normal, mencoba konfigurasi DHCP dengan mendeklarasikan nama mesin, atau atur konfigurasi jaringan statis."
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+#| msgid "The root user's password should be long (6 characters or more) and impossible to guess. Indeed, any computer (and a fortiori any server) connected to the Internet is regularly targeted by automated connection attempts with the most obvious passwords. Sometimes it may even be subject to dictionary attacks, in which many combinations of words and numbers are tested as password. Avoid using the names of children or parents, dates of birth, etc.: many of your co-workers might know them, and you rarely want to give them free access to the computer in question."
+msgid "The root user's password should be long (8 characters or more) and impossible to guess. Indeed, any computer (and a fortiori any server) connected to the Internet is regularly targeted by automated connection attempts with the most obvious passwords. Sometimes it may even be subject to dictionary attacks, in which many combinations of words and numbers are tested as password. Avoid using the names of children or parents, dates of birth, etc.: many of your co-workers might know them, and you rarely want to give them free access to the computer in question."
+msgstr "Kata sandi pengguna root harus panjang (6 karakter atau lebih) dan tak mungkin ditebak. Memang, beberapa komputer (dan fortiori beberapa server) yang terhubung ke Internet umumnya dijadikan target oleh koneksi otomatis yang berupaya dengan kata sandi paling umum. Kadang kadang bahkan dijadikan subjek pada serangan kamus, yang banyak kombinasi kata dan angka sebagai kata sandi. Hindari penggunaan nama anak atau orang tua, tanggal lahir, dll.: kebanyakan rekan kerja Anda mungkin telah mengenal mereka, dan Anda jarang ingin memberikan akses bebas pada komputer dengan pertanyaan."
+
+# (pofilter) filepaths: Different file paths
+#, fuzzy
+#| msgid "The last partitioning method, called “Separate <filename>/home</filename>, <filename>/usr</filename>, <filename>/var</filename>, and <filename>/tmp</filename> partitions”, is appropriate for servers and multi-user systems. It divides the file tree into many partitions: in addition to the root (<filename>/</filename>) and user accounts (<filename>/home/</filename>) partitions, it also has partitions for applications (<filename>/usr/</filename>), server software data (<filename>/var/</filename>), and temporary files (<filename>/tmp/</filename>). These divisions have several advantages. Users can not lock up the server by consuming all available hard drive space (they can only fill up <filename>/tmp/</filename> and <filename>/home/</filename>). The daemon data (especially logs) can no longer clog up the rest of the system."
+msgid "The last partitioning method, called “Separate <filename>/home</filename>, <filename>/var</filename>, and <filename>/tmp</filename> partitions”, is appropriate for servers and multi-user systems. It divides the file tree into many partitions: in addition to the root (<filename>/</filename>) and user accounts (<filename>/home/</filename>) partitions, it also has partitions for server software data (<filename>/var/</filename>), and temporary files (<filename>/tmp/</filename>). These divisions have several advantages. Users can not lock up the server by consuming all available hard drive space (they can only fill up <filename>/tmp/</filename> and <filename>/home/</filename>). The daemon data (especially logs) can no longer clog up the rest of the system."
+msgstr "Metode pemartisian terakhir, disebut “Partisi <filename>/home</filename>, <filename>/usr</filename>, <filename>/var</filename>, dan <filename>/tmp</filename> terpisah”, cocok untuk server dan sistem multi-pengguna. Membagi pohon berkas ke beberapa partisi: selain partisi (<filename>/</filename>) dan akun pengguna (<filename>/home/</filename>), juga memiliki partisi untuk aplikasi (<filename>/usr/</filename>), data perangkat lunak server (<filename>/var/</filename>), dan berkas sementara (<filename>/</filename>). Pembagian ini memiliki beberapa keuntungan. Pengguna tidak dapat mengunci server dengan menggunakan seluruh ruang cakram keras yang tersedia (mereka dapat mengisi (<filename>/tmp/</filename>) dan (<filename>/home/</filename>). Data daemon (khususnya log) tidak lagi dapat melog seluruh sistem."
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+#| msgid "LILO and GRUB, which are mentioned in this chapter, are bootloaders for <emphasis>i386</emphasis> and <emphasis>amd64</emphasis> architectures. If you install Debian on another architecture, you will need to use another bootloader. Among others, we can cite <command>yaboot</command> or <command>quik</command> for <emphasis>powerpc</emphasis>, <command>silo</command> for <emphasis>sparc</emphasis>, <command>elilo</command> for <emphasis>ia64</emphasis>, <command>aboot</command> for <emphasis>alpha</emphasis>, <command>arcboot</command> for <emphasis>mips</emphasis>, <command>atari-bootstrap</command> or <command>vme-lilo</command> for <emphasis>m68k</emphasis>."
+msgid "LILO and GRUB, which are mentioned in this chapter, are bootloaders for <emphasis>i386</emphasis> and <emphasis>amd64</emphasis> architectures. If you install Debian on another architecture, you will need to use another bootloader. Among others, we can cite <command>yaboot</command> or <command>quik</command> for <emphasis>powerpc</emphasis>, <command>silo</command> for <emphasis>sparc</emphasis>, <command>aboot</command> for <emphasis>alpha</emphasis>, <command>arcboot</command> for <emphasis>mips</emphasis>."
+msgstr "LILO dan GRUB, yang telah disebutkan di bab ini, ialah bootloader untuk arsitektur <emphasis>i386</emphasis> dan <emphasis>amd64</emphasis>. Jika Anda menginstall Debian pada arsitektur lain, Anda perlu mengnggunakan bootloader lain. Di antaranya, kita dapat menyebut <command>yaboot</command> atau <command>quik</command> untuk <emphasis>powerpc</emphasis>, <command>silo</command> atau <emphasis>sparc</emphasis>, <command>elilo</command> untuk <emphasis>ia64</emphasis>, <command>aboot</command> untuk <emphasis>alpha</emphasis>, <command>arcboot</command> untuk <emphasis>mips</emphasis>, <command>atari-bootstrap</command> atau <command>vme-lilo</command> untuk <emphasis>m68k</emphasis>."
+```
+
+## Debian Handbook / 03_existing-setup
+
+Weblate : https://hosted.weblate.org/projects/debian-handbook/03_existing-setup/
+
+Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
+
+Command : `pofilter -t endwhitespace -t filepaths debian-handbook-03_existing-setup-id.po`
+
+```
+# (pofilter) endwhitespace: Different whitespace at the end
+#, fuzzy
+msgid ""
+"\n"
+"<computeroutput>$ </computeroutput><userinput>nmap mirwiz</userinput>\n"
+"<computeroutput>Starting Nmap 6.47 ( http://nmap.org ) at 2015-03-24 11:34 CET\n"
+"Nmap scan report for mirwiz (192.168.1.104)\n"
+"Host is up (0.0037s latency).\n"
+"Not shown: 999 closed ports\n"
+"PORT   STATE SERVICE\n"
+"22/tcp open  ssh\n"
+"\n"
+"Nmap done: 1 IP address (1 host up) scanned in 0.13 seconds</computeroutput>"
+msgstr ""
+"\n"
+"<computeroutput>$ </computeroutput><userinput>nmap mirwiz</userinput>\n"
+"<computeroutput>Starting Nmap 6.00 ( http://nmap.org ) at 2012-12-17 11:34 CET\n"
+"Nmap scan report for mirwiz (192.168.1.104)\n"
+"Host is up (0.0037s latency).\n"
+"Not shown: 999 closed ports\n"
+"PORT   STATE SERVICE\n"
+"22/tcp open  ssh\n"
+"\n"
+"Nmap done: 1 IP address (1 host up) scanned in 0.13 seconds</computeroutput>\n"
+
+# (pofilter) endwhitespace: Different whitespace at the end
+# (pofilter) filepaths: Different file paths
+#, fuzzy
+#| msgid "A glance at the <filename>/etc/apt/sources.list</filename> file will show where the installed Debian packages likely came from. If many unknown sources appear, the administrator may choose to completely reinstall the computer's system to ensure optimal compatibility with the software provided by Debian."
+msgid "A glance at the <filename>/etc/apt/sources.list</filename> file (and <filename>/etc/apt/sources.list.d/</filename> directory) will show where the installed Debian packages likely came from. If many unknown sources appear, the administrator may choose to completely reinstall the computer's system to ensure optimal compatibility with the software provided by Debian."
+msgstr "Sekilas pada berkas <filename>/etc/apt/sources.list</filename> akan menampilkan dari mana paket Debian terinstall. Jika ada beberapa nampak dari sumber tak diketahui, administrator mungkin memilih untuk menginstall ulang sepenuhnya sistem komputer untuk mengoptimalkan kompabilitas dengan perangkat lunak yang disediakan oleh Debian. "
+```
+
+## Debian Handbook / 02_case-study
+
+Weblate : https://hosted.weblate.org/projects/debian-handbook/02_case-study/
+
+Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
+
+Command : `pofilter -t numbers debian-handbook-02_case-study-id.po`
+
+```
+# (pofilter) numbers: Different numbers
+#, fuzzy
+#| msgid "Debian has chosen to follow this recommendation, and, thus, name its distributions accordingly (thus, the latest stable release is Debian GNU/Linux 7)."
+msgid "Debian has chosen to follow this recommendation, and, thus, name its distributions accordingly (thus, the latest stable release is Debian GNU/Linux 8)."
+msgstr "Debian telah memilih untuk mengikuti rekomendasi ini, dan, memberi nama distribusi ini demikian (nah, rilis stabil terkini ialah Debian GNU/Linux 7)."
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+#| msgid "Statistically, new versions are released every 18 to 24 months, a schedule which is agreeable to administrators."
+msgid "Statistically, new versions are released every 18 to 24 months, and they are supported for 5 years, a schedule which is agreeable to administrators."
+msgstr "Secara statis, versi terbaru dirilis setiap 18 hingga 24 bulan, sebuah jadwal yang dapat disetujui oleh administrator."
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+#| msgid "Finally, Debian is available on a multitude of architectures, including Sparc; it will, thus, be possible to install it on Falcot Corp's several Sun servers."
+msgid "Finally, Debian is available on a multitude of architectures, including ppc64el for OpenPOWER processors; it will, thus, be possible to install it on Falcot Corp's latest IBM servers."
+msgstr "Akhirnya, Debian tersedia pada banyak arsitektur, termasuk Sparc; yang akan memungkinkan menginstallnya pada server Sun milik Falcot Corp."
+```
+
 ## Debian Handbook / 00b_foreword
 
 Weblate : https://hosted.weblate.org/projects/debian-handbook/00b_foreword
@@ -5,6 +123,7 @@ Weblate : https://hosted.weblate.org/projects/debian-handbook/00b_foreword
 Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
 Command : `pofilter -t doublespacing -t numbers debian-handbook-01_the-debian-project-id.po`
+
 ```
 # (pofilter) numbers: Different numbers
 msgid "Debian, remaining true to its initial principles, has had so much success that, today, it has reached a tremendous size. The 12 architectures offered cover 10 hardware architectures and 2 kernels (Linux and FreeBSD, although the FreeBSD-based ports are not part of the set of officially supported architectures). Furthermore, with more than 21,000 source packages, the available software can meet almost any need that one could have, whether at home or in the enterprise."
@@ -39,6 +158,7 @@ msgstr "Sehingga, untuk menghasilkan binari dari arsitektur <literal>sparc</lite
 msgid "After the release of a new stable version, the Stable Release Manager manages all further development (called “revisions”, ex: 7.1, 7.2, 7.3 for version 7). These updates systematically include all security patches. They will also include the most important corrections (the maintainer of a package must prove the gravity of the problem that they wish to correct in order to have their updates included)."
 msgstr "Setelah rilis versi stabil baru, Stable Release Managers mengelola pengembangan selanjutnya (disebut “revisi”, contoh: 5.0.1, 5.0.2, 5.0.3 untuk versi 5.0). Pemutakhiran ini secara sistematis memuat semua security patches. Mereka juga akan memasukkan koreksi paling penting (pengelola paket harus membuktikan kegawatan dari masalah yang ingin mereka perbaiki agar update mereka dimasukkan)."
 ```
+
 ## Debian Handbook / 01_the-debian-project
 
 Weblate : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-project/
@@ -46,6 +166,7 @@ Weblate : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-proj
 Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
 Command : `pofilter -t urls -t numbers debian-handbook-00b_foreword-id.po`
+
 ```
 # (pofilter) numbers: Different numbers
 # (pofilter) urls: Different URLs
@@ -76,8 +197,6 @@ Github project : [haad/arandr](https://github.com/haad/arandr)
 Translation files : [arandr/data/po](https://github.com/haad/arandr/tree/master/data/po)
 
 Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
-
-***
 
 File : [br.po](https://github.com/haad/arandr/blob/master/data/po/br.po)
 
