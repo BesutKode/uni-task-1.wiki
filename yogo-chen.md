@@ -6,6 +6,8 @@ Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
 Command : `pofilter -t endwhitespace -t numbers -t filepaths debian-handbook-04_installation-id.po`
 
+Additional information : all fixed on 11/3/2016 4:00 PM
+
 ```
 # (pofilter) numbers: Different numbers
 msgid "Various CD-ROM families have different purposes: <emphasis>netinst</emphasis> (network installation) contains the installer and the base Debian system; all other programs are then downloaded. Its “image”, that is the ISO-9660 filesystem that contains the exact contents of the disk, only takes up about 150 to 280 MB (depending on architecture). On the other hand, the complete set offers all packages and allows for installation on a computer that has no Internet access; it requires around 84 CD-ROMs (or 12 DVD-ROMs, or two Blu-ray disks). But the programs are divided among the disks according to their popularity and importance; the first three disks will be sufficient for most installations, since they contain the most used software."
