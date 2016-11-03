@@ -1,6 +1,6 @@
 # Task 1
-* find 20+ bug translation
-* find more one bugs using created/ modified tool
+* [find 20+ bug translation](https://github.com/BesutKode/uni-task-1/wiki/erkajp#find-20-bug-translation)
+* [find more one bugs using created/ modified tool](https://github.com/BesutKode/uni-task-1/wiki/erkajp#find-more-one-bugs-using-created-modified-tool)
 
 # find 20+ bug translation
 ## Freeplane
@@ -1718,6 +1718,7 @@ msgstr "Zum Menjauh"
 ```
 # find more one bugs using created/ modified tool
 i have made lib for write good [ellipsis](https://github.com/Erkajp/ellipsis) [referance](http://grammar.ccc.commnet.edu/grammar/marks/ellipsis.htm)
+
 i found bugs still in Freeplane
 
 command i use : write-good /home/yokadev/Downloads/freeplane-translation-en.po --ellipsis
