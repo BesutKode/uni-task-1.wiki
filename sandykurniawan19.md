@@ -342,3 +342,119 @@ msgstr "Palu Raksasa"
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 ---
+
+Github Repository : [freedombox/Plinth](https://github.com/freedombox/Plinth.git)  
+Translation Project Page : [https://hosted.weblate.org/projects/freedombox/plinth/](https://hosted.weblate.org/projects/freedombox/plinth/)  
+Bug Description : TODO Command I Used : 
+`Downlo>pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged pofilter --excludefilter=untranslated --excludefilter=isfuzzy --excludefilter=unchanged --excludefilter=hassuggestion locale/id/LC_MESSAGES/django.po`  
+
+Output :  
+```Ruby
+processing 1 files...
+msgid ""
+msgstr ""
+"Project-Id-Version: freedombox-plinth\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-09-21 12:14-0400\n"
+"PO-Revision-Date: 2016-08-28 19:39+0000\n"
+"Last-Translator: Izharul Haq <atoz.chevara.2013@gmail.com>\n"
+"Language-Team: Indonesian "
+"<https://hosted.weblate.org/projects/freedombox/plinth/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2.8-dev\n"
+
+# (pofilter) simplecaps: Different capitalization
+#: plinth/modules/dynamicdns/dynamicdns.py:143
+#: plinth/modules/networks/forms.py:168 plinth/modules/transmission/forms.py:37
+msgid "Username"
+msgstr "Nama Pengguna"
+
+# (pofilter) simplecaps: Different capitalization
+#: plinth/modules/dynamicdns/dynamicdns.py:146
+#: plinth/modules/networks/forms.py:169 plinth/modules/transmission/forms.py:41
+msgid "Password"
+msgstr "Kata Sandi"
+
+# (pofilter) startcaps: Different capitalization at the start
+#: plinth/modules/dynamicdns/templates/dynamicdns_status.html:25
+msgid "NAT type"
+msgstr "tipe NAT"
+
+# (pofilter) simplecaps: Different capitalization
+#: plinth/modules/firewall/templates/firewall.html:60
+#: plinth/modules/letsencrypt/templates/letsencrypt.html:70
+#: plinth/modules/names/templates/names.html:51
+#: plinth/modules/networks/forms.py:62
+msgid "Disabled"
+msgstr "Non-Aktifkan"
+
+# (pofilter) acronyms: Consider not translating acronyms: FAQ
+#: plinth/modules/help/help.py:47
+msgid "Documentation and FAQ"
+msgstr "Dokumentasi dan Tanya Jawab"
+
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) startcaps: Different capitalization at the start
+#: plinth/modules/help/help.py:72
+#, python-brace-format
+msgid "{box_name} Manual"
+msgstr "Panduan {box_name}"
+
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) startcaps: Different capitalization at the start
+#: plinth/modules/help/templates/help_base.html:36
+#, python-format
+msgid "%(box_name)s Setup"
+msgstr "Pengaturan %(box_name)s"
+
+# (pofilter) hassuggestion: Checks if there is at least one suggested translation for this
+#         unit.
+#: plinth/modules/help/templates/statuslog.html:25
+#, fuzzy
+#| msgid "Status"
+msgid "Status Log"
+msgstr "Status"
+
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#: plinth/modules/ikiwiki/views.py:121
+#, python-brace-format
+msgid "Created blog {name}."
+msgstr "membuat blog {name}."
+
+# (pofilter) hassuggestion: Checks if there is at least one suggested translation for this
+#         unit.
+# (pofilter) simplecaps: Different capitalization
+#: plinth/modules/letsencrypt/templates/letsencrypt.html:62
+#, fuzzy
+#| msgid "No certficate"
+msgid "No certificate"
+msgstr "Tidak ada Sertifikat"
+
+# (pofilter) simplecaps: Different capitalization
+#: plinth/modules/networks/templates/connection_show.html:43
+msgid "Edit connection"
+msgstr "Sunting Koneksi"
+
+# (pofilter) startcaps: Different capitalization at the start
+#: plinth/modules/pagekite/forms.py:58
+msgid "Kite name"
+msgstr "nama Kite"
+
+# (pofilter) hassuggestion: Checks if there is at least one suggested translation for this
+#         unit.
+# (pofilter) endpunc: Different punctuation at the end
+# (pofilter) printf: Added printf variable: %(name)s
+#: plinth/templates/index.html:80
+#, fuzzy, python-format
+#| msgid "Delete %(name)s"
+msgid "Welcome to %(box_name)s!"
+msgstr "Hapus %(name)s"
+[###########################################] 100%
+```
+Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+---
