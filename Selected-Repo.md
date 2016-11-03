@@ -191,6 +191,12 @@ Github : GNUSim8085
 Translatation project page : https://hosted.weblate.org/projects/gnusim8085/translations/ 
 
 ###@yogo-chen
+Project : https://debian-handbook.info/
+
+Translation Files : https://hosted.weblate.org/projects/debian-handbook/00b_foreword/
+
+Translation Files : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-project/
+
 Github : https://github.com/haad/arandr
 
 Translation Files : https://github.com/haad/arandr/tree/master/data/po
