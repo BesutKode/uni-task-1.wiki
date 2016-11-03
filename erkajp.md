@@ -1,5 +1,8 @@
 # Task 1
-find 20+ bug translation
+* find 20+ bug translation
+* find more one bugs using created/ modified tool
+
+# find 20+ bug translation
 ## Freeplane
 Github Repository : [Freeplan](github.com/freeplane/freeplane).
 
@@ -1711,5 +1714,671 @@ msgctxt "ZoomOutAction.text"
 msgid "Zoom out"
 msgstr "Zum Menjauh"
 [###########################################] 100%
+
+```
+# find more one bugs using created/ modified tool
+i have made lib for write good [ellipsis](https://github.com/Erkajp/ellipsis) [referance](http://grammar.ccc.commnet.edu/grammar/marks/ellipsis.htm)
+i found bugs still in Freeplane
+
+command i use : write-good /home/yokadev/Downloads/freeplane-translation-en.po --ellipsis
+
+outpu :
+```
+=============
+msgid "TWiki..."
+            ^^^
+"..." this ellipsis is not grammatically on line 94 at column 12
+-------------
+msgstr "TWiki..."
+             ^^^
+"..." this ellipsis is not grammatically on line 95 at column 13
+-------------
+msgid "Java Applet..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 106 at column 18
+-------------
+msgstr "Java Applet..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 107 at column 19
+-------------
+msgid "Flash..."
+            ^^^
+"..." this ellipsis is not grammatically on line 114 at column 12
+-------------
+msgstr "Flash..."
+             ^^^
+"..." this ellipsis is not grammatically on line 115 at column 13
+-------------
+ node to TaskJuggler file..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 130 at column 56
+-------------
+ node to TaskJuggler file..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 131 at column 57
+-------------
+ node to TaskJuggler file..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 140 at column 48
+-------------
+ node to TaskJuggler file..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 141 at column 49
+-------------
+o executing an OS command..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 176 at column 47
+-------------
+o executing an OS command..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 177 at column 48
+-------------
+dd hyperlink to menu item..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 184 at column 33
+-------------
+dd hyperlink to menu item..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 185 at column 34
+-------------
+nd and replace attributes..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 430 at column 34
+-------------
+nd and replace attributes..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 431 at column 35
+-------------
+ "Add attribute in dialog..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 470 at column 30
+-------------
+ "Add attribute in dialog..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 471 at column 31
+-------------
+msgid "Browse..."
+             ^^^
+"..." this ellipsis is not grammatically on line 736 at column 13
+-------------
+msgstr "Browse..."
+              ^^^
+"..." this ellipsis is not grammatically on line 737 at column 14
+-------------
+msgid "Cloud color..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 932 at column 18
+-------------
+msgstr "Cloud color..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 933 at column 19
+-------------
+msgid "Connector color..."
+                      ^^^
+"..." this ellipsis is not grammatically on line 988 at column 22
+-------------
+msgstr "Connector color..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 989 at column 23
+-------------
+sgid "Copy map style from..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1012 at column 26
+-------------
+gstr "Copy map style from..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1013 at column 27
+-------------
+msgid "Edge color..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 1208 at column 17
+-------------
+msgstr "Edge color..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 1209 at column 18
+-------------
+ "Edit Hyperlink Manually..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1312 at column 30
+-------------
+ "Edit Hyperlink Manually..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1313 at column 31
+-------------
+msgid "Edit Script..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 1372 at column 18
+-------------
+msgstr "Edit Script..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 1373 at column 19
+-------------
+msgid "Export map..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 1516 at column 17
+-------------
+msgstr "Export map..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 1517 at column 18
+-------------
+d "Move branch to new map..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1520 at column 29
+-------------
+r "Move branch to new map..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1521 at column 30
+-------------
+en Office Writer Document..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1552 at column 34
+-------------
+en Office Writer Document..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 1553 at column 35
+-------------
+msgid "Change..."
+             ^^^
+"..." this ellipsis is not grammatically on line 1560 at column 13
+-------------
+msgstr "Change..."
+              ^^^
+"..." this ellipsis is not grammatically on line 1561 at column 14
+-------------
+msgid "Add image..."
+                ^^^
+"..." this ellipsis is not grammatically on line 1576 at column 16
+-------------
+msgstr "Add image..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 1577 at column 17
+-------------
+msgid "Change image..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 1580 at column 19
+-------------
+msgstr "Change image..."
+                    ^^^
+"..." this ellipsis is not grammatically on line 1581 at column 20
+-------------
+msgid "Map statistics..."
+                     ^^^
+"..." this ellipsis is not grammatically on line 1676 at column 21
+-------------
+msgstr "Map statistics..."
+                      ^^^
+"..." this ellipsis is not grammatically on line 1677 at column 22
+-------------
+msgid "&Find..."
+            ^^^
+"..." this ellipsis is not grammatically on line 1956 at column 12
+-------------
+msgstr "&Find..."
+             ^^^
+"..." this ellipsis is not grammatically on line 1957 at column 13
+-------------
+msgid "Build Screen..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 2116 at column 19
+-------------
+msgstr "Build Screen..."
+                    ^^^
+"..." this ellipsis is not grammatically on line 2117 at column 20
+-------------
+msgid "Create controller..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 2120 at column 24
+-------------
+msgstr "Create controller..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2121 at column 25
+-------------
+sgid "Create initial mode..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2124 at column 26
+-------------
+gstr "Create initial mode..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2125 at column 27
+-------------
+ng preference directories..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2132 at column 37
+-------------
+ng preference directories..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2133 at column 38
+-------------
+sgid "Getting preferences..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2136 at column 26
+-------------
+gstr "Getting preferences..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2137 at column 27
+-------------
+msgid "Load maps..."
+                ^^^
+"..." this ellipsis is not grammatically on line 2140 at column 16
+-------------
+msgstr "Load maps..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 2141 at column 17
+-------------
+ "Propagete look and feel..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2144 at column 30
+-------------
+ "Propagete look and feel..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2145 at column 31
+-------------
+sgid "Setting preferences..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2148 at column 26
+-------------
+gstr "Setting preferences..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2149 at column 27
+-------------
+ "Start create controller..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2152 at column 30
+-------------
+ "Start create controller..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2153 at column 31
+-------------
+gid "Update look and feel..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2156 at column 27
+-------------
+str "Update look and feel..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2157 at column 28
+-------------
+msgid "Help..."
+           ^^^
+"..." this ellipsis is not grammatically on line 2164 at column 11
+-------------
+msgstr "Help..."
+            ^^^
+"..." this ellipsis is not grammatically on line 2165 at column 12
+-------------
+msgid "Goto node with ID..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 2188 at column 24
+-------------
+msgstr "Goto node with ID..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2189 at column 25
+-------------
+msgid "Icon from table..."
+                      ^^^
+"..." this ellipsis is not grammatically on line 2826 at column 22
+-------------
+msgstr "Icon from table..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 2827 at column 23
+-------------
+msgid "Branch..."
+             ^^^
+"..." this ellipsis is not grammatically on line 2854 at column 13
+-------------
+msgstr "Branch..."
+              ^^^
+"..." this ellipsis is not grammatically on line 2855 at column 14
+-------------
+msgid "Explorer favorites..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2858 at column 25
+-------------
+sgstr "Explorer favorites..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2859 at column 26
+-------------
+msgid "Folder structure..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 2862 at column 23
+-------------
+msgstr "Folder structure..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 2863 at column 24
+-------------
+inked branch without root..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2870 at column 33
+-------------
+inked branch without root..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2871 at column 34
+-------------
+msgid "MindManager X5 map..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2874 at column 25
+-------------
+sgstr "MindManager X5 map..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2875 at column 26
+-------------
+msgid "Edit LaTeX formula..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2950 at column 25
+-------------
+sgstr "Edit LaTeX formula..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2951 at column 26
+-------------
+msgid "Add LaTeX formula..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 2972 at column 24
+-------------
+msgstr "Add LaTeX formula..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 2973 at column 25
+-------------
+msgid "Downloading file..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 3220 at column 23
+-------------
+msgstr "Downloading file..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3221 at column 24
+-------------
+msgid "Installing add-on..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3224 at column 24
+-------------
+msgstr "Installing add-on..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3225 at column 25
+-------------
+msgid "Visit add-on page..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3256 at column 24
+-------------
+msgstr "Visit add-on page..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3257 at column 25
+-------------
+msgid "Background Image..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 3310 at column 23
+-------------
+msgstr "Background Image..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3311 at column 24
+-------------
+msgid "Icon by category..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 3376 at column 23
+-------------
+msgstr "Icon by category..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3377 at column 24
+-------------
+id "New map from template..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3560 at column 28
+-------------
+tr "New map from template..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3561 at column 29
+-------------
+id "Node background color..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3774 at column 28
+-------------
+tr "Node background color..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3775 at column 29
+-------------
+msgid "Node color..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 3778 at column 17
+-------------
+msgstr "Node color..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 3779 at column 18
+-------------
+msgid "Find and replace..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 3798 at column 23
+-------------
+msgstr "Find and replace..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3799 at column 24
+-------------
+msgid "Open saved map..."
+                     ^^^
+"..." this ellipsis is not grammatically on line 3894 at column 21
+-------------
+msgstr "Open saved map..."
+                      ^^^
+"..." this ellipsis is not grammatically on line 3895 at column 22
+-------------
+id "Add OpenMaps Location..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3902 at column 28
+-------------
+tr "Add OpenMaps Location..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3903 at column 29
+-------------
+d "View OpenMaps Location..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3910 at column 29
+-------------
+r "View OpenMaps Location..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3911 at column 30
+-------------
+msgid "Open map from URL..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 3918 at column 24
+-------------
+msgstr "Open map from URL..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 3919 at column 25
+-------------
+d "Icons in \"Select icon...\""
+                         ^^^
+"..." this ellipsis is not grammatically on line 5481 at column 29
+-------------
+r "Icons in \"Select icon...\""
+                         ^^^
+"..." this ellipsis is not grammatically on line 5482 at column 30
+-------------
+msgid "Print setup..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 6167 at column 18
+-------------
+msgstr "Print setup..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 6168 at column 19
+-------------
+msgid "Sign script..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 6313 at column 18
+-------------
+msgstr "Sign script..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 6314 at column 19
+-------------
+msgid "Print map..."
+                ^^^
+"..." this ellipsis is not grammatically on line 6483 at column 16
+-------------
+msgstr "Print map..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 6484 at column 17
+-------------
+msgid "Print preview..."
+                    ^^^
+"..." this ellipsis is not grammatically on line 6495 at column 20
+-------------
+msgstr "Print preview..."
+                     ^^^
+"..." this ellipsis is not grammatically on line 6496 at column 21
+-------------
+msgid "Save hot key set..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 6723 at column 23
+-------------
+msgstr "Save hot key set..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 6724 at column 24
+-------------
+se use 'File->Save map as...' to save this map."
+                         ^^^
+"..." this ellipsis is not grammatically on line 6732 at column 53
+-------------
+se use 'File->Save map as...' to save this map."
+                         ^^^
+"..." this ellipsis is not grammatically on line 6734 at column 53
+-------------
+msgid "Save map as..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 6757 at column 18
+-------------
+msgstr "Save map as..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 6758 at column 19
+-------------
+msgid "Edit script..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 6781 at column 18
+-------------
+msgstr "Edit script..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 6782 at column 19
+-------------
+msgid "Paste as..."
+               ^^^
+"..." this ellipsis is not grammatically on line 6865 at column 15
+-------------
+msgstr "Paste as..."
+                ^^^
+"..." this ellipsis is not grammatically on line 6866 at column 16
+-------------
+msgid "Assign hot key..."
+                     ^^^
+"..." this ellipsis is not grammatically on line 6905 at column 21
+-------------
+msgstr "Assign hot key..."
+                      ^^^
+"..." this ellipsis is not grammatically on line 6906 at column 22
+-------------
+ "Image by choice or link..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 6917 at column 30
+-------------
+ "Image by choice or link..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 6918 at column 31
+-------------
+msgid "Set Node Link..."
+                    ^^^
+"..." this ellipsis is not grammatically on line 6949 at column 20
+-------------
+msgstr "Set Node Link..."
+                     ^^^
+"..." this ellipsis is not grammatically on line 6950 at column 21
+-------------
+msgid "Attribute manager..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 6985 at column 24
+-------------
+msgstr "Attribute manager..."
+                         ^^^
+"..." this ellipsis is not grammatically on line 6986 at column 25
+-------------
+msgid "About SimplyHTML..."
+                       ^^^
+"..." this ellipsis is not grammatically on line 7043 at column 23
+-------------
+msgstr "About SimplyHTML..."
+                        ^^^
+"..." this ellipsis is not grammatically on line 7044 at column 24
+-------------
+msgid "Find next..."
+                ^^^
+"..." this ellipsis is not grammatically on line 7247 at column 16
+-------------
+msgstr "Find next..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 7248 at column 17
+-------------
+msgid "Font..."
+           ^^^
+"..." this ellipsis is not grammatically on line 7291 at column 11
+-------------
+msgstr "Font..."
+            ^^^
+"..." this ellipsis is not grammatically on line 7292 at column 12
+-------------
+msgid "Format font..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 7299 at column 18
+-------------
+msgstr "Format font..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 7300 at column 19
+-------------
+msgid "List..."
+           ^^^
+"..." this ellipsis is not grammatically on line 7319 at column 11
+-------------
+msgstr "List..."
+            ^^^
+"..." this ellipsis is not grammatically on line 7320 at column 12
+-------------
+msgid "Paragraph..."
+                ^^^
+"..." this ellipsis is not grammatically on line 7327 at column 16
+-------------
+msgstr "Paragraph..."
+                 ^^^
+"..." this ellipsis is not grammatically on line 7328 at column 17
+-------------
+msgid "Table..."
+            ^^^
+"..." this ellipsis is not grammatically on line 7335 at column 12
+-------------
+msgstr "Table..."
+             ^^^
+"..." this ellipsis is not grammatically on line 7336 at column 13
+-------------
+msgid "Table..."
+            ^^^
+"..." this ellipsis is not grammatically on line 7367 at column 12
+-------------
+msgstr "Table..."
+             ^^^
+"..." this ellipsis is not grammatically on line 7368 at column 13
+-------------
+msgid "Print..."
+            ^^^
+"..." this ellipsis is not grammatically on line 7567 at column 12
+-------------
+msgstr "Print..."
+             ^^^
+"..." this ellipsis is not grammatically on line 7568 at column 13
+-------------
+msgid "Replace..."
+              ^^^
+"..." this ellipsis is not grammatically on line 7587 at column 14
+-------------
+msgstr "Replace..."
+               ^^^
+"..." this ellipsis is not grammatically on line 7588 at column 15
+-------------
+msgid "Manage time..."
+                  ^^^
+"..." this ellipsis is not grammatically on line 8081 at column 18
+-------------
+msgstr "Manage time..."
+                   ^^^
+"..." this ellipsis is not grammatically on line 8082 at column 19
 
 ```
