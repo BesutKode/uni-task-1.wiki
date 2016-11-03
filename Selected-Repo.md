@@ -197,6 +197,12 @@ Translation Files : https://hosted.weblate.org/projects/debian-handbook/00b_fore
 
 Translation Files : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-project/
 
+Translation Files : https://hosted.weblate.org/projects/debian-handbook/02_case-study/
+
+Translation Files : https://hosted.weblate.org/projects/debian-handbook/03_existing-setup/
+
+Translation Files : https://hosted.weblate.org/projects/debian-handbook/04_installation/
+
 Github : https://github.com/haad/arandr
 
 Translation Files : https://github.com/haad/arandr/tree/master/data/po
