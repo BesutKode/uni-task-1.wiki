@@ -388,62 +388,75 @@ Output : <br>
 ==================================================
 Memproses : id.po
 --------------------------------------------------
-Kesalahan ke-1
 msgstr : Daerah in sekarang menjadi milik warna kita.
 kata   : in
+# Mendekati:
+# ['ina', 'ini']
 
-Kesalahan ke-2
 msgstr : Salahsatu rekan Anda telah mendirikan pemukiman.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-3
 msgstr : Lawan kita nampaknya telah mendirikan pemukiman.
 kata   : nampaknya
+# Apa yang anda maksud ini:
+# ['nampak nya']
 
-Kesalahan ke-4
 msgstr : Kita telah diinformasikan salahsatu lawan kita telah menjerat pulau baru.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-5
 msgstr : Diberitakan salahsatu lawan kita telah memperluas wilayah.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-6
 msgstr : Salahsatu kawan kita telah mengolah sebuah pulau.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-7
 msgstr : Mata-mata menemukan tamu telah bermukim di salahsatu pulau kita.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-8
 msgstr : Salahsatu musuh kita bermukim di tanah kita!
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-9
 msgstr : Salahsatu kawan kita sepertinya sangat membutuhkan tanah Anda.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-10
 msgstr : Salahsatu kawan kita bermukim di salahsatu pulau kita.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-11
 msgstr : Salahsatu kawan kita bermukim di salahsatu pulau kita.
 kata   : salahsatu
+# Apa yang anda maksud ini:
+# ['salah satu']
 
-Kesalahan ke-12
 msgstr : Anda memerlukan sumberdaya lebih untuk membangun ini.
 kata   : sumberdaya
+# Apa yang anda maksud ini:
+# ['sum berdaya', 'sumber daya']
 
-Kesalahan ke-13
 msgstr : Proyek konstruksi ini memerlukan sumberdaya lebih.
 kata   : sumberdaya
+# Apa yang anda maksud ini:
+# ['sum berdaya', 'sumber daya']
 
-Kesalahan ke-14
 msgstr : Sumberdaya di persediaan Anda tidak cukup untuk membangun ini.
 kata   : sumberdaya
+# Apa yang anda maksud ini:
+# ['sum berdaya', 'sumber daya']
 
 --------------------------------------------------
-Jumlah Kesalahan: 14
 ```
