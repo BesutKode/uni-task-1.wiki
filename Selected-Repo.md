@@ -208,10 +208,6 @@ Github : https://github.com/haad/arandr
 Translation Files : https://github.com/haad/arandr/tree/master/data/po
 
 ###@Z-Fikar
-Github : https://github.com/samaaron/sonic-pi
-
-Translatation project page : https://hosted.weblate.org/projects/sonic-pi/tutorial/
-
 Github : https://github.com/unknown-horizons/unknown-horizons
 
 Translatation project page : https://hosted.weblate.org/projects/uh/uh/
@@ -219,10 +215,6 @@ Translatation project page : https://hosted.weblate.org/projects/uh/uh/
 Github : https://github.com/hangoutsbot/hangoutsbot-locales
 
 Translatation project page : https://hosted.weblate.org/projects/hangoutsbot/hangups/
-
-Github : https://github.com/nijel/ukolovnik
-
-Translatation project page : https://hosted.weblate.org/projects/ukolovnik/master/
 
 ###@prasastoadi
 Github : https://github.com/tomchristie/django-rest-framework
