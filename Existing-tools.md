@@ -13,9 +13,10 @@ Existing tools to detect problems:
 
 Existing tools created by participants:
 
-- https://github.com/turfaa/languagetool
-- https://github.com/turfaa/IndonesianKataBakuChecker
-  - https://github.com/berviantoleo/Kata-Baku-Checker-for-PO-File
-- https://github.com/Arsfiqball/kebiasaan-kata-tidak-baku
-- https://github.com/arrizalamin/cekkatabakupadaberkasgettext
-- https://github.com/mamat-rahmat/checker_id
+- https://github.com/turfaa/languagetool (LanguageTool API wrapper with some extra parsing)
+- https://github.com/turfaa/IndonesianKataBakuChecker (Static incorrect word list with suggested replacement)
+  - https://github.com/berviantoleo/Kata-Baku-Checker-for-PO-File (... for PO files)
+- https://github.com/Arsfiqball/kebiasaan-kata-tidak-baku (Static incorrect word list)
+- https://github.com/arrizalamin/cekkatabakupadaberkasgettext (Offline KBBI checker, static word list contained in `go-sastrawi`)
+- https://github.com/mamat-rahmat/checker_id (Online KBBI checker using http://kateglo.com/api.php)
+- https://github.com/Z-Fikar/Cek-Kamus (Offline KBBI checker using static word list)
