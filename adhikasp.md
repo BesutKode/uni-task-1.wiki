@@ -715,8 +715,8 @@ Github Repository : [OpenOrienteering/mapper](https://github.com/OpenOrienteerin
 Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>  
 File : [OpenOrienteering_id.ts](https://github.com/OpenOrienteering/mapper/blob/master/translations/OpenOrienteering_id.ts)  
 Bug Description : inconsistent caps usage  
-Command I Used : `./check.py -t po -i ../mapper_lang/id.po --check-padanan-only`
-Status : Fixed via weblate, also correcting the Indonesian translation
+Command I Used : `./check.py -t po -i ../mapper_lang/id.po --check-padanan-only`  
+Status : Fixed via weblate, also correcting the Indonesian translation  
 Output : 
 ```
 Checker           : Padanan Kata Checker
