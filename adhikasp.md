@@ -1,9 +1,20 @@
+# ToC
+
+- [Find 20 bugs](#bug-1---30)
+- [Find one more bug](#one-more-bug)
+
+# Tools
+
+- [pofilter](https://github.com/translate/translate)
+- [rendra](https://github.com/adhikasp/rendra)
+
 # Bug 0
 
 Github Repository : [0ad/0ad](https://github.com/0ad/0ad)  
 Translation Project Page : <https://www.transifex.com/wildfire-games/0ad/>  
 Bug Description : inconsistent caps usage  
 Command I Used : `pofilter id.engine.po -t simplecaps`  
+Status : Fixed and merged by pull request
 Output : 
 ```
 # (pofilter) simplecaps: Different capitalization
@@ -696,3 +707,37 @@ msgctxt "XMLFileImporter#7"
 msgid "Unknown error"
 msgstr "kesalahan tidak diketahui"
 ```
+
+
+# One more bug
+
+Github Repository : [OpenOrienteering/mapper](https://github.com/OpenOrienteering/mapper)  
+Translation Project Page : <https://hosted.weblate.org/projects/openorienteering/mapper/>  
+File : [OpenOrienteering_id.ts](https://github.com/OpenOrienteering/mapper/blob/master/translations/OpenOrienteering_id.ts)  
+Bug Description : inconsistent caps usage  
+Command I Used : `./check.py -t po -i ../mapper_lang/id.po --check-padanan-only`
+Status : Fixed via weblate, also correcting the Indonesian translation
+Output : 
+```
+Checker           : Padanan Kata Checker
+Source text       : Open most recently used file
+Translation text  : Buka paling baru saja digunakan file
+Message           : The possible translation for 'file'' is ['berkas']
+
+Checker           : Padanan Kata Checker
+Source text       : Autosaved file
+Translation text  : otomatis file tersimpan
+Message           : The possible translation for 'file'' is ['berkas']
+
+Checker           : Padanan Kata Checker
+Source text       : File recovery
+Translation text  : pemulihan file
+Message           : The possible translation for 'file'' is ['berkas']
+
+Checker           : Padanan Kata Checker
+Source text       : Save the active file to remove the conflicting version.
+Translation text  : Simpan file aktif untuk menghapus versi bertentangan.
+Message           : The possible translation for 'file'' is ['berkas']
+```
+
+This is a concatenated output. For the complete output see this gist <https://gist.github.com/adhikasp/efd1f99de3759d44d769082c137870da>
