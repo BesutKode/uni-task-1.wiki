@@ -161,7 +161,7 @@ msgstr "ID Plugin"
 
 Github repo: [Open Orienting](https://github.com/OpenOrienteering/mapper)  
 Translation project: https://hosted.weblate.org/projects/openorienteering/mapper/  
-Command: `pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=acronyms --excludefilter=sentencecount --excludefilter=blank --excludefilter=simpleplurals  openconv/OpenOrienteering_id.po opencheck/OpenOrienteering_id.po`
+Command: `pofilter --language=id --excludefilter=untranslated --excludefilter=unchanged --excludefilter=acronyms --excludefilter=sentencecount --excludefilter=blank --excludefilter=simpleplurals --excludefilter=purepunc --excludefilter=startwhitespace --excludefilter=endwhitespace --excludefilter=brackets --excludefilter=isfuzzy openconv/OpenOrienteering_id.po opencheck/OpenOrienteering_id.po`
 
 Output:
 ```
@@ -179,72 +179,9 @@ msgstr ""
 "X-Generator: Translate Toolkit 2.0.0b6\n"
 
 # (pofilter) simplecaps: Different capitalization
-# (pofilter) startpunc: Different punctuation at the start
-# (pofilter) puncspacing: Different spacing around punctuation
-#: AboutDialog#2
-msgid ""
-"<a %1>All about licenses, copyright notices, conditions and disclaimers.</a>"
-msgstr ""
-"<a %1> semua tentang lisensi, pemberitahuan hak cipta, kondisi dan "
-"penyangkalan.</a>"
-
-# (pofilter) endpunc: Different punctuation at the end
-#: ColorWidget#6
-msgid "K.o."
-msgstr "K.o"
-
-# (pofilter) startcaps: Different capitalization at the start
-#: ColorWidget#10
-msgctxt "ColorWidget#10"
-msgid "Move Up"
-msgstr "pindahkan keatas"
-
-# (pofilter) brackets: Missing '(', ')'
-# (pofilter) startpunc: Different punctuation at the start
-#: ColorWidget#16
-msgid " (Duplicate)"
-msgstr " Duplikat"
-
-# (pofilter) startcaps: Different capitalization at the start
 #: CombinedSymbolSettings#5
 msgid "Combination settings"
-msgstr "pengaturan Kombinasi"
-
-# (pofilter) simplecaps: Different capitalization
-#: ConfigureGridDialog#11
-msgid "Align with true north"
-msgstr "Menyelaraskan dengan benar Utara"
-
-# (pofilter) simplecaps: Different capitalization
-#: CutoutTool#1
-msgid "<b>%1</b>: Clip the whole map. "
-msgstr "<b>%1</b>: klip seluruh peta. "
-
-# (pofilter) simplecaps: Different capitalization
-#: DrawLineAndAreaTool#1
-msgid "<b>Dash points on.</b> "
-msgstr "<b>poin pada tanda pisah.</b> "
-
-# Drawing dash points
-# (pofilter) simplecaps: Different capitalization
-# (pofilter) startcaps: Different capitalization at the start
-#: DrawPathTool#5
-msgctxt "DrawPathTool#5"
-msgid "Dash"
-msgstr "garis"
-
-# (pofilter) simplecaps: Different capitalization
-#: DrawPointTool#5
-msgctxt "DrawPointTool#5"
-msgid "<b>%1</b>: Fixed angles. "
-msgstr "<b>%1</b>: tetap sudut. "
-
-# Toggle between curved and flat segment
-# (pofilter) simplecaps: Different capitalization
-# (pofilter) startcaps: Different capitalization at the start
-#: EditLineTool#2
-msgid "Toggle curve"
-msgstr "beralih kekurva"
+msgstr "Pengaturan Kombinasi"
 
 # (pofilter) simplecaps: Different capitalization
 #: EditLineTool#3
@@ -284,8 +221,8 @@ msgstr "<b>%1</b>: sudut tetap. "
 msgid "Snap distance (%1):"
 msgstr "Klik Jarak (%1):"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: EditorSettingsPage#18
 msgid "Rectangle tool:"
 msgstr "alat persegi empat:"
@@ -305,6 +242,16 @@ msgstr "Mulai Program"
 msgid "Recovery information saving interval:"
 msgstr "Menyimpan Jarak Informasi pemulihan:"
 
+# (pofilter) simplecaps: Different capitalization
+#: Georeferencing#5
+msgid "Gauss-Krueger coordinates"
+msgstr "Koordinat Gauss-Krueger"
+
+# (pofilter) startcaps: Different capitalization at the start
+#: Georeferencing#10
+msgid "EPSG code"
+msgstr "oleh kode EPSG"
+
 # (pofilter) doublespacing: Different use of double spaces
 #: Georeferencing#13
 msgid "Map scale specification invalid or missing."
@@ -321,8 +268,8 @@ msgstr "Proyeksi Koordinat"
 msgid "Map north"
 msgstr "Utara Peta"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: GeoreferencingDialog#31
 msgid "Grivation:"
 msgstr "grivation:"
@@ -347,32 +294,22 @@ msgstr "Titik objek dengan simbol undefined atau salah 1%:%2."
 msgid "Error while loading the undo/redo steps at %1:%2: %3"
 msgstr "Error ketika memuat undo/mengulang langkah 1%:%2: %3"
 
-# (pofilter) brackets: Missing '(', ')'
-# (pofilter) simpleplurals: The original uses plural(s)
-#: Importer#8
-msgid ""
-"Click the red template name(s) in the Templates -> Template setup window to "
-"locate the template file name(s)."
-msgstr ""
-"Klik nama template merah dalam template-> jendela pengaturan Template untuk "
-"mencari nama file template."
-
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: LineSymbolSettings#6
 msgctxt "LineSymbolSettings#6"
 msgid "Line cap:"
 msgstr "cap garis:"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: LineSymbolSettings#13
 msgctxt "LineSymbolSettings#13"
 msgid "bevel"
 msgstr "Memiringkan"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: LineSymbolSettings#14
 msgid "Cap length:"
 msgstr "panjang cap:"
@@ -387,8 +324,8 @@ msgstr "pertengahan jumlah simbol Minimum:"
 msgid "none"
 msgstr "-tidak ada-"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: LineSymbolSettings#27
 msgid "In-group break length:"
 msgstr "dalam kelompok jeda panjang:"
@@ -403,28 +340,51 @@ msgstr "Simbol Start"
 msgid "Position track at given coordinates"
 msgstr "Melacak posisi di diberikan Koordinat"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: LocalCRSPositioningDialog#8
 msgid "Position track at view center"
 msgstr "melihat pusat posisi jalur"
 
-# (pofilter) simplecaps: Different capitalization
-#: MainWindow#23
-msgid "Do you want to remove the autosaved version?"
-msgstr "Apakah Anda ingin menghapus versi autosaved?"
-
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+#: MainWindow#12
+msgid "E&xit"
+msgstr "&Keluar instalasi"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#: MainWindow#29
+msgid ""
+"It seems that %1 crashed the last time this file was opened:<br "
+"/><tt>%2</tt><br /><br />Really retry to open it?"
+msgstr ""
+"Tampaknya bahwa %1 jatuh terakhir waktu file ini dibuka: <br /><tt>%2</tt><"
+"br /><br />benar-benar mencoba untuk membukanya?"
+
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MainWindow#30
 msgid "Autosaving..."
 msgstr "simpan otomatis..."
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MainWindow#31
 msgid "Autosaving failed!"
 msgstr "gagal menyimpan ootomatis!"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#: MainWindow#39
+msgid ""
+"This map is being saved as a \"%1\" file. Information may be lost.\n"
+"\n"
+"Press Yes to save in this format.\n"
+"Press No to choose a different format."
+msgstr ""
+"Peta ini sedang disimpan sebagai file \"%1\". Informasi tersebut dapat "
+"hilang.\n"
+"\n"
+"Tekan ya untuk menyimpan dalam format ini.\n"
+"Tekan tidak untuk memilih format yang berbeda."
 
 # (pofilter) simplecaps: Different capitalization
 #: Map#5
@@ -436,8 +396,8 @@ msgstr "Peta Ekspor dihasilkan peringatan."
 msgid "The map import generated warnings."
 msgstr "Peringatan Impor peta dihasilkan."
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#6
 msgid "C&opy"
 msgstr "c&opy"
@@ -448,14 +408,14 @@ msgctxt "MapEditorController#7"
 msgid "&Paste"
 msgstr "&paste"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#10
 msgid "Toggle fullscreen mode"
 msgstr "alihkan ke mode layar penuh"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#12
 msgid "Symbol window"
 msgstr "jendela simbol"
@@ -465,8 +425,8 @@ msgstr "jendela simbol"
 msgid "Change the map scale and adjust map objects and symbol sizes"
 msgstr "Mengubah skala peta dan menyesuaikan objek peta  dan ukuran simbol"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#32
 msgid "Switch symbol"
 msgstr "menukar simbol"
@@ -486,17 +446,23 @@ msgstr "Menyelaraskan Utara peta"
 msgid "&Edit"
 msgstr "&merubah"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#69
 msgid "Hatch areas"
 msgstr "merencanakan area"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#73
 msgid "Georeferencing..."
 msgstr "georeferencing..."
+
+# (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
+#: MapEditorController#87
+msgid "Scale object(s)"
+msgstr "obyek skala"
 
 # (pofilter) simplecaps: Different capitalization
 #: MapEditorController#95
@@ -510,14 +476,14 @@ msgctxt "MapEditorController#125"
 msgid "Select all"
 msgstr "Pilih Semua"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#126
 msgid "Select nothing"
 msgstr "apapun pilih"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#135
 msgid "Select symbol"
 msgstr "pilih simbol"
@@ -533,28 +499,32 @@ msgctxt "MapEditorController#142"
 msgid "An internal error occurred, sorry!"
 msgstr "Terjadi kesalahan internal, Maaf!"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#151
 msgctxt "MapEditorController#151"
 msgid "Scale to percentage:"
 msgstr "presentase skala:"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#152
 msgid "Map notes"
 msgstr "catatan peta"
 
 # (pofilter) simplecaps: Different capitalization
+#: MapEditorController#154
+msgctxt "MapEditorController#154"
+msgid "OK"
+msgstr "Oke"
+
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#165
 msgid "Fill bounded areas."
 msgstr "isi batas daerah."
 
-# (pofilter) simpleplurals: The original uses plural(s)
 # (pofilter) simplecaps: Different capitalization
-# (pofilter) brackets: Missing '(', ')'
 #: MapEditorController#166
 msgid "Deletes the selected object(s)."
 msgstr "Menghapus Obyek yang dipilih."
@@ -564,21 +534,28 @@ msgstr "Menghapus Obyek yang dipilih."
 msgid "Clear undo / redo history"
 msgstr "CLEAR undo / mengulang sejarah"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#199
 msgid "Pan"
 msgstr "pot"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: MapEditorController#200
 msgid "Overprinting simulation"
 msgstr "simulasi selama printing"
+
 # (pofilter) simplecaps: Different capitalization
 #: MapEditorController#211
 msgid "Connect endpoints of paths which are close together."
 msgstr "Hubungkan Endpoint jalan yang berdekatan."
+
+# (pofilter) startpunc: Different punctuation at the start
+# (pofilter) simplecaps: Different capitalization
+#: MapEditorController#224
+msgid "%1 object(s) duplicated"
+msgstr "Obyek %1 diduplikasi"
 
 # (pofilter) puncspacing: Different spacing around punctuation
 #: MapEditorController#226
@@ -586,6 +563,11 @@ msgid ""
 "No objects were selected because there are no objects with the selected "
 "symbol(s)."
 msgstr "Ada benda yang dipilih karena tidak ada benda dengan symbol(s) dipilih."
+
+# (pofilter) startpunc: Different punctuation at the start
+#: MapEditorController#235
+msgid "Import %1, GPX, OSM or DXF file"
+msgstr "%1, GPX, OSM atau DXF file impor"
 
 # (pofilter) simplecaps: Different capitalization
 #: MapEditorTool#1
@@ -644,8 +626,8 @@ msgstr ""
 "klik kanan pada bilah simbol dan pilih\n"
 "\"Simbol baru\" untuk membuat satu."
 
-# (pofilter) doublespacing: Different use of double spaces
 # (pofilter) endpunc: Different punctuation at the end
+# (pofilter) doublespacing: Different use of double spaces
 #: NewMapDialog#3
 msgid "Scale:  1 : "
 msgstr "Skala: 1: "
@@ -680,15 +662,15 @@ msgstr "Dapat mengimpor simbol %1. %2 \"%3\": %4"
 msgid "Always oriented to north (not rotatable)"
 msgstr "Selalu berorientasi Utara (tidak rotatable)"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: PointSymbolEditorWidget#18
 msgctxt "PointSymbolEditorWidget#18"
 msgid "square"
 msgstr "Square"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: PointSymbolEditorWidget#30
 msgctxt "PointSymbolEditorWidget#30"
 msgid "Unknown"
@@ -699,8 +681,8 @@ msgstr "tidak diketahui"
 msgid "Show templates"
 msgstr "Template Tampilkan"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: PrintWidget#4
 msgid "Printer:"
 msgstr "cetakan:"
@@ -711,8 +693,8 @@ msgid "Export map ..."
 msgstr "Peta ekspor..."
 
 # Paper size
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: PrintWidget#63
 msgctxt "PrintWidget#63"
 msgid "Unknown"
@@ -729,18 +711,13 @@ msgstr "Oke"
 msgid "Debug Message:"
 msgstr "pesan debug:"
 
-# (pofilter) simplecaps: Different capitalization
-#: QFileDialog#11
-msgid "Are you sure you want to delete '%1'?"
-msgstr "Apakah Anda yakin mau menghapus '%1'?"
-
 # (pofilter) startcaps: Different capitalization at the start
 #: QFileDialog#14
 msgid "File Folder"
 msgstr "folder file"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileDialog#17
 msgid "Folder"
 msgstr "folder"
@@ -761,27 +738,36 @@ msgstr ""
 "direktori tidak ditemukan. \n"
 "Pastikan nama direktori benar diberikan."
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileDialog#29
 msgid "Sidebar"
 msgstr "sidebar"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileDialog#38
 msgctxt "QFileDialog#38"
 msgid "Unknown"
 msgstr "tidak diketahui"
 
-# (pofilter) simplecaps: Different capitalization
+# (pofilter) puncspacing: Different spacing around punctuation
+#: QFileDialog#39
+msgid ""
+"%1 already exists.\n"
+"Do you want to replace it?"
+msgstr ""
+"%1 sudah ada. \n"
+"Apakah Anda ingin menggantinya?"
+
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileDialog#40
 msgid "Forward"
 msgstr "meneruskan"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileDialog#41
 msgid "Go forward"
 msgstr "maju"
@@ -801,8 +787,8 @@ msgstr ""
 "%1 file tidak ditemukan.\n"
 "Pastikan nama file benar diberikan."
 
-# (pofilter) doublewords: The word 'tanda' is repeated
 # (pofilter) puncspacing: Different spacing around punctuation
+# (pofilter) doublewords: The word 'tanda' is repeated
 #: QFileSystemModel#9
 msgid ""
 "<b>The name \"%1\" can not be used.</b><p>Try using another name, with fewer "
@@ -811,14 +797,14 @@ msgstr ""
 "<b>Nama \"%1\" tidak dapat digunakan.</b> <p>Coba gunakan nama lain, dengan "
 "karakter lebih sedikit atau tidak ada tanda tanda."
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QFileSystemModel#13
 msgid "Invalid filename"
 msgstr "nama file tidak sah"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QLineEdit#1
 msgctxt "QLineEdit#1"
 msgid "Cu&t"
@@ -842,8 +828,8 @@ msgctxt "QMessageBox#1"
 msgid "OK"
 msgstr "Oke"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QPageSetupWidget#14
 msgid "Page size:"
 msgstr "ukuan halaman:"
@@ -854,17 +840,54 @@ msgctxt "QPrintDialog#21"
 msgid "OK"
 msgstr "Oke"
 
-# (pofilter) simplecaps: Different capitalization
+# (pofilter) puncspacing: Different spacing around punctuation
+#: QPrintDialog#32
+msgid ""
+"%1 already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"%1 sudah ada. \n"
+"Apakah Anda ingin menimpa itu?"
+
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QPrintDialog#36
 msgid "Local file"
 msgstr "file lokal"
 
-# (pofilter) simplecaps: Different capitalization
+# (pofilter) endpunc: Different punctuation at the end
+#: QPrintDialog#38
+msgid "Print To File ..."
+msgstr "Cetak ke File..."
+
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QPrintDialog#39
 msgid "Tabloid"
 msgstr "tabloid"
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#: QPrintDialog#41
+msgid "The 'From' value cannot be greater than the 'To' value."
+msgstr "Nilai 'Dari' tidak dapat lebih besar dari nilai 'Ke'."
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#: QPrintDialog#43
+msgid ""
+"%1 is a directory.\n"
+"Please choose a different file name."
+msgstr ""
+"%1 adalah direktori. \n"
+"Silakan pilih nama file yang berbeda."
+
+# (pofilter) puncspacing: Different spacing around punctuation
+#: QPrintDialog#44
+msgid ""
+"File %1 is not writable.\n"
+"Please choose a different file name."
+msgstr ""
+"File %1 tersebut tidak bisa ditulisi. \n"
+"Silakan pilih nama file yang berbeda."
 
 # (pofilter) simplecaps: Different capitalization
 #: QPrintPreviewDialog#12
@@ -881,8 +904,8 @@ msgstr "Tampilkan Halaman tunggal"
 msgid "Output Settings"
 msgstr "pengaturan keluar"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QPrintSettingsOutput#15
 msgid "Grayscale"
 msgstr "grayscale"
@@ -897,8 +920,8 @@ msgstr "percetakan duplek"
 msgid "Page left"
 msgstr "Halaman Sidebar kiri"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QShortcut#10
 msgid "Esc"
 msgstr "esc"
@@ -908,14 +931,14 @@ msgstr "esc"
 msgid "Ins"
 msgstr "INS"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QShortcut#19
 msgid "Ctrl"
 msgstr "ctrl"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QShortcut#21
 msgid "Flip"
 msgstr "membalik"
@@ -950,32 +973,32 @@ msgstr "numlock"
 msgid "CapsLock"
 msgstr "capslock"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QShortcut#63
 msgid "Backtab"
 msgstr "backtab"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QStandardPaths#2
 msgid "Cache"
 msgstr "cache"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QStandardPaths#7
 msgid "Download"
 msgstr "mengunduh"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QStandardPaths#10
 msgid "Runtime"
 msgstr "waktu berlari"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: QStandardPaths#12
 msgctxt "QStandardPaths#12"
 msgid "Desktop"
@@ -987,9 +1010,14 @@ msgctxt "QWidgetTextControl#3"
 msgid "&Redo"
 msgstr "M&engulang"
 
+# (pofilter) singlequoting: Different quotation marks
+#: ReplaceSymbolSetDialog#7
+msgid "Keep the symbols' hidden / protected states of the old symbol set"
+msgstr "Menjaga simbol tersembunyi / dilindungi negara set simbol tua"
+
 # (pofilter) startpunc: Different punctuation at the start
-# (pofilter) puncspacing: Different spacing around punctuation
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) puncspacing: Different spacing around punctuation
 #: ReplaceSymbolSetDialog#11
 msgctxt "ReplaceSymbolSetDialog#11"
 msgid "- None -"
@@ -1035,14 +1063,14 @@ msgctxt "RotateTool#2"
 msgid "<b>%1</b>: Fixed angles. "
 msgstr "<b>%1</b>: tetap sudut. "
 
-# (pofilter) doublespacing: Different use of double spaces
 # (pofilter) endpunc: Different punctuation at the end
+# (pofilter) doublespacing: Different use of double spaces
 #: ScaleMapDialog#3
 msgid "New scale:  1 :"
 msgstr "Skala baru: 1:"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: ScaleMapDialog#4
 msgid "Scaling center:"
 msgstr "pusat skala:"
@@ -1062,30 +1090,12 @@ msgid "- none -"
 msgstr "-tidak ada-"
 
 # (pofilter) startpunc: Different punctuation at the start
-# (pofilter) puncspacing: Different spacing around punctuation
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) puncspacing: Different spacing around punctuation
 #: SymbolDropDownDelegate#1
 msgctxt "SymbolDropDownDelegate#1"
 msgid "- None -"
 msgstr "-Tidak ada-"
-
-# (pofilter) brackets: Missing '(', ')'
-# (pofilter) simpleplurals: The original uses plural(s)
-#: SymbolRenderWidget#14
-msgid "Switch symbol of selected object(s)"
-msgstr "Beralih lambang obyek dipilih"
-
-# (pofilter) brackets: Missing '(', ')'
-# (pofilter) simpleplurals: The original uses plural(s)
-#: SymbolRenderWidget#15
-msgid "Fill / Create border for selected object(s)"
-msgstr "Mengisi / membuat perbatasan untuk obyek dipilih"
-
-# (pofilter) brackets: Missing '(', ')'
-# (pofilter) simpleplurals: The original uses plural(s)
-#: SymbolRenderWidget#18
-msgid "Scale symbol(s)"
-msgstr "Simbol skala"
 
 # (pofilter) simplecaps: Different capitalization
 #: SymbolRenderWidget#20
@@ -1099,14 +1109,14 @@ msgctxt "SymbolRenderWidget#33"
 msgid "Select all"
 msgstr "Pilih Semua"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: SymbolRenderWidget#35
 msgid "Sort symbols"
 msgstr "urutkan simbol"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: SymbolSettingDialog#8
 msgid "center of gravity on origin"
 msgstr "Pusat gravitasi pada asal"
@@ -1135,14 +1145,14 @@ msgstr "-tidak disebutkan namanya-"
 msgid "No description!"
 msgstr "Tidak ada Deskripsi!"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: TagsWidget#1
 msgid "Key"
 msgstr "kunci"
 
-# (pofilter) simplecaps: Different capitalization
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: TagsWidget#4
 msgid "Key exists"
 msgstr "eksis kunci"
@@ -1170,8 +1180,8 @@ msgid ""
 "Select the coordinate reference system of the coordinates in the world file"
 msgstr "Pilih sistem koordinat koordinat referensi dalam file dunia"
 
-# (pofilter) doublespacing: Different use of double spaces
 # (pofilter) endpunc: Different punctuation at the end
+# (pofilter) doublespacing: Different use of double spaces
 #: TemplateImageOpenDialog#11
 msgid "Template scale:  1 :"
 msgstr "Skala template: 1:"
@@ -1222,8 +1232,13 @@ msgid ""
 "Not an OSM file."
 msgstr "%1: bukan file OSM."
 
-# (pofilter) simplecaps: Different capitalization
+# (pofilter) startpunc: Different punctuation at the start
+#: TemplateTrack#21
+msgid "%1 nodes could not be processed correctly."
+msgstr "node %1 tidak akan diproses dengan benar."
+
 # (pofilter) startcaps: Different capitalization at the start
+# (pofilter) simplecaps: Different capitalization
 #: TextObjectAlignmentDockWidget#1
 msgctxt "TextObjectAlignmentDockWidget#1"
 msgid "Alignment"
