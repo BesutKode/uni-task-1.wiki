@@ -159,7 +159,7 @@ msgstr "ID Plugin"
 
 ---
 
-Github repo: [Open Orienting](https://github.com/OpenOrienteering/mapper)  
+Github repo: [Mapper](https://github.com/OpenOrienteering/mapper)  
 Translation project: https://hosted.weblate.org/projects/openorienteering/mapper/  
 Command: `pofilter -t endpunc -t printf -t puncspacing openconv/OpenOrienteering_id.po opencheck/OpenOrienteering_id.po`
 
@@ -382,4 +382,25 @@ msgid ""
 "%1:\n"
 "Not an OSM file."
 msgstr "%1: bukan file OSM."
+```
+
+---
+
+###Find one more bug
+Github repo: [Mapper](https://github.com/OpenOrienteering/mapper)  
+Translation project: https://hosted.weblate.org/projects/openorienteering/mapper/  
+Command: `java PeriksaJamak /home/chocochino/downloads/openconv/OpenOrienteering_id.po`  
+Output:
+```
+>> Kesalahan! Seharusnya target terjemahan tidak memiliki bentuk kata jamak (s)! <<
+#: MapEditorController#226
+msgid ""
+"No objects were selected because there are no objects with the selected "
+"symbol(s)."
+msgstr "Ada benda yang dipilih karena tidak ada benda dengan symbol(s) dipilih."
+
+>> Kesalahan! Seharusnya target terjemahan tidak memiliki bentuk kata jamak (s)! <<
+#: QFileSystemModel#14
+msgid "%1 byte(s)"
+msgstr "%1 byte(s)"
 ```
