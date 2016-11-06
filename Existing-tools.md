@@ -20,3 +20,4 @@ Existing tools created by participants:
 - https://github.com/arrizalamin/cekkatabakupadaberkasgettext (Offline KBBI checker, static word list contained in `go-sastrawi`)
 - https://github.com/mamat-rahmat/checker_id (Online KBBI checker using http://kateglo.com/api.php)
 - https://github.com/Z-Fikar/Cek-Kamus (Offline KBBI checker using static word list)
+- https://github.com/adhikasp/rendra (Static incorrect word list with suggested replacement)
