@@ -33,7 +33,7 @@ msgstr ""
 
 ---
 
-Github repo: [Webcamoid](https://hosted.weblate.org/projects/webcamoid/)  
+Github repo: [Webcamoid](https://github.com/webcamoid/webcamoid)  
 Translation project: <https://hosted.weblate.org/projects/webcamoid/>  
 Command: `pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=acronyms convert check`  
 note: convert and check are folder names; in total I manage to get 7 error message  
