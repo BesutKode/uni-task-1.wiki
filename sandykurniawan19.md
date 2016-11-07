@@ -458,3 +458,22 @@ msgstr "Hapus %(name)s"
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 ---
+
+#Find One More Bug
+
+Github Repository : [Zukero/andors-trail](https://github.com/Zukero/andors-trail)  
+Translation Project Page : [https://hosted.weblate.org/projects/andors-trail/game-content/](https://hosted.weblate.org/projects/andors-trail/game-content/)  
+Bug Description : Kata Baku Bahasa Indonesia
+TODO Command I Used : 
+`java CekKataBaku id.po`  
+
+Output :  
+```Ruby
+ Salah! Seharusnya Dalam Bahasa Baku Indonesia adalah Halo <<
+#: conversationlist_agthor.json:agthor0
+msgid "Hello there. Please move along. These things are property of Feygard, and you have no business here."
+msgstr "Hallo. Silakan jalan terus. Barang ini adalah properti dari Feygard, anda tidak memiliki urusan disini
+```
+Other Information : Using [CekKataBaku](https://github.com/sandykurniawan19/CekKataBaku)
+---
+
