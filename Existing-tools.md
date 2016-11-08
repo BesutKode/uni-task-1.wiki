@@ -21,3 +21,5 @@ Existing tools created by participants:
 - https://github.com/mamat-rahmat/checker_id (Online KBBI checker using http://kateglo.com/api.php)
 - https://github.com/Z-Fikar/Cek-Kamus (Offline KBBI checker using static word list)
 - https://github.com/adhikasp/rendra (Static incorrect word list with suggested replacement)
+- https://github.com/chocochino/PeriksaJamak (Plural checker)
+- https://github.com/wisn/hapoid (Static incorrect word list with suggested replacement)
