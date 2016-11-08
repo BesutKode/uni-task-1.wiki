@@ -1,13 +1,15 @@
-Yast
-====
+# UniTask 1
+- [Find 20 bugs](#yast)
+- [Find 1 more bug](#my-own-tool)
+
+## Yast
 GitHub Project: [yast/yast-translations](https://github.com/yast/yast-translations)
 
 Other Information:
 - Using [Dennis](https://github.com/willkg/dennis)
 - Pull request has been merged
 
-yast-sysconfig
---------------
+### yast-sysconfig
 GitHub Project: [yast/yast-sysconfig](https://github.com/yast/yast-sysconfig)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-sysconfig/
@@ -38,8 +40,7 @@ Totals
   Errors:       2
 ```
 
-yast-docker
------------
+### yast-docker
 GitHub Project: [yast/yast-docker](https://github.com/yast/yast-docker)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-docker/
@@ -102,8 +103,7 @@ Totals
   Errors:       1
 ```
 
-yast-base
----------
+### yast-base
 GitHub Project: [yast/yast-yast2](https://github.com/yast/yast-yast2)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-base/
@@ -180,8 +180,7 @@ Totals
   Errors:       1
 ```
 
-yast-bootloader
----------------
+### yast-bootloader
 GitHub Project: [yast/yast-bootloader](https://github.com/yast/yast-bootloader)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-bootloader/
@@ -248,8 +247,7 @@ Totals
 ```
 
 
-yast-network
-------------
+### yast-network
 GitHub Project: [yast/yast-network](https://github.com/yast/yast-network)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-network/
@@ -360,8 +358,7 @@ Totals
 ```
 
 
-yast-scanner
-------------
+### yast-scanner
 GitHub Project: [yast/yast-scanner](https://github.com/yast/yast-scanner)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-scanner/
@@ -401,8 +398,7 @@ Totals
 ```
 
 
-yast-samba-server
------------------
+### yast-samba-server
 GitHub Project: [yast/yast-samba-server](https://github.com/yast/yast-samba-server)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-samba-server/
@@ -429,8 +425,7 @@ Totals
 ```
 
 
-yast-tftp-server
-----------------
+### yast-tftp-server
 GitHub Project: [yast/yast-tftp-server](https://github.com/yast/yast-tftp-server)
 
 Translation Project Page: https://l10n.opensuse.org/projects/yast-tftp-server/
@@ -457,3 +452,48 @@ E201: invalid variables: {nom}
 Totals
   Errors:       1
 ```
+
+## My Own Tool
+Tool: [wisn/hapoid](https://github.com/wisn/hapoid)
+
+### yast-add-on
+GitHub Project: [yast/yast-add-on](https://github.com/yast/yast-add-on)
+
+Translation Project Page: https://l10n.opensuse.org/projects/yast-add-on/
+
+Bug Description: Non-Indonesian Words
+
+
+Command
+```
+hapoid check add-on
+```
+
+Output
+```
+Hapoid 0.0.1-alpha
+
+[INFO] Checking add-on/id.po
+
+[Line: 70]
+[SUGG] You may use huruf instead of font
+
+[Line: 131]
+[SUGG] You may use dipasang instead of diinstalasi
+
+[Line: 138]
+[SUGG] You may use dipasang instead of diinstalasi
+
+[Line: 381]
+[SUGG] You may use pembaruan instead of update
+
+[Line: 475]
+[SUGG] You may use pembaruan instead of update
+
+
+[SUCC] Checking done!
+
+```
+
+Other information:
+- Fix miss translation and change to suggestion via Weblate
