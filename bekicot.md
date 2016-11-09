@@ -63,5 +63,8 @@ msgid "GUI scaling filter"
 msgstr "Filter skala antarmuka"
 ```
 
+## wxmaxima
+Repository https://github.com/andrejv/wxmaxima
+
 
 
