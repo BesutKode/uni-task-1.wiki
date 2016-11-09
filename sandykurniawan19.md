@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Translate Toolkit 1.9.0\n"
 
-# (pofilter) startcaps: Different capitalization at the start
+
 # (pofilter) numbers: Different numbers
 # (pofilter) acronyms: Consider not translating acronyms: 3D
 #: src/as-category.c:168
@@ -157,11 +157,6 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2.8\n"
 
-# (pofilter) startcaps: Different capitalization at the start
-#: src/as-category.c:168
-msgctxt "Category of Graphics"
-msgid "3D Graphics"
-msgstr "Grafis 3D"
 
 # (pofilter) endpunc: Different punctuation at the end
 # (pofilter) acronyms: Consider not translating acronyms: CLI
@@ -170,16 +165,6 @@ msgstr "Grafis 3D"
 #, fuzzy
 msgid "AppStream CLI"
 msgstr "Status AppStream:"
-
-# (pofilter) puncspacing: Different spacing around punctuation
-#: tools/ascli-actions-mdata.c:324
-#, c-format
-msgid ""
-"Can not copy '%s': File does not have a '.metainfo.xml' or '.appdata.xml' "
-"suffix."
-msgstr ""
-"Tidak bisa menyalin '%s': Berkas tidak memiliki akhiran '.metainfo.xml' atau "
-"'.appdata.xml'."
 
 # (pofilter) endpunc: Different punctuation at the end
 #. TRANSLATORS: ascli flag description for: --datapath
@@ -195,12 +180,6 @@ msgstr ""
 #, fuzzy
 msgid "Manually set the location of the AppStream cache."
 msgstr "Secara manual menata lokasi singgahan AppStream"
-
-# (pofilter) puncspacing: Different spacing around punctuation
-#: tools/ascli-actions-mdata.c:179
-#, c-format
-msgid "No component matching '%s' found."
-msgstr "Tidak ditemukan komponen yang cocok '%s'."
 
 # (pofilter) endpunc: Different punctuation at the end
 #. TRANSLATORS: ascli flag description for: --details
@@ -241,11 +220,6 @@ msgstr "Tampilkan versi program"
 msgid "Unable to find component with ID '%s'!"
 msgstr "Tidak bisa menemukan komponen dengan id '%s'!"
 
-# (pofilter) puncspacing: Different spacing around punctuation
-#, fuzzy
-#~ msgid "No component providing '%s::%s' found."
-#~ msgstr "Tidak ditemukan komponen yang menyediakan '%s;%s'."
-[###########################################] 100%
 
 ```
 Other Information : Using [pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
@@ -285,44 +259,6 @@ msgstr ""
 "Launchpad Contributions:\n"
 "  Arief Setiadi Wibowo https://launchpad.net/~q-thrynx\n"
 "  Noza Putra Pratama https://launchpad.net/~mas-noza"
-
-# (pofilter) simplecaps: Different capitalization
-#: conversationlist_agthor.json:agthor_guard0:0
-#: conversationlist_ambelie.json:ambelie_1:0
-#: conversationlist_arghes.json:arghes_2:1
-#: conversationlist_blackwater_harlenn.json:harlenn_3:0
-#: conversationlist_blackwater_throdna.json:throdna_loop_1:1
-#: conversationlist_elythom_1.json:elythom_knight2:0
-#: conversationlist_esfiume.json:erethori0:1
-#: conversationlist_farrik.json:farrik_1:0
-#: conversationlist_foamingflask_guards.json:ff_captain_1:2
-#: conversationlist_foamingflask_outsideguard.json:ff_outsideguard_1:0
-#: conversationlist_lethenlor.json:lethenlor0:0
-#: conversationlist_lethenlor.json:lethenlor3:0
-#: conversationlist_loneford_3.json:sienn:0
-#: conversationlist_loneford_3.json:sienn_pet_1:0
-#: conversationlist_loneford_kuldan.json:kuldan_1:1
-#: conversationlist_lowyna.json:lowyna_1:0
-#: conversationlist_lowyna.json:lowyna_4:1
-#: conversationlist_prim_arghest.json:arghest_1:1
-#: conversationlist_prim_arghest.json:arghest_4:0
-#: conversationlist_prim_guthbered.json:guthbered_1:1
-#: conversationlist_prim_outside.json:moyra_1:1
-#: conversationlist_reinkarr.json:reinkarr:0
-#: conversationlist_reinkarr.json:reinkarr_1:0
-#: conversationlist_reinkarr.json:reinkarr_2:0
-#: conversationlist_thievesguild_1.json:thievesguild_pickpocket_1:0
-#: conversationlist_thorin.json:thorin_2:1
-#: conversationlist_ulirfendor.json:ulirfendor_2:2
-msgid "Who are you?"
-msgstr "Siapakah Anda?"
-
-# (pofilter) simplecaps: Different capitalization
-#: conversationlist_agthor.json:agthor_guard0:1
-#: conversationlist_thorin.json:thorin_2:0
-#: conversationlist_thorin.json:thorin_who_1:0
-msgid "What are you doing here?"
-msgstr "Apa yang Anda lakukan disini?"
 
 # (pofilter) endpunc: Different punctuation at the end
 #: conversationlist_ailshara.json:ailshara_deliver_1:4
