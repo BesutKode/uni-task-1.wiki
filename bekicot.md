@@ -63,6 +63,23 @@ msgid "GUI scaling filter"
 msgstr "Filter skala antarmuka"
 ```
 
+## Jwhois
+Repository https://github.com/jonasob/jwhois/edit/master/po/id.po
+
+```
+# (pofilter) simplecaps: Different capitalization
+# (pofilter) startcaps: Different capitalization at the start
+#: src/cache.c:142
+msgid "Invalid expire time"
+msgstr "waktu kadaluarsa tidak valid"
+
+# (pofilter) brackets: Missing '(', ')'
+#: src/init.c:119
+#, c-format
+msgid "Copyright (C) 1999-%d  Free Software Foundation, Inc.\n"
+msgstr "Hak Cipta 1999-%d  Free Software Foundation, Inc.\n"
+```
+
 ## wxmaxima
 Repository https://github.com/andrejv/wxmaxima
 
