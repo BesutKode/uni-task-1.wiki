@@ -5,7 +5,6 @@ These words are kata-kata dengan bentuk terikat. Should be combined together.
 	adi,adidaya
 	nara,narahubung
 	tele,telegraf
-	in,inefisiensi
 	swa,swadaya
 	poli,poligon
 	super,supercepat
@@ -21,7 +20,6 @@ These words are kata-kata dengan bentuk terikat. Should be combined together.
 	bi,bipolar
 	dwi,dwiguna
 	infra,inframerah
-	baku,baku
 	dasa,dasawarsa
 	sapta,saptapesona
 	non,nonaktif
