@@ -265,11 +265,6 @@ msgstr ""
 msgid "Not yet."
 msgstr "Belum"
 
-# (pofilter) sentencecount: Different number of sentences: 2 Ôëá 1
-#: conversationlist_algangror.json:algangror_2d
-msgid "Clever. I like that."
-msgstr "Pintar, aku suka itu."
-
 # (pofilter) simplecaps: Different capitalization
 #: itemcategories_1.json:hammer2h itemlist_weapons.json:hammer1
 msgid "Giant hammer"
@@ -332,20 +327,6 @@ msgstr "Non-Aktifkan"
 #: plinth/modules/help/help.py:47
 msgid "Documentation and FAQ"
 msgstr "Dokumentasi dan Tanya Jawab"
-
-# (pofilter) startpunc: Different punctuation at the start
-# (pofilter) startcaps: Different capitalization at the start
-#: plinth/modules/help/help.py:72
-#, python-brace-format
-msgid "{box_name} Manual"
-msgstr "Panduan {box_name}"
-
-# (pofilter) startpunc: Different punctuation at the start
-# (pofilter) startcaps: Different capitalization at the start
-#: plinth/modules/help/templates/help_base.html:36
-#, python-format
-msgid "%(box_name)s Setup"
-msgstr "Pengaturan %(box_name)s"
 
 # (pofilter) hassuggestion: Checks if there is at least one suggested translation for this
 #         unit.
