@@ -368,8 +368,10 @@ Status : Fixed all using weblate
 
 I create a program that called `Transarietmator`, this program built using Python2.7 it used for checking Untranslated Gettext (.po) file and recommendation for the unstranslated `msgstr` 
 
-Translation project: ([Bauble](https://raw.githubusercontent.com/Bauble/bauble.classic-docs.i18n/master/locale/id/LC_MESSAGES/administration.po))
-Tool's: ([transarietmator](https://github.com/Lidilidian/Transarietmator))
+Translation project: https://raw.githubusercontent.com/Bauble/bauble.classic-docs.i18n/master/locale/id/LC_MESSAGES/administration.po[Bauble]
+
+Tool's: https://github.com/Lidilidian/Transarietmator[transarietmator]
+
 Command: $python2.7 transariemator.py 
 
 Output:
