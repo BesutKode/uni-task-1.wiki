@@ -398,5 +398,93 @@ Errors  Filename
      1  tiled-master (tiled_cs.po)
 ```
 Additional information : 
+* Using [Translate Toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html)
 * Using [Dennis](https://github.com/willkg/dennis)
+* Fixing : undone
+
+Github Repository : [Cyanide](https://github.com/krobelus/cyanide)
+
+Translation Project Page : [https://hosted.weblate.org/projects/cyanide/]
+
+Bug Description : Different capitalization 
+
+Command : 
+`ts2po translations/ psi.po`
+`pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion cyanide-de.po`  
+
+Output : 
+```
+# (pofilter) simplecaps: Different capitalization
+#: AddFriend#3
+msgid "Failed to send friend request"
+msgstr "Fehler beim Senden der Freundschaftsanfrage"
+
+# (pofilter) simplecaps: Different capitalization
+#: FileChooser#2
+msgid "Remove my avatar"
+msgstr "Meinen Avatar entfernen"
+
+# (pofilter) simplecaps: Different capitalization
+#: FileChooser#3
+msgid "Failed to set avatar"
+msgstr "Fehler beim Setzen des Avatars"
+
+# (pofilter) simplecaps: Different capitalization
+#: FileChooser#4
+msgid "Filter by filename extension"
+msgstr "Nach Dateierweiterung filtern"
+
+# (pofilter) simplecaps: Different capitalization
+#: FileChooser#5
+msgid "Failed to send file"
+msgstr "Fehler beim Schicken der Datei"
+
+# (pofilter) simplecaps: Different capitalization
+#: FileChooser#6
+msgid "New profile"
+msgstr "Neues Profil"
+
+# (pofilter) simplecaps: Different capitalization
+#: Friend#3
+msgid "Failed to pause transfer"
+msgstr "Fehler beim Pausieren der Dateiübertragung"
+
+# (pofilter) simplecaps: Different capitalization
+#: Friend#4
+msgid "Failed to resume transfer"
+msgstr "Fehler beim Fortsetzen der Dateiübertragung"
+
+# (pofilter) simplecaps: Different capitalization
+#: Friend#5
+msgid "Failed to cancel transfer"
+msgstr "Fehler beim Abbrechen der Dateiübertragung"
+
+# (pofilter) simplecaps: Different capitalization
+#: Friend#7
+msgid "Failed to send message"
+msgstr "Fehler beim Schicken der Nachricht"
+
+# (pofilter) startcaps: Different capitalization at the start
+#: Settings#2
+msgid "I receive a message"
+msgstr "ich eine Nachricht bekomme"
+
+# (pofilter) startcaps: Different capitalization at the start
+#: Settings#3
+msgid "I receive a friend request"
+msgstr "ich eine Freundschaftsanfrage bekomme"
+
+# (pofilter) simplecaps: Different capitalization
+#: Settings#7
+msgid "Wifi only"
+msgstr "Nur WLAN"
+
+# (pofilter) simplecaps: Different capitalization
+#: cyanide#2
+msgid "Incoming file: "
+msgstr "Eingehende Datei: "
+```
+Additional information : 
+* Using [Translate Toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html)
+* Using [Pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 * Fixing : undone
