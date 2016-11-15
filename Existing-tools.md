@@ -10,6 +10,7 @@ Existing tools to detect problems:
   - https://rubygems.org/gems/languagetool
 - http://okapiframework.org/wiki/index.php?title=CheckMate - old
 - https://wiki.openoffice.org/wiki/Gsicheck - old
+- http://www.pgdp.net/wiki/Wordcheck - OCR fixing
 
 Existing tools created by participants:
 
