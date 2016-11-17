@@ -409,7 +409,6 @@ Translation Project Page : [https://hosted.weblate.org/projects/cyanide/]
 Bug Description : Different capitalization 
 
 Command : 
-`ts2po translations/ psi.po`
 `pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion cyanide-de.po`  
 
 Output : 
@@ -488,3 +487,60 @@ Additional information :
 * Using [Translate Toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html)
 * Using [Pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 * Fixing : undone
+
+Github Repository : [FreedomBox](https://github.com/freedombox)
+
+Translation Project Page : [https://hosted.weblate.org/projects/freedombox/]
+
+Bug Description : Invalid variables 
+
+Command : `pofilter --excludefilter=untranslated --excludefilter=unchanged --excludefilter=isfuzzy --excludefilter=hassuggestion freedombox-plinth-id.po` 
+
+Output : 
+```
+msgid ""
+msgstr ""
+"Project-Id-Version: Indonesian (FreedomBox)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-11-16 18:20+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Indonesian "
+"<https://hosted.weblate.org/projects/freedombox/plinth/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2.10-dev\n"
+
+#: plinth/middleware.py:65
+#, python-brace-format
+msgid "Error installing application: {string} {details}"
+msgstr "Galat memasang aplikasi: {string} {details}"
+
+#: plinth/middleware.py:69
+#, python-brace-format
+msgid "Error installing application: {error}"
+msgstr "Galat memasang aplikasi: {error}"
+
+#: plinth/modules/config/config.py:217
+#, python-brace-format
+msgid "Error setting domain name: {exception}"
+msgstr "Galat mengatur nama domain: {exception}"
+
+#: plinth/modules/config/config.py:228
+#, python-brace-format
+msgid "Error setting language: {exception}"
+msgstr "Galat mengatur bahasa: {exception}"
+
+#: plinth/modules/disks/__init__.py:35,
+#: plinth/modules/disks/views.py:39
+msgid "Disks"
+msgstr "Diska"
+
+#: plinth/modules/networks/networks.py:36,
+#: plinth/modules/networks/networks.py:241
+msgid "Nearby Wi-Fi Networks"
+msgstr "Nearby Wi-Fi Networks"
+```
