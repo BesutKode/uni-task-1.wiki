@@ -544,3 +544,7 @@ msgstr "Diska"
 msgid "Nearby Wi-Fi Networks"
 msgstr "Nearby Wi-Fi Networks"
 ```
+Additional information : 
+* Using [Translate Toolkit](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/index.html)
+* Using [Pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
+* Fixing : done
