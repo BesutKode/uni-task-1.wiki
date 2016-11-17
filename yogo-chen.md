@@ -56,6 +56,8 @@ Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
 Command : `pofilter -t endwhitespace -t filepaths debian-handbook-03_existing-setup-id.po`
 
+Additional information : all fixed on 11/17/2016 11:30 PM
+
 ```
 # (pofilter) endwhitespace: Different whitespace at the end
 #, fuzzy
@@ -98,6 +100,8 @@ Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
 Command : `pofilter -t numbers debian-handbook-02_case-study-id.po`
 
+Additional information : all fixed on 11/17/2016 11:30 PM
+
 ```
 # (pofilter) numbers: Different numbers
 #, fuzzy
@@ -124,7 +128,42 @@ Weblate : https://hosted.weblate.org/projects/debian-handbook/00b_foreword
 
 Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
 
+Command : `pofilter -t urls -t numbers debian-handbook-00b_foreword-id.po`
+
+Additional information : all fixed on 11/17/2016 11:30 PM
+
+```
+# (pofilter) numbers: Different numbers
+# (pofilter) urls: Different URLs
+#, fuzzy
+msgid "Linux has gathered a fair amount of media coverage over the years; it mostly benefits the distributions supported by a real marketing department — in other words, company-backed distributions (Ubuntu, Red Hat, SUSE, Mandriva, and so on). But Debian is far from being a marginal distribution; multiple studies have shown over the years that it is widely used both on servers and on desktops. This is particularly true among webservers where Debian is the leading Linux distribution. <ulink type=\"block\" url=\"http://www.heise.de/open/artikel/Eingesetzte-Produkte-224518.html\" /> <ulink type=\"block\" url=\"http://w3techs.com/blog/entry/debian_ubuntu_extend_the_dominance_in_the_linux_web_server_market_at_the_expense_of_red_hat_centos\" />"
+msgstr "Linux telah mendapatkan liputan media yang cukup adil, yang didapatkan dari keuntungan distribusi dengan dukungan dari departemen pemasar — dengan kata lain, distribusi dengan dukungan perusahaan (Ubuntu, Red Hat, Suse, Mandriva dan seterusnya). Namun Debian jauh dari distribusi yang terpinggirkan; berdasarkan kajian Jerman yang dibuat awal 2009, Debian adalah distribusi yang paling banyak digunakan pada server (dengan lebih dari perusahaan responden memiliki paling tidak satu server Debian), dan distribusi kedua yang paling banyak digunakan pada desktop (tepat di belakang Ubntu, yang merupakan turunan Debian).<ulink type=\"block\" url=\"http://www.heise.de/open/artikel/Eingesetzte-Produkte-224518.html\" />"
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+msgid "Since then, we have released 6 other editions of the French book, one for each subsequent Debian release. Roland, who started working on the book as a proofreader, gradually became its co-author."
+msgstr "Sejak saat itu, kami telah merilis 4 edisi lainnya berbahasa Perancis, satu untuk setiap rilis Debian. Roland Mas, yang mulai bekerja sebagai penyelaras akhir, secara bertahap menjadi penulis kedua."
+
+# (pofilter) numbers: Different numbers
+#, fuzzy
+msgid "Alas, no English-speaking editor that we contacted was willing to take the risk of translating and publishing the book. Not put off by this small setback, we negotiated with our French editor Eyrolles and got back the necessary rights to translate the book into English and publish it ourselves. Thanks to a successful crowdfunding campaign, we worked on the translation between December 2011 and May 2012. The “Debian Administrator's Handbook” was born and it was published under a free-software license!"
+msgstr "Singkat cerita, tidak ada penyunting yang fasih berbahasa Inggris yang kami hubungi yang berani mengambil risiko menerjemahkan dan menerbitkan buku. Tidak putus semangat dengan kondisi ini, kami putuskan untuk bernegosiasi dengan editor bahasa Perancis Eyrolles untuk memulihkan izin yang dibutuhkan untuk menerjemahkan buku ini ke bahasa Inggris dan mencoba menerbitkannya sendiri."
+
+# (pofilter) urls: Different URLs
+#, fuzzy
+msgid "We had the pleasure of getting significant contributions from many free software-friendly companies and organizations. Thank you to <ulink url=\"http://www.codelutin.com\">Code Lutin</ulink>, <ulink url=\"http://eof.eu.org\">École Ouverte Francophone</ulink>, <ulink url=\"http://www.evolix.fr\">Evolix</ulink>, <ulink url=\"http://www.fantinibakery.com\">Fantini Bakery</ulink>, <ulink url=\"http://fsffrance.org\">FSF France</ulink>, <ulink url=\"http://www.offensive-security.com\">Offensive Security</ulink> (the company behind <ulink url=\"http://www.kali.org\">Kali Linux</ulink>), <ulink url=\"http://www.opensides.be\">Opensides</ulink>, <ulink url=\"http://www.proxmox.com\">Proxmox Server Solutions Gmbh</ulink>, SSIELL (Société Solidaire d'Informatique En Logiciels Libres), and <ulink url=\"http://www.syminet.com\">Syminet</ulink>."
+msgstr "Kami menikmati telah mendapatkan kontribusi yang signifikan dari perusahaan dan organisasi yang ramah terhadap perangkat lunak bebas. Terima kasih pada <ulink url=\"http://www.codelutin.com\">Code Lutin</ulink>, <ulink url=\"http://eof.eu.org\">École Ouverte Francophone</ulink>, <ulink url=\"http://www.evolix.fr\">Evolix</ulink>, <ulink url=\"http://www.fantinibakery.com\">Fantini Bakery</ulink>, <ulink url=\"http://fsffrance.org\">FSF France</ulink>, <ulink url=\"http://www.offensive-security.com\">Offensive Security</ulink> (perusahaan di belakang <ulink url=\"http://www.backtrack-linux.org\">BackTrack Linux</ulink>), <ulink url=\"http://www.opensides.be\">Opensides</ulink>, <ulink url=\"http://www.proxmox.com\">Proxmox Server Solutions Gmbh</ulink>, SSIELL (Société Solidaire d'Informatique En Logiciels Libres), dan <ulink url=\"http://www.syminet.com\">Syminet</ulink>."
+```
+
+## Debian Handbook / 01_the-debian-project
+
+Weblate : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-project/
+
+Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
+
 Command : `pofilter -t doublespacing -t numbers debian-handbook-01_the-debian-project-id.po`
+
+Additional information : all fixed on 11/17/2016 11:30 PM
 
 ```
 # (pofilter) numbers: Different numbers
@@ -159,37 +198,6 @@ msgstr "Sehingga, untuk menghasilkan binari dari arsitektur <literal>sparc</lite
 #| msgid "After the release of a new stable version, the Stable Release Manager manages all further development (called “revisions”, ex: 5.0.1, 5.0.2, 5.0.3 for version 5.0). These updates systematically include all security patches. They will also include the most important corrections (the maintainer of a package must prove the gravity of the problem that they wish to correct in order to have their updates included)."
 msgid "After the release of a new stable version, the Stable Release Manager manages all further development (called “revisions”, ex: 7.1, 7.2, 7.3 for version 7). These updates systematically include all security patches. They will also include the most important corrections (the maintainer of a package must prove the gravity of the problem that they wish to correct in order to have their updates included)."
 msgstr "Setelah rilis versi stabil baru, Stable Release Managers mengelola pengembangan selanjutnya (disebut “revisi”, contoh: 5.0.1, 5.0.2, 5.0.3 untuk versi 5.0). Pemutakhiran ini secara sistematis memuat semua security patches. Mereka juga akan memasukkan koreksi paling penting (pengelola paket harus membuktikan kegawatan dari masalah yang ingin mereka perbaiki agar update mereka dimasukkan)."
-```
-
-## Debian Handbook / 01_the-debian-project
-
-Weblate : https://hosted.weblate.org/projects/debian-handbook/01_the-debian-project/
-
-Tool : [translate-toolkit](http://toolkit.translatehouse.org/)
-
-Command : `pofilter -t urls -t numbers debian-handbook-00b_foreword-id.po`
-
-```
-# (pofilter) numbers: Different numbers
-# (pofilter) urls: Different URLs
-#, fuzzy
-msgid "Linux has gathered a fair amount of media coverage over the years; it mostly benefits the distributions supported by a real marketing department — in other words, company-backed distributions (Ubuntu, Red Hat, SUSE, Mandriva, and so on). But Debian is far from being a marginal distribution; multiple studies have shown over the years that it is widely used both on servers and on desktops. This is particularly true among webservers where Debian is the leading Linux distribution. <ulink type=\"block\" url=\"http://www.heise.de/open/artikel/Eingesetzte-Produkte-224518.html\" /> <ulink type=\"block\" url=\"http://w3techs.com/blog/entry/debian_ubuntu_extend_the_dominance_in_the_linux_web_server_market_at_the_expense_of_red_hat_centos\" />"
-msgstr "Linux telah mendapatkan liputan media yang cukup adil, yang didapatkan dari keuntungan distribusi dengan dukungan dari departemen pemasar — dengan kata lain, distribusi dengan dukungan perusahaan (Ubuntu, Red Hat, Suse, Mandriva dan seterusnya). Namun Debian jauh dari distribusi yang terpinggirkan; berdasarkan kajian Jerman yang dibuat awal 2009, Debian adalah distribusi yang paling banyak digunakan pada server (dengan lebih dari perusahaan responden memiliki paling tidak satu server Debian), dan distribusi kedua yang paling banyak digunakan pada desktop (tepat di belakang Ubntu, yang merupakan turunan Debian).<ulink type=\"block\" url=\"http://www.heise.de/open/artikel/Eingesetzte-Produkte-224518.html\" />"
-
-# (pofilter) numbers: Different numbers
-#, fuzzy
-msgid "Since then, we have released 6 other editions of the French book, one for each subsequent Debian release. Roland, who started working on the book as a proofreader, gradually became its co-author."
-msgstr "Sejak saat itu, kami telah merilis 4 edisi lainnya berbahasa Perancis, satu untuk setiap rilis Debian. Roland Mas, yang mulai bekerja sebagai penyelaras akhir, secara bertahap menjadi penulis kedua."
-
-# (pofilter) numbers: Different numbers
-#, fuzzy
-msgid "Alas, no English-speaking editor that we contacted was willing to take the risk of translating and publishing the book. Not put off by this small setback, we negotiated with our French editor Eyrolles and got back the necessary rights to translate the book into English and publish it ourselves. Thanks to a successful crowdfunding campaign, we worked on the translation between December 2011 and May 2012. The “Debian Administrator's Handbook” was born and it was published under a free-software license!"
-msgstr "Singkat cerita, tidak ada penyunting yang fasih berbahasa Inggris yang kami hubungi yang berani mengambil risiko menerjemahkan dan menerbitkan buku. Tidak putus semangat dengan kondisi ini, kami putuskan untuk bernegosiasi dengan editor bahasa Perancis Eyrolles untuk memulihkan izin yang dibutuhkan untuk menerjemahkan buku ini ke bahasa Inggris dan mencoba menerbitkannya sendiri."
-
-# (pofilter) urls: Different URLs
-#, fuzzy
-msgid "We had the pleasure of getting significant contributions from many free software-friendly companies and organizations. Thank you to <ulink url=\"http://www.codelutin.com\">Code Lutin</ulink>, <ulink url=\"http://eof.eu.org\">École Ouverte Francophone</ulink>, <ulink url=\"http://www.evolix.fr\">Evolix</ulink>, <ulink url=\"http://www.fantinibakery.com\">Fantini Bakery</ulink>, <ulink url=\"http://fsffrance.org\">FSF France</ulink>, <ulink url=\"http://www.offensive-security.com\">Offensive Security</ulink> (the company behind <ulink url=\"http://www.kali.org\">Kali Linux</ulink>), <ulink url=\"http://www.opensides.be\">Opensides</ulink>, <ulink url=\"http://www.proxmox.com\">Proxmox Server Solutions Gmbh</ulink>, SSIELL (Société Solidaire d'Informatique En Logiciels Libres), and <ulink url=\"http://www.syminet.com\">Syminet</ulink>."
-msgstr "Kami menikmati telah mendapatkan kontribusi yang signifikan dari perusahaan dan organisasi yang ramah terhadap perangkat lunak bebas. Terima kasih pada <ulink url=\"http://www.codelutin.com\">Code Lutin</ulink>, <ulink url=\"http://eof.eu.org\">École Ouverte Francophone</ulink>, <ulink url=\"http://www.evolix.fr\">Evolix</ulink>, <ulink url=\"http://www.fantinibakery.com\">Fantini Bakery</ulink>, <ulink url=\"http://fsffrance.org\">FSF France</ulink>, <ulink url=\"http://www.offensive-security.com\">Offensive Security</ulink> (perusahaan di belakang <ulink url=\"http://www.backtrack-linux.org\">BackTrack Linux</ulink>), <ulink url=\"http://www.opensides.be\">Opensides</ulink>, <ulink url=\"http://www.proxmox.com\">Proxmox Server Solutions Gmbh</ulink>, SSIELL (Société Solidaire d'Informatique En Logiciels Libres), dan <ulink url=\"http://www.syminet.com\">Syminet</ulink>."
 ```
 
 ## Arandr
