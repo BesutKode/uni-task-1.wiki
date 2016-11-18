@@ -24,3 +24,4 @@ Existing tools created by participants:
 - https://github.com/adhikasp/rendra (Static incorrect word list with suggested replacement)
 - https://github.com/chocochino/PeriksaJamak (Plural checker)
 - https://github.com/wisn/hapoid (Static incorrect word list with suggested replacement)
+- https://github.com/prasastoadi/serangkai
