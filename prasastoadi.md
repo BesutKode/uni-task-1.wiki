@@ -44,7 +44,7 @@ These words are kata-kata dengan bentuk terikat. Should be combined together.
 	panca,pancasila
 	purna,purnajabatan
 
-### Total Bugs : 18
+### Total Bugs : 23
 
 
 #### Found 7 bugs on yast
@@ -403,3 +403,79 @@ The first is not counted
 	_________________________________
 	File : D:\Project\Besut\KataTerikat\Serangkai\result\freeplane-translation-id.po
 	Total potensi kesalahan : 2
+
+
+#### 5 bugs on Gammu
+
+Repository	git://github.com/gammu/gammu.git
+Repository branch	master 3fcf28d
+Repository with Weblate translations	https://hosted.weblate.org/git/gammu/gammu/
+
+Only 1, 2, 3, 4, 10th bugs counted
+I don't know the context of 6,7,8,9th bugs
+
+Command : `python demo.py --input gammu-gammu-id.po >> gammu.txt`
+
+
+    1. Potensi kesalahan kata pada baris 1733 !
+    | kata ke-7 : diijinkan 
+    msgid : There is NO WARRANTY, to the extent permitted by law.
+    msgstr : Tidak terdapat JAMINAN, sampai batas-batas yang diijinkan oleh hukum.
+    _________________________________
+    2. Potensi kesalahan kata pada baris 2136 !
+    | kata ke-3 : didecode 
+    msgid : Dumps decoding
+    msgstr : Tumpukan sedang didecode
+    _________________________________
+    3. Potensi kesalahan kata pada baris 2204 !
+    | kata ke-4 : dibutukan 
+    msgid : More parameters required (function requires %d)
+
+    msgstr : Dibutuhkan lebih banyak dibutukan (fungsi dibutuhkan %d)
+
+    _________________________________
+    4. Potensi kesalahan kata pada baris 2209 !
+    | kata ke-4 : dibutukan 
+    msgid : More parameters required (function requires %d to %d)
+
+    msgstr : Dibutuhkan lebih banyak dibutukan (fungsi dibutuhkan %d hingga %d)
+
+    _________________________________
+    5. Potensi kesalahan kata pada baris 3114 !
+    | kata ke-2 : dial-up 
+    msgid : Dial-up number
+    msgstr : Nomor dial-up
+    _________________________________
+    6. Potensi kesalahan kata pada baris 3517 !
+    | kata ke-2 : divert 
+    msgid : Unknown divert action ("%s")
+
+    msgstr : Aksi divert tak dikenal ("%s")
+
+    _________________________________
+    7. Potensi kesalahan kata pada baris 3522 !
+    | kata ke-2 : divert 
+    msgid : Unknown divert type ("%s")
+
+    msgstr : Tipe divert tak dikenal ("%s")
+
+    _________________________________
+    8. Potensi kesalahan kata pada baris 3540 !
+    | kata ke-2 : divert 
+    msgid : Divert type
+    msgstr : Tipe divert
+    _________________________________
+    9. Potensi kesalahan kata pada baris 3560 !
+    | kata ke-3 : divert 
+    msgid : all types of diverts
+    msgstr : semua tipe divert
+    _________________________________
+    10. Potensi kesalahan kata pada baris 4355 !
+    | kata ke-2 : diforward 
+    msgid : SM forwarded by the SC to the SME but the SC is unable to confirm delivery
+    msgstr : SM diforward oleh SC ke SME tetapi SC tidak bisa mengkonfirmasi pengiriman
+    _________________________________
+    File : D:\Project\Besut\Serangkai\gammu-gammu-id.po
+    Total potensi kesalahan msgstr : 10
+
+
