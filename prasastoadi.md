@@ -1,4 +1,4 @@
-I use my own tool, Serangkai.
+I use my own library, [Serangkai](https://github.com/prasastoadi/serangkai).
 
 These words are kata-kata dengan bentuk terikat. Should be combined together.
 
@@ -43,6 +43,9 @@ These words are kata-kata dengan bentuk terikat. Should be combined together.
 	aero,aerodinamika
 	panca,pancasila
 	purna,purnajabatan
+
+Kata Awalan such as 'di' should be combined.
+Kata Preposisi such as 'di' should be separated.
 
 ### Total Bugs : 23
 
