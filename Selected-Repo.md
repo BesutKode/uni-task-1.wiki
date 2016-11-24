@@ -20,6 +20,10 @@ Github : [Cyanide](https://github.com/krobelus/cyanide)
 
 Translation Project Page : [https://hosted.weblate.org/projects/cyanide/]
 
+Github : [FreedomBox](https://github.com/freedombox)
+
+Translation Project Page : [https://hosted.weblate.org/projects/freedombox/]
+
 ###@arrizalamin
 Github : https://github.com/Neamar/KISS
 
