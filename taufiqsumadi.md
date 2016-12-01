@@ -829,6 +829,7 @@ Other Information:
 
 ***
 
+###Find one more bug
 Github Project : [andors-trail](https://github.com/Zukero/andors-trail/tree/master/AndorsTrail/assets/translation)
 
 Command : `g++ -o cek_formal cek_formal.cpp` , `cek_formal`
