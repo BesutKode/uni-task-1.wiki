@@ -826,3 +826,65 @@ Other Information:
 * Using [translate-toolkit pofilter](http://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/pofilter.html)
 * Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/0f7536da6eea7b4589f012e155a220d0df1f9b53)
 * Translate with [weblate](https://github.com/liberapay/liberapay.com/commit/799ca388ef8f42e25446cceced15931dd6a6d423)
+
+***
+
+Github Project : [andors-trail](https://github.com/Zukero/andors-trail/tree/master/AndorsTrail/assets/translation)
+
+Command : `g++ -o cek_formal cek_formal.cpp` , `cek_formal`
+
+Output:
+
+```
+Masukan nama file beserta extensi file: id.po
+```
+
+```
+######################################################################
+# Cek Kata Formal                                                    #
+# Author   : Muhammad Taufiq Sumadi                                  #
+# Date     : December 12, 2016                                       #
+######################################################################
+
+on line: 297
+Original text: msgstr "Tentu. Ini yang aku punya."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 309
+Original text: "Ssst, hei. Mau barter? Aku selalu ingin membeli.. sesuatu item atau lainnya.."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 337
+Original text: msgstr "Seharusnya aku tidak terlibat dengan ini. Selamat tinggal."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 352
+Original text: msgstr "Halo lagi teman Bayanganku. Bagaimana aku bisa membantumu?"
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 367
+Original text: msgstr "Jangan dipikirkan, biar aku lihat apa yang kamu punya untuk ditukar."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 372
+Original text: msgstr "Tidak. Aku tetap akan membantu Feygard."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 377
+Original text: msgstr "Bisakah kamu beritahu aku lagi apa yang seharusnya aku lakukan?"
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 377
+Original text: msgstr "Bisakah kamu beritahu aku lagi apa yang seharusnya aku lakukan?"
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 422
+Original text: msgstr "Sebaiknya aku tidak membicarakan itu."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 476
+Original text: msgstr "Sebaiknya aku tidak ikut campur dalam maslah ini, selamat tinggal."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 512
+Original text: msgstr "Aku akan lihat apa yang aku bisa."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 516
+Original text: msgstr "Terserah, aku pilih sendiri jalanku."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+on line: 567
+Original text: msgstr "Pintar, aku suka itu."
+Sugestion: kata formal dari 'aku' adalah 'saya'
+```
+Other Information :
+* Using [CekKataFormal](https://github.com/taufiqsumadi/CekKataFormal)
