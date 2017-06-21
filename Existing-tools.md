@@ -25,3 +25,6 @@ Existing tools created by participants:
 - https://github.com/chocochino/PeriksaJamak (Plural checker)
 - https://github.com/wisn/hapoid (Static incorrect word list with suggested replacement)
 - https://github.com/prasastoadi/serangkai
+- https://github.com/Lidilidian/ceksipo (Python checker for false translation Gettext (.po) file tool)
+- https://github.com/Erkajp/ellipsis
+- https://github.com/taufiqsumadi/CekKataFormal (Check formal word in Bahasa Indonesia)
